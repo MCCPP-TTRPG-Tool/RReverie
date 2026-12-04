@@ -1,6 +1,6 @@
 # Research charter
 
-Status: research underway; T01 complete, T02 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
+Status: research underway; T01–T02 complete, T03 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
 
 ## Goal
 
@@ -25,6 +25,8 @@ Identify existing techniques and reusable implementations before proposing archi
 See [Founding Pass II](../docs/FOUNDING_PASS_II.md) for four competing project shapes and the distinction among source, treatment, clock and presentation surface. In particular R04 should compare reading, directed narrative and expressive fragments; R05 should compare independent tools, a small shared player, full graph/timeline authoring and offline export; R07 should examine host, reader and composition clocks. R11 should examine failure containment and host authority.
 
 R01–R11 remain topic identifiers. T01–T32 in the roadmap provide the ordered campaign under owner direction; they supersede the unordered candidate sequence, not the evidence protocol.
+
+All subsequent investigations should carry forward the proposed [T02 accessibility baseline](studies/T02-accessibility/README.md), including output assessment limits and A-T01–A-T15. No safety certification implied.
 
 ## Evidence protocol
 
