@@ -1,0 +1,59 @@
+# Research progress ledger
+
+Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
+
+T00 is complete (planning only); 0/32 substantive tasks closed. T01 is next. No external study or experiment has been performed.
+
+States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
+
+| Task | Topic | State | Report / outcome |
+| --- | --- | --- | --- |
+| T00 | Founding baseline and campaign definition | COMPLETE | [Roadmap](ROADMAP.md); founding baseline reviewed |
+| T01 | Use-case and precedent survey | NOT STARTED | — |
+| T02 | Accessibility and safety baseline | NOT STARTED | — |
+| T03 | Art history and visual identity | NOT STARTED | — |
+| T04 | Perceptual storytelling | NOT STARTED | — |
+| T05 | Mathematical radial patterns | NOT STARTED | — |
+| T06 | Generative geometry and ornament tools | NOT STARTED | — |
+| T07 | Image and video kaleidoscope algorithms | NOT STARTED | — |
+| T08 | Distortions and transforms | NOT STARTED | — |
+| T09 | Generative imagery beyond symmetry | NOT STARTED | — |
+| T10 | Temporal feedback and visual synthesis | NOT STARTED | — |
+| T11 | Media input/output | NOT STARTED | — |
+| T12 | Visual synthesis consolidation | NOT STARTED | — |
+| T13 | RSVP and reading research | NOT STARTED | — |
+| T14 | Existing RSVP software | NOT STARTED | — |
+| T15 | Text segmentation and layout | NOT STARTED | — |
+| T16 | Temporal typography and narrative delivery | NOT STARTED | — |
+| T17 | Text consolidation | NOT STARTED | — |
+| T18 | Composition software | NOT STARTED | — |
+| T19 | Timing and transport | NOT STARTED | — |
+| T20 | Audiovisual modulation | NOT STARTED | — |
+| T21 | Human and agent authoring | NOT STARTED | — |
+| T22 | Runtime and delivery alternatives | NOT STARTED | — |
+| T23 | Combined presentation consolidation | NOT STARTED | — |
+| T24 | Internal visual and world inventory | NOT STARTED | — |
+| T25 | Internal audio and studio inventory | NOT STARTED | — |
+| T26 | Host integration and failure containment | NOT STARTED | — |
+| T27 | Rodaycia-specific presentation briefs | NOT STARTED | — |
+| T28 | Evidence, license, reuse and gap audit | NOT STARTED | — |
+| T29 | Complete experimental specification | NOT STARTED | — |
+| T30 | Compare architecture and prioritize implementation | NOT STARTED | — |
+| T31 | Critical review of all material | NOT STARTED | — |
+| T32 | Final research synthesis and implementation handoff | NOT STARTED | — |
+
+## Phase gates
+
+A–G: all pending. Each gate is checked at the end of its phase using the roadmap criteria.
+
+## Experiments
+
+E01–E06: candidate specifications only, not run. S01–S14: candidate acceptance scenarios only, not run. See [matrix](../experiments/SCENARIO_MATRIX.md).
+
+## Parking lot / scope changes
+
+None. New material questions should not silently expand the critical path.
+
+## Finish verdict
+
+Pending T31–T32. No runtime, integration, license or architecture approved.
