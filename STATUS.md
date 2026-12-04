@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase B — visual synthesis underway; T05–T11 complete, T12 next.
+Phase B complete — documentary gate passed; Phase C next (T13).
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -20,8 +20,10 @@ Phase B — visual synthesis underway; T05–T11 complete, T12 next.
 - T09 source research complete: [generative imagery beyond symmetry](research/studies/T09-generative-imagery/README.md). Stateless field generators versus evolving systems, proposed priorities and analytic oracles; no code adopted or simulation run.
 - T10 source research complete: [temporal feedback and visual synthesis](research/studies/T10-temporal-feedback/README.md). Pinned Hydra/projectM and historical MilkDrop guide, bounded history and transport proposals; no shader/preset executed.
 - T11 research complete: [media input/output](research/studies/T11-media-input-output/README.md). Pinned FFmpeg image-sequence implementation, browser media API evidence and source/export lifecycle proposals; no decode/encode or integration tested.
+- T12 synthesis complete: [visual synthesis consolidation](research/studies/T12-visual-synthesis-consolidation/README.md). Proposed minimal visual labs, five execution rivals, nine fixtures and 88 candidate checks mapped to 20 clusters; no tests run or renderer selected.
+- [Phase B gate](research/gates/PHASE_B.md) passed for documentary criteria only; no independent audit or runtime approval.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T11 complete; 11/32 substantive research tasks closed. T12 (visual synthesis consolidation) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T12 complete; 12/32 substantive research tasks closed. T13 (RSVP and reading research) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
