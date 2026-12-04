@@ -1,0 +1,24 @@
+# RReverie
+
+**Research-stage instrument for procedural visuals, timed text, and subjective audiovisual presentation.**
+
+RReverie originates in Rodaycia: animated mandalas and kaleidoscopes for loading screens, dreams, altered perception and character experiences, and a speed-reading facility that can work independently or over still and moving imagery.
+
+The broader working hypothesis is that these capabilities can share an authoring environment without becoming inseparable. The tool should eventually be useful to both humans and agentic LLMs, and potentially to other games.
+
+## Starting points
+
+- [Founding brief](docs/FOUNDING_BRIEF.md) — intent, application space, and boundaries.
+- [Research charter](research/README.md) — evidence requirements, investigation queue, and review procedure.
+- [Experimental program](experiments/README.md) — candidate trials, fixtures, and acceptance evidence.
+- [Project status](STATUS.md) — current state and open decisions.
+- [Agent guidance](AGENTS.md) — working conventions.
+
+## Status
+
+Phase 0: research framing. No application, dependencies, production engine, licensed external assets or validated runtime currently exist. The initial documents are proposals, not an implementation specification. The owner will supply the first task.
+
+RReverie remains standalone until evidence justifies an integration or consolidation. Rodaycia is the first intended consumer, not a required dependency.
+
+The project must support static and conventional reading alternatives, pause/skip, reduced motion and independently controlled visual intensity. No prototype may claim medical fidelity or photosensitivity safety without appropriate evidence.
+
