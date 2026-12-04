@@ -1,6 +1,6 @@
 # Research charter
 
-Status: research underway; T01–T05 complete, Phase A gate passed, T06 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
+Status: research underway; T01–T06 complete, Phase A gate passed, T07 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
 
 ## Goal
 
@@ -26,7 +26,7 @@ See [Founding Pass II](../docs/FOUNDING_PASS_II.md) for four competing project s
 
 R01–R11 remain topic identifiers. T01–T32 in the roadmap provide the ordered campaign under owner direction; they supersede the unordered candidate sequence, not the evidence protocol.
 
-All subsequent investigations should carry forward the proposed [T02 accessibility baseline](studies/T02-accessibility/README.md), including output assessment limits and A-T01–A-T15. No safety certification implied. Carry forward [T03's visual vocabulary and provenance boundaries](studies/T03-art-history/README.md) as candidates, not approved art direction. See [T04](studies/T04-perceptual-storytelling/README.md) for perceptual presentation operations and [Phase A review](gates/PHASE_A.md) for scope and carry-forward questions. [T05](studies/T05-radial-mathematics/README.md) provides provisional coordinate conventions and mathematical oracles for T06–T12 and E01.
+All subsequent investigations should carry forward the proposed [T02 accessibility baseline](studies/T02-accessibility/README.md), including output assessment limits and A-T01–A-T15. No safety certification implied. Carry forward [T03's visual vocabulary and provenance boundaries](studies/T03-art-history/README.md) as candidates, not approved art direction. See [T04](studies/T04-perceptual-storytelling/README.md) for perceptual presentation operations and [Phase A review](gates/PHASE_A.md) for scope and carry-forward questions. [T05](studies/T05-radial-mathematics/README.md) provides provisional coordinate conventions and mathematical oracles for T06–T12 and E01. [T06](studies/T06-generative-geometry/README.md) compares pinned creative coding and vector implementations; its proposed authoring model is not a dependency decision.
 
 ## Evidence protocol
 
