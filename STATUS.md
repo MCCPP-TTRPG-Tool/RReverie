@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase A — research underway; T01–T03 complete, T04 next.
+Phase A complete — desk-research gate passed; Phase B next (T05).
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -11,8 +11,10 @@ Phase A — research underway; T01–T03 complete, T04 next.
 - T01 desk research complete: [use cases and precedents](research/studies/T01-use-cases/README.md).
 - T02 desk research complete: [accessibility and safety baseline](research/studies/T02-accessibility/README.md). Proposed guardrails and checks; no compliance or runtime safety established. E01–E06 not run.
 - T03 desk research complete: [art history and visual identity](research/studies/T03-art-history/README.md). Historical references, material vocabulary and provisional palettes; no assets imported or canon established.
+- T04 desk research complete: [perceptual storytelling](research/studies/T04-perceptual-storytelling/README.md). Montage, recurrence, audiovisual cues and seven fictional scene briefs; no scenes rendered.
+- [Phase A gate](research/gates/PHASE_A.md) passed for documentary criteria only; no independent audit or runtime approval.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T03 complete; 3/32 substantive research tasks closed. T04 (perceptual storytelling) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T04 complete; 4/32 substantive research tasks closed. T05 (mathematical radial patterns) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
