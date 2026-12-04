@@ -1,6 +1,6 @@
 # Agent guidance
 
-Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.md before work. For research use research/README.md; for experiments use experiments/README.md and experiments/SCENARIO_MATRIX.md.
+Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.md before work. For research use research/README.md, research/ROADMAP.md and research/PROGRESS.md; for experiments use experiments/README.md and experiments/SCENARIO_MATRIX.md.
 
 - Follow the owner's current task. No feature implementation, dependency installation, integration, license choice or external asset import is authorized merely by the founding brief.
 - Separate direct observations, interpretations, proposals and owner decisions. Pin external code references; check license evidence before suggesting reuse.
@@ -10,4 +10,4 @@ Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.m
 - Preserve original text and source provenance. Never claim photosensitivity safety or medical fidelity without adequate evidence. Provide static/reduced-motion alternatives and avoid forced flashing.
 - Report what was changed, tested, not tested, and any decisions made without owner direction. Update STATUS.md when a substantive milestone or decision changes.
 
-Both founding passes are complete. The first substantive owner-assigned task is pending; the candidate queue is not authorization to start it.
+Founding and campaign planning are complete. Use the roadmap as the ordered research queue under owner direction; update the ledger and commit each bounded task. T01 is next. Research closure does not authorize implementation or experiment execution.
