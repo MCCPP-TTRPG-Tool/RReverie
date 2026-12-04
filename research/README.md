@@ -1,0 +1,35 @@
+# Research charter
+
+Status: queue only. No external study has yet been completed.
+
+## Goal
+
+Identify existing techniques and reusable implementations before proposing architecture. Preserve findings so a later implementation agent can compare alternatives rather than reconstructing a conversation. Research may conclude that an existing component is sufficient or that a feature is unnecessary.
+
+## Candidate investigations
+
+| ID | Topic | Starting leads (unverified) | Key question |
+| --- | --- | --- | --- |
+| R01 | Radial symmetry and mandalas | Polar transforms, dihedral symmetry, geometric ornament, Processing/p5.js | How to author layered symmetry and transition without hardcoded art? |
+| R02 | Shader-based image transforms | Shadertoy examples, GLSL polar sampling, domain warping | What minimal primitive set supports stills, video and live textures? |
+| R03 | Feedback and visual synthesis | Hydra, MilkDrop/projectM, visual music | How to control recursion, preserve state, and prevent unstable output? |
+| R04 | Text and RSVP | Spritz, open-source RSVP readers, reading-comprehension studies | What pacing, alignment, review and conventional alternatives work? |
+| R05 | Composition and editing | TouchDesigner, Magic Music Visuals, Natron, Synfig | Which authoring models suit humans and agents without excess complexity? |
+| R06 | Generative art frameworks | Processing, p5.js, openFrameworks | What execution and distribution patterns suit portable experiments? |
+| R07 | Audiovisual synchronization | projectM, Hydra, audio analysis, RSynth as a possible internal comparison | What clocks, envelopes and signals are needed? |
+| R08 | Visual identity and art history | Tessellation, geometric ornament, mandala traditions, kinetic typography, experimental cinema | How to produce distinct art direction without confusing traditions or claiming unsupported provenance? |
+| R09 | Accessibility | Photosensitivity, motion sensitivity, readability and game accessibility guidance | Which default controls and output-level checks are defensible? |
+| R10 | Subjective presentation | Game examples, dream sequences, authored memory fragments, fictional condition profiles | What is expressive without becoming distracting or falsely medicalized? |
+| R11 | Integration and formats | Rodaycia-related repositories, CommonGround | Which existing boundaries are real, and where should dependencies stop? |
+
+Queue order is deliberately not an execution mandate. The owner supplies the first assignment.
+
+## Evidence protocol
+
+For each study record: question; source URL; date inspected; exact tag/commit when reviewing software; license evidence and dependencies; relevant paths/symbols; observed behavior vs inferred behavior; reusable principles; integration costs; failure modes; candidate experiment; open questions. Do not treat a marketing page as proof of implementation or an open-source label as license clearance. Distinguish inspected source from locally executed tests.
+
+Suggested structure: `research/Rxx-topic/README.md`, with source manifests and small notes as needed. Use dated source snapshots or pinned links; do not vendor code or assets by default.
+
+## Final synthesis gate
+
+After assigned investigations, compare rival designs, identify common primitives and genuine incompatibilities, inventory licensing and accessibility risks, record negative findings, and recommend a minimal experimental path. A final review must separate evidence from proposals and state what would falsify each recommendation. Do not promote research notes into binding architecture without owner review.
