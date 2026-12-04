@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase B — visual synthesis underway; T05 complete, T06 next.
+Phase B — visual synthesis underway; T05–T06 complete, T07 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -14,8 +14,9 @@ Phase B — visual synthesis underway; T05 complete, T06 next.
 - T04 desk research complete: [perceptual storytelling](research/studies/T04-perceptual-storytelling/README.md). Montage, recurrence, audiovisual cues and seven fictional scene briefs; no scenes rendered.
 - [Phase A gate](research/gates/PHASE_A.md) passed for documentary criteria only; no independent audit or runtime approval.
 - T05 desk research complete: [mathematical radial patterns](research/studies/T05-radial-mathematics/README.md). Coordinate and symmetry conventions, primitive catalog and analytic test proposals; no renderer or code selected.
+- T06 source research complete: [generative geometry and ornament tools](research/studies/T06-generative-geometry/README.md). Four pinned repositories; source and license observations, no installed dependencies or tests.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T05 complete; 5/32 substantive research tasks closed. T06 (generative geometry and ornament tools) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T06 complete; 6/32 substantive research tasks closed. T07 (image and video kaleidoscope algorithms) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
