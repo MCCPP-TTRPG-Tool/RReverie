@@ -2,14 +2,14 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 is complete (planning only); 0/32 substantive tasks closed. T01 is next. No external study or experiment has been performed.
+T00 planning and T01 desk research complete; 1/32 substantive tasks closed. T02 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
 | Task | Topic | State | Report / outcome |
 | --- | --- | --- | --- |
 | T00 | Founding baseline and campaign definition | COMPLETE | [Roadmap](ROADMAP.md); founding baseline reviewed |
-| T01 | Use-case and precedent survey | NOT STARTED | — |
+| T01 | Use-case and precedent survey | COMPLETE | [Report](studies/T01-use-cases/README.md); 17 precedents, 21 sources, 16 classified uses; direct combined RSVP/mandala precedent not established. |
 | T02 | Accessibility and safety baseline | NOT STARTED | — |
 | T03 | Art history and visual identity | NOT STARTED | — |
 | T04 | Perceptual storytelling | NOT STARTED | — |
