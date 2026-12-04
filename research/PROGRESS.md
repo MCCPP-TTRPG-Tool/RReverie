@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T04 desk research complete; 4/32 substantive tasks closed. Phase A gate passed for desk research. T05 is next. No experiments performed.
+T00 planning and T01–T05 desk research complete; 5/32 substantive tasks closed. Phase A gate passed for desk research. T06 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -13,7 +13,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T02 | Accessibility and safety baseline | COMPLETE | [Report](studies/T02-accessibility/README.md); 12 proposed guardrails, 15 acceptance checks, 15 sources; runtime validation open. |
 | T03 | Art history and visual identity | COMPLETE | [Report](studies/T03-art-history/README.md); 19 sources, 14 candidate visual capabilities, six palette directions, eight motif briefs; canon and image rights not approved. |
 | T04 | Perceptual storytelling | COMPLETE | [Report](studies/T04-perceptual-storytelling/README.md); 15 source entries, 10 precedents, 14 operations, seven scene briefs; no perceptual or clinical validation. |
-| T05 | Mathematical radial patterns | NOT STARTED | — |
+| T05 | Mathematical radial patterns | COMPLETE | [Report](studies/T05-radial-mathematics/README.md); nine references, 12 primitives, 12 candidate acceptance checks, analytic phase and symmetry oracles; no execution. |
 | T06 | Generative geometry and ornament tools | NOT STARTED | — |
 | T07 | Image and video kaleidoscope algorithms | NOT STARTED | — |
 | T08 | Distortions and transforms | NOT STARTED | — |
