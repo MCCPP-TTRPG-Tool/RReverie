@@ -10,4 +10,4 @@ Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.m
 - Preserve original text and source provenance. Never claim photosensitivity safety or medical fidelity without adequate evidence. Provide static/reduced-motion alternatives and avoid forced flashing.
 - Report what was changed, tested, not tested, and any decisions made without owner direction. Update STATUS.md when a substantive milestone or decision changes.
 
-Founding and campaign planning are complete. Use the roadmap as the ordered research queue under owner direction; update the ledger and commit each bounded task. T01 is next. Research closure does not authorize implementation or experiment execution.
+Founding and campaign planning are complete. Use the roadmap as the ordered research queue under owner direction; update the ledger and commit each bounded task. T02 is next at the time of this update; consult the progress ledger for the current task. Research closure does not authorize implementation or experiment execution.
