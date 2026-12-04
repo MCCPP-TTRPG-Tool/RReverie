@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase B — visual synthesis underway; T05–T08 complete, T09 next.
+Phase B — visual synthesis underway; T05–T09 complete, T10 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -17,8 +17,9 @@ Phase B — visual synthesis underway; T05–T08 complete, T09 next.
 - T06 source research complete: [generative geometry and ornament tools](research/studies/T06-generative-geometry/README.md). Four pinned repositories; source and license observations, no installed dependencies or tests.
 - T07 source research complete: [image and video kaleidoscope algorithms](research/studies/T07-kaleidoscope-algorithms/README.md). Three pinned implementations, source-frame boundary and candidate E02 checks; Shadertoy direct access gap recorded. No renderer, code or dependency adopted.
 - T08 source research complete: [distortions and transforms](research/studies/T08-distortions-transforms/README.md). Operator taxonomy, displacement, masks, alpha and transition contracts; provisional minimum and test oracles, no code adopted.
+- T09 source research complete: [generative imagery beyond symmetry](research/studies/T09-generative-imagery/README.md). Stateless field generators versus evolving systems, proposed priorities and analytic oracles; no code adopted or simulation run.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T08 complete; 8/32 substantive research tasks closed. T09 (generative imagery beyond symmetry) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T09 complete; 9/32 substantive research tasks closed. T10 (temporal feedback and visual synthesis) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
