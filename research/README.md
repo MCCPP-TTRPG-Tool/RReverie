@@ -1,6 +1,6 @@
 # Research charter
 
-Status: queue only. No external study has yet been completed.
+Status: research campaign planned; no external study has yet been completed. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
 
 ## Goal
 
@@ -24,7 +24,7 @@ Identify existing techniques and reusable implementations before proposing archi
 
 See [Founding Pass II](../docs/FOUNDING_PASS_II.md) for four competing project shapes and the distinction among source, treatment, clock and presentation surface. In particular R04 should compare reading, directed narrative and expressive fragments; R05 should compare independent tools, a small shared player, full graph/timeline authoring and offline export; R07 should examine host, reader and composition clocks. R11 should examine failure containment and host authority.
 
-Queue order is deliberately not an execution mandate. The owner supplies the first assignment.
+R01–R11 remain topic identifiers. T01–T32 in the roadmap provide the ordered campaign under owner direction; they supersede the unordered candidate sequence, not the evidence protocol.
 
 ## Evidence protocol
 
