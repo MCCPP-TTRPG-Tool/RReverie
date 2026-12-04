@@ -11,6 +11,8 @@ All experiments are candidates, not implemented, scheduled or approved. Prefer t
 | E05 | Modulation | Known periodic control signal and optional audio fixture | Can cue timing be measured, reproduced and synchronized independent of rendering rate? |
 | E06 | Composition | Short authored dream or loading sequence combining stills, a pattern, text and optional sound | Can each track be disabled without breaking the other tracks? Can reduced-motion/static mode preserve meaning? |
 
+See [scenario matrix](SCENARIO_MATRIX.md) for 14 candidate fixtures, observable outcomes and failure conditions. The matrix supplements rather than replaces E01–E06.
+
 ## Common experiment record
 
 Record hypothesis, fixture source/license, parameter values, seed, software versions, target backend, clock/step size, steps to reproduce, expected outcome, observed outcome, screenshots or short clips, timings, limitations, and verdict (pass/fail/inconclusive). Human subjective observations and automated checks are distinct evidence.
