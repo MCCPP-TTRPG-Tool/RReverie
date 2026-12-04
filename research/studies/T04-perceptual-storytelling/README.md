@@ -113,7 +113,7 @@ No need to implement dream interpretation, camera tracking, world generation, fa
 
 ## 8. Source manifest
 
-Retrieved 2026-12-04. URLs identify the evidence reviewed; citations in this report are original paraphrases. No copyrighted source media imported or licensed. No source code reuse claimed. Publication dates differ between BFI and Criterion for La Jetée, so use the attributed dates rather than resolving without stronger evidence.
+Retrieved 2026-12-04 through search results and selected full pages. S06 was checked in the publisher's full-text page after the PMC mirror returned a browser challenge. S14 and S15 were assessed from indexed abstract excerpts; direct PMC/PubMed access was challenged, so no full-text method audit is claimed. URLs identify the evidence reviewed; citations in this report are original paraphrases. No copyrighted source media imported or licensed. No source code reuse claimed. Publication dates differ between BFI and Criterion for La Jetée, so use the attributed dates rather than resolving without stronger evidence.
 
 | ID | Source URL | Evidence type |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Retrieved 2026-12-04. URLs identify the evidence reviewed; citations in this rep
 | S03 | https://www.bfi.org.uk/film/e6855ee9-c56d-5914-9f9b-69307cef5b18/la-jetee | BFI film record; still imagery and memory narrative |
 | S04 | https://www.criterion.com/current/posts/485-la-jet-e-unchained-melody%26lang%3Den | Critical essay; stills, sound and narration |
 | S05 | https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0308295 | 2024 primary research; contextual bias in neutral-face judgments |
-| S06 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12972553/ | 2026 primary research; boundary test, valence vs categorization |
+| S06 | https://journals.sagepub.com/doi/full/10.1177/20416695251410119 | 2026 primary research; boundary test, valence vs categorization |
 | S07 | https://whitney.org/education/blog/oskar-fischinger-raumlichtkunst | Curatorial account; visual music |
 | S08 | https://collection.nfb.ca/film/synchromy | NFB production collection; shared optical material for sound and image |
 | S09 | https://www.adobe.com/creativecloud/video/post-production/cuts-in-film/l-and-j-cut.html | Editing documentation; independent sound/picture transitions |
@@ -130,7 +130,7 @@ Retrieved 2026-12-04. URLs identify the evidence reviewed; citations in this rep
 | S11 | https://www.gamedeveloper.com/design/gone-before-you-blink-the-webcam-driven-gameplay-of-before-your-eyes | Developer interview; interruptions and placement of narrative content |
 | S12 | https://www.doublefine.com/news/chatting-about-our-trippy-new-level-with-lisette-and-emily | Developer account; synesthesia-inspired level design |
 | S13 | https://news.xbox.com/en-us/2024/05/17/hellblade-2-audio-design-is-like-nothing-youve-ever-heard/ | Developer interview; subjective and environmental sound |
-| S14 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10091095/ | Primary sleep research; waking memory incorporation varies |
+| S14 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10091095/ | Primary sleep research, indexed abstract; waking memory incorporation varies |
 | S15 | https://pubmed.ncbi.nlm.nih.gov/24635722/ | Primary sleep research abstract; autobiographical/episodic distinction |
 
 ## 9. Closure
