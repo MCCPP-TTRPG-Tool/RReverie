@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase B — visual synthesis underway; T05–T10 complete, T11 next.
+Phase B — visual synthesis underway; T05–T11 complete, T12 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -19,8 +19,9 @@ Phase B — visual synthesis underway; T05–T10 complete, T11 next.
 - T08 source research complete: [distortions and transforms](research/studies/T08-distortions-transforms/README.md). Operator taxonomy, displacement, masks, alpha and transition contracts; provisional minimum and test oracles, no code adopted.
 - T09 source research complete: [generative imagery beyond symmetry](research/studies/T09-generative-imagery/README.md). Stateless field generators versus evolving systems, proposed priorities and analytic oracles; no code adopted or simulation run.
 - T10 source research complete: [temporal feedback and visual synthesis](research/studies/T10-temporal-feedback/README.md). Pinned Hydra/projectM and historical MilkDrop guide, bounded history and transport proposals; no shader/preset executed.
+- T11 research complete: [media input/output](research/studies/T11-media-input-output/README.md). Pinned FFmpeg image-sequence implementation, browser media API evidence and source/export lifecycle proposals; no decode/encode or integration tested.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T10 complete; 10/32 substantive research tasks closed. T11 (media input/output) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T11 complete; 11/32 substantive research tasks closed. T12 (visual synthesis consolidation) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
