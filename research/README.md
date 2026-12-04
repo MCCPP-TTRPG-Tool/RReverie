@@ -1,6 +1,6 @@
 # Research charter
 
-Status: research campaign planned; no external study has yet been completed. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
+Status: research underway; T01 complete, T02 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
 
 ## Goal
 
