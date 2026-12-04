@@ -2,10 +2,11 @@
 
 Date: 2026-12-04
 
-Phase 0 — founding research frame.
+Phase 0 — Founding Pass I and II complete; awaiting first assignment.
 
 - Owner supplied the initial concept and repository.
-- Founding documents describe proposed capabilities, research questions and experiments.
+- Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
+- Pass II reviewed all six initial documents, challenged scope assumptions, compared four rival project shapes, and added 14 candidate acceptance scenarios. See [design-space review](docs/FOUNDING_PASS_II.md) and [scenario matrix](experiments/SCENARIO_MATRIX.md).
 - No executable program, schema, benchmarks, external code, assets, dependencies or license selection yet.
 - No external investigations completed; E01–E06 not run.
 - First assigned task pending.
@@ -19,5 +20,8 @@ Phase 0 — founding research frame.
 | D003 | Working direction | Independent text/visual tracks and human/agent authoring. |
 | D004 | Proposed guardrail | Accessibility overrides authored effects; original text stays available. |
 | D005 | Open | Technology, license, schema, integration, editor form, and production scope. |
+| D006 | Comparison hypothesis | Two independent instruments with a small optional shared player/compositor; compare with separate tools, offline media export, and full graph/timeline workshop. Not approved. |
+| D007 | Proposed boundary | Host retains authority over game conditions, knowledge, loading and consequences; presentation failures must not block it. |
+| D008 | Proposed distinction | Reader, composition and host clocks may differ; study explicit synchronization and interruption policy. |
 
 Do not treat a working direction as a ratified architecture. Update this file after substantive milestones with exact evidence references, decisions and blockers.
