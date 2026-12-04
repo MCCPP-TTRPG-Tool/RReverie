@@ -9,6 +9,8 @@ The broader working hypothesis is that these capabilities can share an authoring
 ## Starting points
 
 - [Founding brief](docs/FOUNDING_BRIEF.md) — intent, application space, and boundaries.
+- [Founding Pass II](docs/FOUNDING_PASS_II.md) — critical design-space review and rival project shapes.
+- [Scenario matrix](experiments/SCENARIO_MATRIX.md) — concrete candidate acceptance fixtures.
 - [Research charter](research/README.md) — evidence requirements, investigation queue, and review procedure.
 - [Experimental program](experiments/README.md) — candidate trials, fixtures, and acceptance evidence.
 - [Project status](STATUS.md) — current state and open decisions.
@@ -16,7 +18,7 @@ The broader working hypothesis is that these capabilities can share an authoring
 
 ## Status
 
-Phase 0: research framing. No application, dependencies, production engine, licensed external assets or validated runtime currently exist. The initial documents are proposals, not an implementation specification. The owner will supply the first task.
+Phase 0: both founding passes complete; awaiting the first owner-assigned task. No application, dependencies, production engine, licensed external assets or validated runtime currently exist. The initial documents are proposals, not an implementation specification. The owner will supply the first task.
 
 RReverie remains standalone until evidence justifies an integration or consolidation. Rodaycia is the first intended consumer, not a required dependency.
 
