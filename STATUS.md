@@ -2,14 +2,15 @@
 
 Date: 2026-12-04
 
-Phase 0 — Founding Pass I and II complete; awaiting first assignment.
+Phase 0 — founding passes and research roadmap complete; T01 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
 - Pass II reviewed all six initial documents, challenged scope assumptions, compared four rival project shapes, and added 14 candidate acceptance scenarios. See [design-space review](docs/FOUNDING_PASS_II.md) and [scenario matrix](experiments/SCENARIO_MATRIX.md).
 - No executable program, schema, benchmarks, external code, assets, dependencies or license selection yet.
 - No external investigations completed; E01–E06 not run.
-- First assigned task pending.
+- Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
+- T00 planning complete; 0/32 substantive research tasks closed. T01 (use-case and precedent survey) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
