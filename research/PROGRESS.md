@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T11 research complete; 11/32 substantive tasks closed. Phase A gate passed for desk research. T12 is next. No experiments performed.
+T00 planning and T01–T12 research complete; 12/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T13 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -20,7 +20,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T09 | Generative imagery beyond symmetry | COMPLETE | [Report](studies/T09-generative-imagery/README.md); two pinned source studies, nine generator families, 14 candidate checks; RD reuse rights unverified; no execution. |
 | T10 | Temporal feedback and visual synthesis | COMPLETE | [Report](studies/T10-temporal-feedback/README.md); two pinned runtime sources and historical MilkDrop guide, eight families, 14 candidate checks; no runtime execution. |
 | T11 | Media input/output | COMPLETE | [Report](studies/T11-media-input-output/README.md); pinned FFmpeg source, nine source families, five processing alternatives, 14 candidate checks; codec/host/export support untested. |
-| T12 | Visual synthesis consolidation | NOT STARTED | — |
+| T12 | Visual synthesis consolidation | COMPLETE | [Report](studies/T12-visual-synthesis-consolidation/README.md); 19 capability rows, five execution rivals, nine fixture briefs, 88 prior checks mapped to 20 clusters; no renderer selected. |
 | T13 | RSVP and reading research | NOT STARTED | — |
 | T14 | Existing RSVP software | NOT STARTED | — |
 | T15 | Text segmentation and layout | NOT STARTED | — |
@@ -44,7 +44,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 
 ## Phase gates
 
-A: [PASS — desk research only](gates/PHASE_A.md). B–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
+A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
 
 ## Experiments
 
