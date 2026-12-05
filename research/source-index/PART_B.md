@@ -1,0 +1,282 @@
+# Source index B — T15–T27
+
+Baseline c3ae8564e77831574fa7c538b83348989e05574c; extracted links are not independently verified citations. URL strings deduplicated within this section only; Markdown regex is not a complete parser. Relative link scan checks tracked paths only, not anchors.
+
+| Study | Blob SHA | URL strings |
+| --- | --- | ---: |
+| [T15](../studies/T15-text-segmentation-layout/README.md) | `286fd1ac9e0769b8cdbced0d91a895c9c727ae52` | 18 |
+| [T16](../studies/T16-temporal-typography/README.md) | `477b8f4260da1be3e972cd1457cea3e502476ae3` | 17 |
+| [T17](../studies/T17-text-consolidation/README.md) | `1af3163915cdc8b23607047d79a6aa6f491ecb32` | 0 |
+| [T18](../studies/T18-composition-software/README.md) | `2925b7be62c601e4c49c0cc7412a8155d70cc675` | 37 |
+| [T19](../studies/T19-timing-transport/README.md) | `43f842db0f6af530b5c5ce0cb873caf9cb94a777` | 13 |
+| [T20](../studies/T20-audiovisual-modulation/README.md) | `42eeb3ee75ed9c29c50f8c882d650a2831ae1d68` | 18 |
+| [T21](../studies/T21-human-agent-authoring/README.md) | `52f651f2ffd43cf95f244698553960381173e633` | 14 |
+| [T22](../studies/T22-runtime-delivery/README.md) | `ad9eb61c40f6f4f64631c7e17c62897f773ffbac` | 27 |
+| [T23](../studies/T23-combined-presentation-consolidation/README.md) | `7e6e629edba6e52bbdfc3755f9821b590131b308` | 0 |
+| [T24](../studies/T24-internal-visual-world-inventory/README.md) | `e2f20082371f965bbfdb90eef0775d7a51ebe6d7` | 40 |
+| [T25](../studies/T25-internal-audio-studio-inventory/README.md) | `bb2e9f8777b6a8e51e0f1562582f34149015d159` | 42 |
+| [T26](../studies/T26-host-integration-failure-containment/README.md) | `fd01ff257e4f960d08f0d50e0182a5652f8b415e` | 6 |
+| [T27](../studies/T27-rodaycia-presentation-briefs/README.md) | `b835069fe19ae63a7c6dc5f297920b080a205b86` | 6 |
+
+## Pins (20)
+- AcademySoftwareFoundation/OpenTimelineIO@802d79bf2d924c846d37e131fca35e8b2d0b270e — T18
+- MCCPP-TTRPG-Tool/ArtKit@9962d126c71729b93b571b27418dc854dd41b6c2 — T24
+- MCCPP-TTRPG-Tool/CommonGround@f17fbf71bf8f4220ba236a33cdaa9ea54783567c — T25
+- MCCPP-TTRPG-Tool/RFace@be1bb12bdf6fa34d7194b96db22a0b3d148ca151 — T24
+- MCCPP-TTRPG-Tool/RFoley@7d376c6270895d713294b542d3a1792cd9fab884 — T25
+- MCCPP-TTRPG-Tool/RGen@cc346d33f83dba93f909cd4120bc7c3018c166af — T24, T25, T26
+- MCCPP-TTRPG-Tool/RMIDI@5ae6e04e7a3e74e86296592b17f2e2d9e63d5886 — T25
+- MCCPP-TTRPG-Tool/RMap@d3609e6d049ff201d8be696b787572a9b550c4dc — T24, T26
+- MCCPP-TTRPG-Tool/RSynth@07c98454e5d4736c593fcfa59a905edee55dc91a — T25
+- MCCPP-TTRPG-Tool/RSynth@509611eca57601e36a0aee723ad7fad8ec06c724 — T25
+- MCCPP-TTRPG-Tool/RTraverse@3f956d20bf71ddf7c85cc35c413556e6e5b9eb59 — T24, T26
+- MCCPP-TTRPG-Tool/Resonance@a863ac62a98b7d93fdb8cb7057f3feff07d0f598 — T25
+- MCCPP-TTRPG-Tool/Rodaycia@cb16a94f792f651331f778c5686bea3c73f87c3b — T24, T27
+- MCCPP-TTRPG-Tool/Soundstage@0127eb271204c12f8f99b727f39de5ffabc238ad — T25
+- NatronGitHub/Natron@3afd2890df8d4b935195ce2738788430d3687247 — T18
+- georgealways/lil-gui@fbd4c363c5c1b158525b111d2716e37e4e10d9b8 — T21
+- hydra-synth/hydra-synth@9d29a9f4fd8f9081b9759943f38db36f05b9a88f — T18
+- meyda/meyda@ecf256616d43292c82cbf96e60a91b19ca10eb64 — T20
+- raysan5/raylib@4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7 — T22
+- synfig/synfig@ab42d3c5c11800844b9bff31b1e13b74032616eb — T18
+
+## URL strings (236)
+- <https://ableton.github.io/link/> — T20
+- <https://aubio.org/doc/latest/tempo_8h.html> — T20
+- <https://dblp.org/rec/conf/ACMdis/LeeJFH06.html> — T16
+- <https://derivative.ca/UserGuide/Licensing> — T18
+- <https://derivative.ca/UserGuide/TouchPlayer> — T18
+- <https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode/smoothingTimeConstant> — T20
+- <https://developer.mozilla.org/en-US/docs/Web/API/Animation/currentTime> — T16
+- <https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/currentTime> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/API/EXT_disjoint_timer_query> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/FontFaceSet/ready> — T15
+- <https://developer.mozilla.org/en-US/docs/Web/API/GPUDevice/limits> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/GPUDevice/lost> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/webglcontextrestored_event> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/API/Range/getClientRects> — T15
+- <https://developer.mozilla.org/en-US/docs/Web/API/TextMetrics> — T15
+- <https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API> — T16
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API/Video_processing_concepts> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/WEBGL_lose_context> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage?from=%40> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout> — T19
+- <https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/CORS_enabled_image> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/canvas> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_on_the_web> — T22
+- <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter> — T15
+- <https://docs.derivative.ca/Clone> — T18
+- <https://docs.derivative.ca/Custom_Parameters> — T18
+- <https://docs.derivative.ca/Operator_Family> — T18
+- <https://docs.derivative.ca/Terminology> — T18
+- <https://docs.derivative.ca/Time_COMP> — T18
+- <https://docs.godotengine.org/en/4.4/classes/class_editorundoredomanager.html> — T21
+- <https://docs.godotengine.org/en/4.4/classes/class_undoredo.html> — T21
+- <https://docs.godotengine.org/en/4.5/classes/class_richtextlabel.html> — T16
+- <https://docs.godotengine.org/en/4.5/classes/class_textserver.html> — T16
+- <https://emscripten.org/docs/getting_started/FAQ.html?highlight=single_file> — T22
+- <https://emscripten.org/docs/porting/files/packaging_files.html> — T22
+- <https://emscripten.org/docs/porting/multimedia_and_graphics/OpenGL-support.html> — T22
+- <https://emscripten.org/docs/tools_reference/settings_reference.html> — T22
+- <https://example.invalid/a-b> — T15
+- <https://files.magicmusicvisuals.com/UsersGuide/Magic_UsersGuide.html> — T18
+- <https://gafferongames.com/post/fix_your_timestep/> — T19
+- <https://github.com/Ableton/link> — T20
+- <https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/802d79bf2d924c846d37e131fca35e8b2d0b270e/LICENSE.txt> — T18
+- <https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/802d79bf2d924c846d37e131fca35e8b2d0b270e/src/opentimelineio/clip.h> — T18
+- <https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/802d79bf2d924c846d37e131fca35e8b2d0b270e/src/opentimelineio/timeline.h> — T18
+- <https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/802d79bf2d924c846d37e131fca35e8b2d0b270e/src/opentimelineio/track.h> — T18
+- <https://github.com/AcademySoftwareFoundation/OpenTimelineIO/tree/802d79bf2d924c846d37e131fca35e8b2d0b270e> — T18
+- <https://github.com/georgealways/lil-gui/blob/fbd4c363c5c1b158525b111d2716e37e4e10d9b8/LICENSE.md> — T21
+- <https://github.com/georgealways/lil-gui/blob/fbd4c363c5c1b158525b111d2716e37e4e10d9b8/src/Controller.js> — T21
+- <https://github.com/georgealways/lil-gui/blob/fbd4c363c5c1b158525b111d2716e37e4e10d9b8/src/Controller.js#L351-L385> — T21
+- <https://github.com/georgealways/lil-gui/blob/fbd4c363c5c1b158525b111d2716e37e4e10d9b8/src/GUI.js#L281-L364> — T21
+- <https://github.com/georgealways/lil-gui/tree/fbd4c363c5c1b158525b111d2716e37e4e10d9b8> — T21
+- <https://github.com/hydra-synth/hydra-synth/tree/9d29a9f4fd8f9081b9759943f38db36f05b9a88f> — T18
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/blob/9962d126c71729b93b571b27418dc854dd41b6c2/AGENT-TOOL-MAP.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/blob/9962d126c71729b93b571b27418dc854dd41b6c2/ASSET-COMPOSITION.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/blob/9962d126c71729b93b571b27418dc854dd41b6c2/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/blob/9962d126c71729b93b571b27418dc854dd41b6c2/src/ArtKit.Core/AssetComposition.cs> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/blob/9962d126c71729b93b571b27418dc854dd41b6c2/VIDEO-FRAME-EXTRACTION.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/ArtKit/tree/9962d126c71729b93b571b27418dc854dd41b6c2> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/blob/f17fbf71bf8f4220ba236a33cdaa9ea54783567c/discussions/TEMP_Domain_Workshops_2026-12-02.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/blob/f17fbf71bf8f4220ba236a33cdaa9ea54783567c/investigations/15_Engineering_Authoring_Integration_Evidence_Contracts.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/blob/f17fbf71bf8f4220ba236a33cdaa9ea54783567c/prototype-studies/Music/01_RMIDI_and_Resonance_Musical_Structure.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/blob/f17fbf71bf8f4220ba236a33cdaa9ea54783567c/prototype-studies/Music/02_RSynth_and_Soundstage_Sound_in_Space.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/blob/f17fbf71bf8f4220ba236a33cdaa9ea54783567c/README.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/CommonGround/tree/f17fbf71bf8f4220ba236a33cdaa9ea54783567c> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/blob/a863ac62a98b7d93fdb8cb7057f3feff07d0f598/bridge.py> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/blob/a863ac62a98b7d93fdb8cb7057f3feff07d0f598/data/example-agent-request.json> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/blob/a863ac62a98b7d93fdb8cb7057f3feff07d0f598/engine.py> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/blob/a863ac62a98b7d93fdb8cb7057f3feff07d0f598/mixer.js> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/blob/a863ac62a98b7d93fdb8cb7057f3feff07d0f598/README.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Resonance/tree/a863ac62a98b7d93fdb8cb7057f3feff07d0f598> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RFace/blob/be1bb12bdf6fa34d7194b96db22a0b3d148ca151/integration/TRIAL_15B_HARDWARE_CHECK.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RFace/blob/be1bb12bdf6fa34d7194b96db22a0b3d148ca151/runtime/ASSET_CONTRACT.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RFace/blob/be1bb12bdf6fa34d7194b96db22a0b3d148ca151/runtime/runtime.js> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RFace/tree/be1bb12bdf6fa34d7194b96db22a0b3d148ca151> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RFoley/blob/7d376c6270895d713294b542d3a1792cd9fab884/creator/Constraints.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RFoley/blob/7d376c6270895d713294b542d3a1792cd9fab884/prototype/pilot_queue.json> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RFoley/blob/7d376c6270895d713294b542d3a1792cd9fab884/prototype/README.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RFoley/blob/7d376c6270895d713294b542d3a1792cd9fab884/prototype/review.html> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RFoley/tree/7d376c6270895d713294b542d3a1792cd9fab884> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/artkit/portrait_kinds.csv> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/artkit/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/generator/portraits.py> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/pilot/pilot_out/moments.csv> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/Provisional%20Studio%20Foundations/Studio_Foundations_Decisions_v0.8.1.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/Provisional%20Studio%20Foundations/Studio_Foundations_Decisions_v0.8.1.md#L247> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/blob/cc346d33f83dba93f909cd4120bc7c3018c166af/toy_city/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RGen/tree/cc346d33f83dba93f909cd4120bc7c3018c166af> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/docs/BRIDGES.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/exports/gate-g4/example-map.svg> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/src/export/contextPack.ts> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/src/export/contextPack.ts#L42-L48> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/src/export/nativeJson.ts> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/src/export/pngExport.ts> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/blob/d3609e6d049ff201d8be696b787572a9b550c4dc/src/export/svgExport.ts> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMap/tree/d3609e6d049ff201d8be696b787572a9b550c4dc> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/midi_export.py> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/README.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/score_compile.py> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/score.py> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/scores/teental-theka.json> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/blob/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886/scores/teental-theka.rscore.json> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RMIDI/tree/5ae6e04e7a3e74e86296592b17f2e2d9e63d5886> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/agent_library/export/canon.json> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/agent_library/export/ledger.json> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/agent_library/export/people.json> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/agent_library/export/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/creator/Rodaycia.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/notes/Rodaycia_Creator_Statements.md#L417-L421> — T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/notes/Rodaycia_Creator_Statements.md#L492-L496> — T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/notes/Rodaycia_Creator_Statements.md#L532-L534> — T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/notes/Rodaycia_Creator_Statements.md#L593-L598> — T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/stories/revised/A%20Household%20Matter.md> — T24, T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/blob/cb16a94f792f651331f778c5686bea3c73f87c3b/stories/revised/INDEX.md> — T24, T27
+- <https://github.com/MCCPP-TTRPG-Tool/Rodaycia/tree/cb16a94f792f651331f778c5686bea3c73f87c3b> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/core/events.cpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/core/events.hpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/core/manifest.cpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/core/render.cpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/core/render.hpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/experiments/v0.2.2/P1_09C_Portable_Verification_Report.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/07c98454e5d4736c593fcfa59a905edee55dc91a/portable/bridge_v3.cpp> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/509611eca57601e36a0aee723ad7fad8ec06c724/handoff/Codex_RFoley_RSynth_Handoff_v0.2.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/509611eca57601e36a0aee723ad7fad8ec06c724/integration/Game_Event_Specification.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/509611eca57601e36a0aee723ad7fad8ec06c724/provisional/hybrid-spec/P01_Implementation_Extension_Points.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/509611eca57601e36a0aee723ad7fad8ec06c724/provisional/hybrid-spec/P09_RFoley_Interchange_and_Provenance.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/blob/509611eca57601e36a0aee723ad7fad8ec06c724/README.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/tree/07c98454e5d4736c593fcfa59a905edee55dc91a> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RSynth/tree/509611eca57601e36a0aee723ad7fad8ec06c724> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/artkit/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/Cross-Prototype%20Experiments/RFace/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/data/injuries.js> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/README.md> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/spike3d.js> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/spike3d.js#L1512-L1541> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/spike3d.js#L1786> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/ui/main.js> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/ui/main.js#L92-L133> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/world/runfile.js> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/blob/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59/lab/world/runfile.js#L10-L42> — T26
+- <https://github.com/MCCPP-TTRPG-Tool/RTraverse/tree/3f956d20bf71ddf7c85cc35c413556e6e5b9eb59> — T24
+- <https://github.com/MCCPP-TTRPG-Tool/Soundstage/blob/0127eb271204c12f8f99b727f39de5ffabc238ad/soundstage_v053_technical_reference.md> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Soundstage/blob/0127eb271204c12f8f99b727f39de5ffabc238ad/Soundstage%20v0.5.3.html> — T25
+- <https://github.com/MCCPP-TTRPG-Tool/Soundstage/tree/0127eb271204c12f8f99b727f39de5ffabc238ad> — T25
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/extractors/energy.ts> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/extractors/extractorUtilities.ts> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/extractors/loudness.ts> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/extractors/rms.ts> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/extractors/spectralCentroid.ts> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/main.ts#L350-L435> — T20
+- <https://github.com/meyda/meyda/blob/ecf256616d43292c82cbf96e60a91b19ca10eb64/src/meyda-wa.ts#L115-L205> — T20
+- <https://github.com/meyda/meyda/blob/main/docs/audio-features.md> — T20
+- <https://github.com/meyda/meyda/tree/ecf256616d43292c82cbf96e60a91b19ca10eb64> — T20
+- <https://github.com/NatronGitHub/Natron/blob/3afd2890df8d4b935195ce2738788430d3687247/Engine/NodeGroup.h> — T18
+- <https://github.com/NatronGitHub/Natron/blob/3afd2890df8d4b935195ce2738788430d3687247/Engine/NodeSerialization.h#L273-L365> — T18
+- <https://github.com/NatronGitHub/Natron/blob/3afd2890df8d4b935195ce2738788430d3687247/LICENSE.txt> — T18
+- <https://github.com/NatronGitHub/Natron/tree/3afd2890df8d4b935195ce2738788430d3687247> — T18
+- <https://github.com/raysan5/raylib/blob/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7/examples/core/core_window_web.c> — T22
+- <https://github.com/raysan5/raylib/blob/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7/examples/shaders/shaders_texture_outline.c> — T22
+- <https://github.com/raysan5/raylib/blob/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7/LICENSE> — T22
+- <https://github.com/raysan5/raylib/blob/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7/src/CMakeLists.txt> — T22
+- <https://github.com/raysan5/raylib/blob/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7/src/raylib.h#L1056-L1082> — T22
+- <https://github.com/raysan5/raylib/tree/4d0d6fb9d0f844285c9f36f02c642e1a51f0f8f7> — T22
+- <https://github.com/synfig/synfig/blob/ab42d3c5c11800844b9bff31b1e13b74032616eb/LICENSE> — T18
+- <https://github.com/synfig/synfig/blob/ab42d3c5c11800844b9bff31b1e13b74032616eb/synfig-core/src/synfig/layers/layer_pastecanvas.cpp#L308-L318> — T18
+- <https://github.com/synfig/synfig/blob/ab42d3c5c11800844b9bff31b1e13b74032616eb/synfig-core/src/synfig/layers/layer_pastecanvas.h> — T18
+- <https://github.com/synfig/synfig/blob/ab42d3c5c11800844b9bff31b1e13b74032616eb/synfig-core/src/synfig/valuenode.h#L187-L231> — T18
+- <https://github.com/synfig/synfig/blob/ab42d3c5c11800844b9bff31b1e13b74032616eb/synfig-core/src/synfig/valuenodes/valuenode_animated.h> — T18
+- <https://github.com/synfig/synfig/tree/ab42d3c5c11800844b9bff31b1e13b74032616eb> — T18
+- <https://gstreamer.freedesktop.org/documentation/additional/design/seeking.html> — T19
+- <https://gstreamer.freedesktop.org/documentation/additional/design/synchronisation.html> — T19
+- <https://gstreamer.freedesktop.org/documentation/application-development/advanced/clocks.html> — T19
+- <https://harfbuzz.github.io/clusters.html> — T15
+- <https://harfbuzz.github.io/shaping-and-shape-plans.html> — T15
+- <https://json-schema.org/draft/2020-12/json-schema-validation> — T21
+- <https://json-schema.org/understanding-json-schema/reference/annotations> — T21
+- <https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101> — T16
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/116> — T16
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117> — T16
+- <https://librosa.org/doc/latest/auto_tutorials/01-intro/06-rhythm.html> — T20
+- <https://librosa.org/doc/main/auto_tutorials/01-intro/05-onsets.html> — T20
+- <https://lil-gui.georgealways.com/> — T21
+- <https://magicmusicvisuals.com/features> — T18
+- <https://magicmusicvisuals.com/purchase> — T18
+- <https://meyda.js.org/reference/modules/Meyda.html> — T20
+- <https://natron.readthedocs.io/en/rb-2.5/guide/getstarted-about-mainconcepts.html> — T18
+- <https://natron.readthedocs.io/en/rb-2.6/maintainers/overview.html> — T18
+- <https://natron.readthedocs.io/en/v2.4.2/devel/groups.html> — T18
+- <https://natron.readthedocs.io/en/v2.4.2/guide/getstarted-environment-nodes.html> — T18
+- <https://opentimelineio.readthedocs.io/en/latest/tutorials/otio-timeline-structure.html> — T18
+- <https://opentimelineio.readthedocs.io/en/latest/tutorials/time-ranges.html> — T18
+- <https://opentimelineio.readthedocs.io/en/v0.18.1/tutorials/feature-matrix.html> — T18
+- <https://playwright.dev/docs/browsers> — T22
+- <https://playwright.dev/docs/test-use-options> — T22
+- <https://renpy.org/doc/html/text.html> — T16
+- <https://simogo.com/work/device-6/> — T16
+- <https://tc39.es/ecma402/2026/> — T15
+- <https://tweakpane.github.io/docs/input-bindings/> — T21
+- <https://tweakpane.github.io/docs/migration/v4/> — T21
+- <https://tweakpane.github.io/docs/misc/> — T21
+- <https://unicode-org.github.io/icu/userguide/boundaryanalysis/> — T15
+- <https://unicode-org.github.io/icu/userguide/boundaryanalysis/break-rules.html> — T15
+- <https://wiki.synfig.org/Layers> — T18
+- <https://wiki.synfig.org/ValueNodes> — T18
+- <https://www.cs.cmu.edu/~hudson/research.html> — T16
+- <https://www.cs.cmu.edu/~johnny/kt/> — T16
+- <https://www.raylib.com/index.html> — T22
+- <https://www.rfc-editor.org/rfc/rfc6902.html> — T21
+- <https://www.unicode.org/reports/tr14/> — T15
+- <https://www.unicode.org/reports/tr15/> — T15
+- <https://www.unicode.org/reports/tr29/> — T15
+- <https://www.unicode.org/reports/tr44/> — T15
+- <https://www.unicode.org/reports/tr9/index.html> — T15
+- <https://www.w3.org/International/articles/inline-bidi-markup/> — T15
+- <https://www.w3.org/TR/2021/REC-webaudio-20210617/> — T20
+- <https://www.w3.org/TR/2026/CRD-webvtt1-20260520/> — T16
+- <https://www.w3.org/TR/2026/WD-webaudio-1.1-20260922/> — T20
+- <https://www.w3.org/TR/css-text-3/> — T15
+- <https://www.w3.org/TR/epub-33/> — T16
+- <https://www.w3.org/TR/epub-rs-33/> — T16
+- <https://www.w3.org/TR/hr-time/> — T19
+- <https://www.w3.org/TR/media-timed-events/> — T19
+- <https://www.w3.org/TR/wcag/> — T15
+- <https://www.w3.org/TR/web-animations-1/> — T19
+- <https://www.w3.org/WAI/media/av/captions/> — T16
+- <https://www.w3.org/WAI/media/av/transcripts/> — T16
+- <https://www.wiki.synfig.org/Paste_Canvas> — T18
+- <https://www.wiki.synfig.org/Waypoints> — T18
+
+## Unresolved relative destinations (0)
+None detected.
