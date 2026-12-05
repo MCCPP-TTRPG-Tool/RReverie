@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T15 research complete; 15/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T16 is next. No experiments performed.
+T00 planning and T01–T16 research complete; 16/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T17 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -24,7 +24,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T13 | RSVP and reading research | COMPLETE | [Report](studies/T13-rsvp-reading-research/README.md); 18 evidence entries (two marketing), seven presentation models, 12 candidate E04 checks; no optimal rate or efficacy claim. |
 | T14 | Existing RSVP software | COMPLETE | [Report](studies/T14-existing-rsvp-software/README.md); three pinned readers, four scope rivals, five scheduling models, 12 candidate checks; license/patent and runtime gaps recorded. |
 | T15 | Text segmentation and layout | COMPLETE | [Report](studies/T15-text-segmentation-layout/README.md); 17 evidence entries, five segmentation rivals, 16 original micro-fixtures, 14 candidate checks; Unicode/layout conformance not tested. |
-| T16 | Temporal typography and narrative delivery | NOT STARTED | — |
+| T16 | Temporal typography and narrative delivery | COMPLETE | [Report](studies/T16-temporal-typography/README.md); 16 evidence entries, three intent policies, 13 operation families, seven vignette briefs, 14 candidate checks; no runtime or human trial. |
 | T17 | Text consolidation | NOT STARTED | — |
 | T18 | Composition software | NOT STARTED | — |
 | T19 | Timing and transport | NOT STARTED | — |
