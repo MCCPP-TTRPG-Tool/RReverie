@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase E complete — documentary gate passed; Phase F next (T28).
+Phase F — experimental design and decision support underway; T28 complete, T29 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -40,8 +40,9 @@ Phase E complete — documentary gate passed; Phase F next (T28).
 - T26 research complete: [host integration and failure containment](research/studies/T26-host-integration-failure-containment/README.md). Pinned authority/render/replay evidence, candidate host contract, 12 mock fixtures; actual adapter and runtime isolation unverified.
 - T27 complete: [Rodaycia presentation briefs](research/studies/T27-rodaycia-presentation-briefs/README.md). Five grounded proposals and simpler alternatives, source anchors and host constraints; no approved canon, media or execution.
 - [Phase E gate](research/gates/PHASE_E.md) passed for documentary criteria only; integration, asset rights and runtime hard gates remain unverified.
+- T28 complete: [evidence, license, reuse and gap audit](research/studies/T28-evidence-license-reuse-audit/README.md) and [source index](research/SOURCE_INDEX.md). All 27 earlier reports indexed, selected source/notice gaps rechecked, reuse/risk dispositions; no legal, runtime or asset clearance.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T27 complete; 27/32 substantive research tasks closed. T28 (evidence, license, reuse and gap audit) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T28 complete; 28/32 substantive research tasks closed. T29 (complete experimental specification) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
