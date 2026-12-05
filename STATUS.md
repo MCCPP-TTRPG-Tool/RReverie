@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase D — composition, playback and authoring underway; T18–T22 complete, T23 next.
+Phase D complete — documentary gate passed; Phase E next (T24).
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -33,8 +33,10 @@ Phase D — composition, playback and authoring underway; T18–T22 complete, T2
 - T20 research complete: [audiovisual modulation](research/studies/T20-audiovisual-modulation/README.md). Pinned Meyda study, authored/shared/recorded/live control alternatives, signal units, timing and smoothing; no audio analysis or integration run.
 - T21 research complete: [human and agent authoring](research/studies/T21-human-agent-authoring/README.md). Pinned lil-gui study, catalog/manifest/edit/trace candidates, eight equivalent workflow briefs and preview/undo boundaries; no runtime or schema approved.
 - T22 research complete: [runtime and delivery alternatives](research/studies/T22-runtime-delivery/README.md). Pinned raylib study, runtime/dependency matrix, offline and portable profiles, six workload groups and measurement plan; no builds or benchmarks.
+- T23 synthesis complete: [combined presentation consolidation](research/studies/T23-combined-presentation-consolidation/README.md). A–D provisional comparison, 71 checks mapped to 20 clusters, [E05](experiments/E05_MODULATION_DRAFT.md) and [E06](experiments/E06_COMPOSITION_DRAFT.md) drafts; no execution.
+- [Phase D gate](research/gates/PHASE_D.md) passed for documentary criteria only; internal compatibility and runtime hard gates unverified.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T22 complete; 22/32 substantive research tasks closed. T23 (combined presentation consolidation) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T23 complete; 23/32 substantive research tasks closed. T24 (internal visual and world inventory) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
