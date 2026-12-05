@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T29 research complete; 29/32 substantive tasks closed. Phases A–E gates passed for documentary criteria. T30 is next. No experiments performed.
+T00 planning and T01–T30 research complete; 30/32 substantive tasks closed. Phases A–F gates passed for documentary criteria. T31 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -38,13 +38,13 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T27 | Rodaycia-specific presentation briefs | COMPLETE | [Report](studies/T27-rodaycia-presentation-briefs/README.md); five briefs, four returned-text source anchors, simpler/neutral variants, ten cross-reference checks; no canon/asset approval or output. |
 | T28 | Evidence, license, reuse and gap audit | COMPLETE | [Report](studies/T28-evidence-license-reuse-audit/README.md); [source index](SOURCE_INDEX.md) of 27 reports, 459 URL strings, 35 commit references; 22 external/12 internal dispositions, 18 reconciliations and 18 risks; targeted notice checks, no reuse or execution cleared. |
 | T29 | Complete experimental specification | COMPLETE | [Report](studies/T29-complete-experimental-specification/README.md); [specification](../experiments/SPECIFICATION.md), [visual reference specs](../experiments/E01_E03_VISUAL_SPEC.md), [traceability](../experiments/TRACEABILITY.md): six commissions, 14 scenarios, 270 unique check IDs, proposed runner/tolerances; no implementation or execution. |
-| T30 | Compare architecture and prioritize implementation | NOT STARTED | — |
+| T30 | Compare architecture and prioritize implementation | COMPLETE | [Report](studies/T30-architecture-priorities/README.md); [decision matrix](DECISION_MATRIX.md), conditional A-to-B posture, D rival, C deferred, M0–M7 milestones and falsifiers; no architecture approved. |
 | T31 | Critical review of all material | NOT STARTED | — |
 | T32 | Final research synthesis and implementation handoff | NOT STARTED | — |
 
 ## Phase gates
 
-A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E: [PASS — documentary synthesis only](gates/PHASE_E.md). F–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
+A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E: [PASS — documentary synthesis only](gates/PHASE_E.md). F: [PASS — documentary synthesis only](gates/PHASE_F.md). G pending. Each gate is checked at the end of its phase using the roadmap criteria.
 
 ## Experiments
 
