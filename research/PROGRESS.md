@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T21 research complete; 21/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T22 is next. No experiments performed.
+T00 planning and T01–T22 research complete; 22/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T23 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -30,7 +30,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T19 | Timing and transport | COMPLETE | [Report](studies/T19-timing-transport/README.md); 13 references, five rival transport models, cue ordering, lifecycle/seek rules, 16 candidate checks and prospective timing criteria; no runtime measurements. |
 | T20 | Audiovisual modulation | COMPLETE | [Report](studies/T20-audiovisual-modulation/README.md); pinned Meyda source, four modulation rivals, signal/clock contract, six fixtures and 14 candidate checks; no analysis or output run. |
 | T21 | Human and agent authoring | COMPLETE | [Report](studies/T21-human-agent-authoring/README.md); pinned lil-gui source, three authoring rivals, eight equivalent workflows, candidate manifest/edit/trace and 14 checks; no schema or UI implemented. |
-| T22 | Runtime and delivery alternatives | NOT STARTED | — |
+| T22 | Runtime and delivery alternatives | COMPLETE | [Report](studies/T22-runtime-delivery/README.md); pinned raylib study, eight runtime rivals, five delivery profiles, six workload groups, 15 checks and proposed measurement plan; no benchmarks or builds. |
 | T23 | Combined presentation consolidation | NOT STARTED | — |
 | T24 | Internal visual and world inventory | NOT STARTED | — |
 | T25 | Internal audio and studio inventory | NOT STARTED | — |
