@@ -1,6 +1,6 @@
 # Research charter
 
-Status: research underway; T01–T31 closed (T31 with review-depth gap), Phases A–F gates passed for documentary criteria, T32 next. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
+Status: research underway; T01–T32 closed; Phases A–F documentary PASS, Phase G CONDITIONAL (T31 review-depth gap). No automatic next task. See [roadmap](ROADMAP.md) for the ordered tasks and finish criteria and [progress ledger](PROGRESS.md) for current status.
 
 ## Goal
 
@@ -31,6 +31,8 @@ All subsequent investigations should carry forward the proposed [T02 accessibili
 [T30](studies/T30-architecture-priorities/README.md) completes the [decision matrix](DECISION_MATRIX.md) and candidate milestone sequence; [Phase F gate](gates/PHASE_F.md) passed for documentary criteria only. No architecture or implementation approved.
 
 [T31](studies/T31-critical-review/README.md) records the bounded critical review, corrections and carried gaps; no independent or exhaustive audit claimed.
+
+[T32](studies/T32-final-synthesis-handoff/README.md) closes the campaign with [final review](FINAL_REVIEW.md), [implementation handoff](IMPLEMENTATION_HANDOFF.md) and [conditional Phase G gate](gates/PHASE_G.md). Future work requires owner commission; all experiments NOT RUN.
 
 ## Evidence protocol
 
