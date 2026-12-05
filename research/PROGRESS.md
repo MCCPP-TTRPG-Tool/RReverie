@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T16 research complete; 16/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T17 is next. No experiments performed.
+T00 planning and T01–T17 research complete; 17/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T18 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -25,7 +25,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T14 | Existing RSVP software | COMPLETE | [Report](studies/T14-existing-rsvp-software/README.md); three pinned readers, four scope rivals, five scheduling models, 12 candidate checks; license/patent and runtime gaps recorded. |
 | T15 | Text segmentation and layout | COMPLETE | [Report](studies/T15-text-segmentation-layout/README.md); 17 evidence entries, five segmentation rivals, 16 original micro-fixtures, 14 candidate checks; Unicode/layout conformance not tested. |
 | T16 | Temporal typography and narrative delivery | COMPLETE | [Report](studies/T16-temporal-typography/README.md); 16 evidence entries, three intent policies, 13 operation families, seven vignette briefs, 14 candidate checks; no runtime or human trial. |
-| T17 | Text consolidation | NOT STARTED | — |
+| T17 | Text consolidation | COMPLETE | [Report](studies/T17-text-consolidation/README.md); 16 capability rows, seven presentation rivals, 52 checks mapped to 18 clusters; [E04 draft](../experiments/E04_TEXT_SEQUENCER_DRAFT.md) with nine fixture groups, exact 120-word source and S05–S07 procedures; not run. |
 | T18 | Composition software | NOT STARTED | — |
 | T19 | Timing and transport | NOT STARTED | — |
 | T20 | Audiovisual modulation | NOT STARTED | — |
@@ -44,7 +44,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 
 ## Phase gates
 
-A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
+A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
 
 ## Experiments
 
