@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase F — experimental design and decision support underway; T28–T29 complete, T30 next.
+Phase F complete for documentary criteria; T30 complete, T31 critical review next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -43,7 +43,8 @@ Phase F — experimental design and decision support underway; T28–T29 complet
 - T28 complete: [evidence, license, reuse and gap audit](research/studies/T28-evidence-license-reuse-audit/README.md) and [source index](research/SOURCE_INDEX.md). All 27 earlier reports indexed, selected source/notice gaps rechecked, reuse/risk dispositions; no legal, runtime or asset clearance.
 - T29 complete: [experimental specification](experiments/SPECIFICATION.md), [visual reference cases](experiments/E01_E03_VISUAL_SPEC.md), [traceability](experiments/TRACEABILITY.md) and [report](research/studies/T29-complete-experimental-specification/README.md). All six commissions, 14 scenarios and 270 check IDs dispositioned; proposed runner and commands not implemented or executed.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T29 complete; 29/32 substantive research tasks closed. T30 (architecture comparison and implementation priorities) next. No experimental execution authorized by planning alone.
+- T30 complete: [architecture priorities](research/studies/T30-architecture-priorities/README.md), [decision matrix](research/DECISION_MATRIX.md), and [Phase F gate](research/gates/PHASE_F.md). Conditional independent-first posture, optional compositor if justified, offline rival retained, full workshop deferred. No architecture approved.
+- T00 planning and T01–T30 complete; 30/32 substantive research tasks closed. T31 critical review next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
@@ -57,5 +58,6 @@ Phase F — experimental design and decision support underway; T28–T29 complet
 | D006 | Comparison hypothesis | Two independent instruments with a small optional shared player/compositor; compare with separate tools, offline media export, and full graph/timeline workshop. Not approved. |
 | D007 | Proposed boundary | Host retains authority over game conditions, knowledge, loading and consequences; presentation failures must not block it. |
 | D008 | Proposed distinction | Reader, composition and host clocks may differ; study explicit synchronization and interruption policy. |
+| D009 | Conditional recommendation | Begin with independent experimental instruments (A); test optional compositor (B), retain offline rival (D), defer full workshop (C). T30, not owner approval. |
 
 Do not treat a working direction as a ratified architecture. Update this file after substantive milestones with exact evidence references, decisions and blockers.
