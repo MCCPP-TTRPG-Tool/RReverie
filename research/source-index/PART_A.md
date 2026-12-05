@@ -1,0 +1,276 @@
+# Source index A — T01–T14
+
+Baseline c3ae8564e77831574fa7c538b83348989e05574c; extracted links are not independently verified citations. URL strings deduplicated within this section only; Markdown regex is not a complete parser. Relative link scan checks tracked paths only, not anchors.
+
+| Study | Blob SHA | URL strings |
+| --- | --- | ---: |
+| [T01](../studies/T01-use-cases/README.md) | `555bba24bf7e17c479550255b497591fdf9ce48e` | 21 |
+| [T02](../studies/T02-accessibility/README.md) | `b6ed1bcd06c7206c3c8fc84a386b9356196398a6` | 15 |
+| [T03](../studies/T03-art-history/README.md) | `3dd7d213517d6a59afcd6f2007b85c9091e626e3` | 19 |
+| [T04](../studies/T04-perceptual-storytelling/README.md) | `5aaea0f4aa11f0f466814062ce706208a62afd37` | 15 |
+| [T05](../studies/T05-radial-mathematics/README.md) | `ef0aa4fac9efcf3fe028ef136b2e8e1c5f5029c0` | 9 |
+| [T06](../studies/T06-generative-geometry/README.md) | `36de8d88fb27d664f229095b8bdfb7788287519d` | 30 |
+| [T07](../studies/T07-kaleidoscope-algorithms/README.md) | `6419845a54db6b9f4d45f3cc6cf931cb4e6b67a4` | 18 |
+| [T08](../studies/T08-distortions-transforms/README.md) | `dab3af59c01af7965c8a9097cc8b7dfb13b1c42e` | 16 |
+| [T09](../studies/T09-generative-imagery/README.md) | `e3cf2244c6650cf62406e97ff6424b034a124cfe` | 17 |
+| [T10](../studies/T10-temporal-feedback/README.md) | `4f03f646bef7a64252f06a3f0f7e82f9fb6e1f3f` | 19 |
+| [T11](../studies/T11-media-input-output/README.md) | `e465c0708d315581c247f511be8202026f961bb9` | 23 |
+| [T12](../studies/T12-visual-synthesis-consolidation/README.md) | `52747834ad90cb80ef73a49c9ece47247872cf4e` | 0 |
+| [T13](../studies/T13-rsvp-reading-research/README.md) | `9e89ce63ec0ffb1d2e90febb9308f784c0b9d73f` | 18 |
+| [T14](../studies/T14-existing-rsvp-software/README.md) | `70b3265a24bdac9b3966c95e70f91832f385e66f` | 23 |
+
+## Pins (16)
+- Auburn/FastNoiseLite@785f37a9ad76e283586a379675085f2063ae03f7 — T09
+- FFmpeg/FFmpeg@c707d0ca3164d6abd6dca3df97304d6feef0faf4 — T11
+- alegrez/rsvp-reader@d3938a7185073096d737e2d64cdc8e8c027e11cb — T14
+- daniel-pimenta-cc/ledor@00c23e335e2e7d31f3aab7053e5d1bbb403770ed — T14
+- gl-transitions/gl-transitions@ac24d9b2592056150fa83aa19ff13c9f3cce5017 — T07, T08
+- hydra-synth/hydra-synth@9d29a9f4fd8f9081b9759943f38db36f05b9a88f — T07, T08, T10
+- jonobr1/two.js@edd95a9d6f1ed62d0147777fc9b2922725cf2323 — T06
+- lejeunerenard/reaction-diffusion@e0d1f4a964febc63dca1958704e0bcc2493e7392 — T09
+- milkdrop2077/MilkDrop3@6b39088f789441e18cc1665519ee7ffe439cece5 — T10
+- mrdoob/three.js@d35bf7c7306c60192bd6e0b44152aa1d9108142a — T07
+- paperjs/paper.js@0d1446a1bb040e3c87533b28bcc384d87663587b — T06
+- pasky/speedread@375214f3dcff0082770f26b3e503ac299a41c6d4 — T14
+- pixijs/pixijs@5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5 — T08
+- processing/p5.js@f07abf5a2b0a2e4b91fb8c0ef5c907d5371370dc — T06
+- processing/processing4@fed1d3adc613ff3a6d690f553dac59bd5a50faaa — T06
+- projectM-visualizer/projectm@9e26f5b5bf89b015f197a16a61bcb21f4946d985 — T10
+
+## URL strings (233)
+- <https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1997.22/> — T03
+- <https://bounthavy.com/en/interview-with-ian-dallas-on-what-remains-of-edith-finch/> — T01
+- <https://cinemontage.org/maya-derens-meshes/> — T04
+- <https://collection.nfb.ca/film/synchromy> — T04
+- <https://creations.bethesda.net/en/skyrim/details/3415845e-001b-455d-bfe3-a7fe1cb22417/Lore_Based_Loading_Screens__PS4_/details> — T01
+- <https://cs.uesp.net/wiki/Load_Screen> — T01
+- <https://developer.apple.com/help/app-store-connect/manage-app-accessibility/reduced-motion-evaluation-criteria> — T02
+- <https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images> — T07
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/captureStream> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/canPlayType> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback> — T07, T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/Media_Capabilities_API> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API> — T14
+- <https://developer.mozilla.org/en-US/docs/Web/API/VideoFrame> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API/Using_the_WebCodecs_API> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API/Video_processing_concepts> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/texImage2D> — T07
+- <https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/texParameter> — T07
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/createImageBitmap> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame> — T14
+- <https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout> — T14
+- <https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking/Introduction> — T08
+- <https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion> — T02
+- <https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/CORS_enabled_image> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_as_an_image> — T11
+- <https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDisplacementMap> — T08
+- <https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-5-implementing-improved-perlin-noise> — T09
+- <https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps> — T05
+- <https://doi.org/10.1080/01449290110069400> — T13
+- <https://doi.org/10.1111/1467-9817.12417> — T13
+- <https://doi.org/10.1145/133994.134003> — T08
+- <https://doi.org/10.1145/237170.237267> — T09
+- <https://doi.org/10.1145/3313831.3376766> — T13
+- <https://doi.org/10.1177/0956797614531148> — T13
+- <https://doi.org/10.1177/1529100615623267> — T13
+- <https://ffmpeg.org/ffmpeg-formats.html> — T11
+- <https://ffmpeg.org/ffprobe.html> — T11
+- <https://ffmpeg.org/legal.html> — T11
+- <https://github.com/alegrez/rsvp-reader> — T14
+- <https://github.com/alegrez/rsvp-reader/blob/d3938a7185073096d737e2d64cdc8e8c027e11cb/index.html> — T14
+- <https://github.com/alegrez/rsvp-reader/blob/d3938a7185073096d737e2d64cdc8e8c027e11cb/js/reader-engine.js> — T14
+- <https://github.com/alegrez/rsvp-reader/blob/d3938a7185073096d737e2d64cdc8e8c027e11cb/js/rsvp-core.js> — T14
+- <https://github.com/alegrez/rsvp-reader/tree/d3938a7185073096d737e2d64cdc8e8c027e11cb> — T14
+- <https://github.com/Auburn/FastNoiseLite/blob/785f37a9ad76e283586a379675085f2063ae03f7/JavaScript/package.json> — T09
+- <https://github.com/Auburn/FastNoiseLite/blob/785f37a9ad76e283586a379675085f2063ae03f7/JavaScript/src/FastNoiseLite.ts> — T09
+- <https://github.com/Auburn/FastNoiseLite/blob/785f37a9ad76e283586a379675085f2063ae03f7/LICENSE> — T09
+- <https://github.com/Auburn/FastNoiseLite/tree/785f37a9ad76e283586a379675085f2063ae03f7> — T09
+- <https://github.com/daniel-pimenta-cc/ledor> — T01, T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/docs/rsvp-engine.md> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/core/utils/orp_calculator.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/core/utils/text_tokenizer.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/core/utils/word_timing.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/features/epub_import/domain/entities/word_token.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/features/rsvp_reader/presentation/providers/rsvp_engine_provider.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/blob/00c23e335e2e7d31f3aab7053e5d1bbb403770ed/lib/features/rsvp_reader/presentation/widgets/rsvp_word_display.dart> — T14
+- <https://github.com/daniel-pimenta-cc/ledor/tree/00c23e335e2e7d31f3aab7053e5d1bbb403770ed> — T14
+- <https://github.com/FFmpeg/FFmpeg/blob/c707d0ca3164d6abd6dca3df97304d6feef0faf4/libavformat/img2dec.c#L209-L214> — T11
+- <https://github.com/FFmpeg/FFmpeg/blob/c707d0ca3164d6abd6dca3df97304d6feef0faf4/libavformat/img2enc.c#L383-L386> — T11
+- <https://github.com/FFmpeg/FFmpeg/blob/c707d0ca3164d6abd6dca3df97304d6feef0faf4/LICENSE.md> — T11
+- <https://github.com/FFmpeg/FFmpeg/tree/c707d0ca3164d6abd6dca3df97304d6feef0faf4> — T11
+- <https://github.com/gl-transitions/gl-transitions/blob/ac24d9b2592056150fa83aa19ff13c9f3cce5017/transitions/DirectionalWarp.glsl> — T08
+- <https://github.com/gl-transitions/gl-transitions/blob/ac24d9b2592056150fa83aa19ff13c9f3cce5017/transitions/Kaleidoscope.glsl> — T07
+- <https://github.com/gl-transitions/gl-transitions/blob/ac24d9b2592056150fa83aa19ff13c9f3cce5017/transitions/Morph.glsl> — T08
+- <https://github.com/gl-transitions/gl-transitions/tree/ac24d9b2592056150fa83aa19ff13c9f3cce5017> — T07, T08
+- <https://github.com/hydra-synth/hydra-docs/blob/main/additional_topics.md> — T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/generator-factory.js> — T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/glsl-source.js> — T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/glsl/glsl-functions.js> — T08, T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/glsl/glsl-functions.js#L535-L552> — T07
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/hydra-synth.js#L427-L483> — T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/lib/audio.js#L48-L117> — T10
+- <https://github.com/hydra-synth/hydra-synth/blob/9d29a9f4fd8f9081b9759943f38db36f05b9a88f/src/output.js> — T10
+- <https://github.com/hydra-synth/hydra-synth/tree/9d29a9f4fd8f9081b9759943f38db36f05b9a88f> — T07, T08, T10
+- <https://github.com/hydra-synth/l10n/blob/main/en/GETTING_STARTED.md> — T10
+- <https://github.com/jonobr1/two.js> — T06
+- <https://github.com/jonobr1/two.js/blob/edd95a9d6f1ed62d0147777fc9b2922725cf2323/src/group.js> — T06
+- <https://github.com/jonobr1/two.js/blob/edd95a9d6f1ed62d0147777fc9b2922725cf2323/src/renderers/svg.js#L1248> — T06
+- <https://github.com/jonobr1/two.js/blob/edd95a9d6f1ed62d0147777fc9b2922725cf2323/src/two.js#L217> — T06
+- <https://github.com/jonobr1/two.js/tree/edd95a9d6f1ed62d0147777fc9b2922725cf2323> — T06
+- <https://github.com/lejeunerenard/reaction-diffusion/blob/e0d1f4a964febc63dca1958704e0bcc2493e7392/draw.glsl> — T09
+- <https://github.com/lejeunerenard/reaction-diffusion/blob/e0d1f4a964febc63dca1958704e0bcc2493e7392/update.glsl> — T09
+- <https://github.com/lejeunerenard/reaction-diffusion/tree/e0d1f4a964febc63dca1958704e0bcc2493e7392> — T09
+- <https://github.com/mdn/content/blob/main/files/en-us/web/api/webgl_api/tutorial/using_textures_in_webgl/index.md> — T07
+- <https://github.com/milkdrop2077/MilkDrop3/blob/6b39088f789441e18cc1665519ee7ffe439cece5/code/resources/Milkdrop2/docs/milkdrop_preset_authoring.html> — T10
+- <https://github.com/milkdrop2077/MilkDrop3/tree/6b39088f789441e18cc1665519ee7ffe439cece5> — T10
+- <https://github.com/mrdoob/three.js/blob/d35bf7c7306c60192bd6e0b44152aa1d9108142a/examples/jsm/postprocessing/ShaderPass.js> — T07
+- <https://github.com/mrdoob/three.js/blob/d35bf7c7306c60192bd6e0b44152aa1d9108142a/examples/jsm/shaders/KaleidoShader.js> — T07
+- <https://github.com/mrdoob/three.js/blob/d35bf7c7306c60192bd6e0b44152aa1d9108142a/src/textures/VideoTexture.js> — T07
+- <https://github.com/mrdoob/three.js/tree/d35bf7c7306c60192bd6e0b44152aa1d9108142a> — T07
+- <https://github.com/paperjs/paper.js/blob/0d1446a1bb040e3c87533b28bcc384d87663587b/src/item/SymbolDefinition.js#L120-L122> — T06
+- <https://github.com/paperjs/paper.js/blob/0d1446a1bb040e3c87533b28bcc384d87663587b/src/item/SymbolItem.js#L100-L165> — T06
+- <https://github.com/paperjs/paper.js/blob/0d1446a1bb040e3c87533b28bcc384d87663587b/src/svg/SvgExport.js#L257-L276> — T06
+- <https://github.com/paperjs/paper.js/tree/0d1446a1bb040e3c87533b28bcc384d87663587b> — T06
+- <https://github.com/pasky/speedread> — T01, T14
+- <https://github.com/pasky/speedread/blob/375214f3dcff0082770f26b3e503ac299a41c6d4/speedread> — T14
+- <https://github.com/pasky/speedread/tree/375214f3dcff0082770f26b3e503ac299a41c6d4> — T14
+- <https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/src/filters/defaults/displacement/displacement.frag> — T08
+- <https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/src/filters/defaults/displacement/displacement.wgsl> — T08
+- <https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/src/filters/defaults/displacement/DisplacementFilter.ts> — T08
+- <https://github.com/pixijs/pixijs/tree/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5> — T08
+- <https://github.com/processing/p5.js/blob/f07abf5a2b0a2e4b91fb8c0ef5c907d5371370dc/src/core/p5.Graphics.js#L232-L237> — T06
+- <https://github.com/processing/p5.js/blob/f07abf5a2b0a2e4b91fb8c0ef5c907d5371370dc/src/core/transform.js#L1995> — T06
+- <https://github.com/processing/p5.js/blob/f07abf5a2b0a2e4b91fb8c0ef5c907d5371370dc/src/math/random.js#L10-L32> — T06
+- <https://github.com/processing/p5.js/tree/f07abf5a2b0a2e4b91fb8c0ef5c907d5371370dc> — T06
+- <https://github.com/processing/processing4/blob/fed1d3adc613ff3a6d690f553dac59bd5a50faaa/core/src/processing/core/PGraphics.java#L5273-L5312> — T06
+- <https://github.com/processing/processing4/blob/fed1d3adc613ff3a6d690f553dac59bd5a50faaa/core/src/processing/core/PShape.java#L2156> — T06
+- <https://github.com/processing/processing4/blob/fed1d3adc613ff3a6d690f553dac59bd5a50faaa/java/libraries/svg/src/processing/svg/PGraphicsSVG.java#L78-L130> — T06
+- <https://github.com/processing/processing4/tree/fed1d3adc613ff3a6d690f553dac59bd5a50faaa> — T06
+- <https://github.com/projectM-visualizer/projectm/blob/9e26f5b5bf89b015f197a16a61bcb21f4946d985/src/libprojectM/Audio/PCM.cpp> — T10
+- <https://github.com/projectM-visualizer/projectm/blob/9e26f5b5bf89b015f197a16a61bcb21f4946d985/src/libprojectM/MilkdropPreset/MilkdropPreset.cpp> — T10
+- <https://github.com/projectM-visualizer/projectm/blob/9e26f5b5bf89b015f197a16a61bcb21f4946d985/src/libprojectM/MilkdropPreset/PerFrameContext.cpp> — T10
+- <https://github.com/projectM-visualizer/projectm/blob/9e26f5b5bf89b015f197a16a61bcb21f4946d985/src/libprojectM/MilkdropPreset/PresetFileParser.cpp> — T10
+- <https://github.com/projectM-visualizer/projectm/tree/9e26f5b5bf89b015f197a16a61bcb21f4946d985> — T10
+- <https://gl-transitions.com/editor/Kaleidoscope> — T07
+- <https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0308295> — T04
+- <https://journals.sagepub.com/doi/full/10.1177/20416695251410119> — T04
+- <https://jpcasabianca.com/journal/kaleidoscope-shader/> — T07
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101> — T02
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102> — T02
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/106> — T02
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/116> — T02
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117> — T02
+- <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/118> — T02
+- <https://learn.microsoft.com/en-za/gaming/accessibility/xbox-accessibility-guidelines/107> — T02
+- <https://legacy-docs.opencv.org/4.x/da/d54/group__imgproc__transform.html> — T08
+- <https://link.springer.com/article/10.1007/s11145-023-10423-5> — T13
+- <https://mathworld.wolfram.com/LatticeBasis.html> — T05
+- <https://mathworld.wolfram.com/MandelbrotSet.html> — T09
+- <https://mathworld.wolfram.com/PolarCoordinates.html> — T05
+- <https://mathworld.wolfram.com/RegularPolygon.html> — T05
+- <https://mathworld.wolfram.com/RoseCurve.html> — T05
+- <https://mathworld.wolfram.com/StarPolygon.html> — T05
+- <https://mathworld.wolfram.com/WallpaperGroups.html> — T05
+- <https://milkdrop.org/resources/preset-authoring> — T10
+- <https://natureofcode.com/autonomous-agents/> — T09
+- <https://natureofcode.com/cellular-automata/> — T09
+- <https://natureofcode.com/particles/> — T09
+- <https://news.xbox.com/en-us/2024/05/17/hellblade-2-audio-design-is-like-nothing-youve-ever-heard/> — T04
+- <https://news.xbox.com/en-us/2024/05/20/hellblade-2-environmental-design-inspired-by-iceland/> — T01
+- <https://news.xbox.com/en-us/2024/05/21/hellblade-2-launch-blog/> — T01
+- <https://p5js.org/reference/> — T06
+- <https://p5js.org/reference/p5.Graphics/reset/> — T06
+- <https://p5js.org/reference/p5/createGraphics/> — T06
+- <https://p5js.org/reference/p5/push/> — T06
+- <https://paperjs.org/reference/layer/> — T06
+- <https://paperjs.org/reference/project/> — T06
+- <https://paperjs.org/reference/symboldefinition/> — T06
+- <https://paperjs.org/reference/symbolitem/> — T06
+- <https://patents.google.com/patent/US8903174B2/en> — T14
+- <https://patents.google.com/patent/US9632661B2/en> — T14
+- <https://people.csail.mit.edu/fredo/comp-photo-book/06-warping-and-morphing-03-morphing.html> — T08
+- <https://pmc.ncbi.nlm.nih.gov/articles/PMC10091095/> — T04
+- <https://pmc.ncbi.nlm.nih.gov/articles/PMC11872230/> — T02
+- <https://processing.org/reference/libraries/svg/> — T06
+- <https://processing.org/reference/PGraphics> — T06
+- <https://pubmed.ncbi.nlm.nih.gov/10341970/> — T13
+- <https://pubmed.ncbi.nlm.nih.gov/10354807/> — T13
+- <https://pubmed.ncbi.nlm.nih.gov/1408642/> — T13
+- <https://pubmed.ncbi.nlm.nih.gov/16146438/> — T02
+- <https://pubmed.ncbi.nlm.nih.gov/24635722/> — T04
+- <https://pubmed.ncbi.nlm.nih.gov/29461715/> — T13
+- <https://pubmed.ncbi.nlm.nih.gov/41283196/> — T02
+- <https://simogo.com/work/device-6/> — T01, T04
+- <https://store.steampowered.com/app/219680/Proteus/> — T01
+- <https://store.steampowered.com/app/636450/Rez_Infinite/> — T01
+- <https://store.steampowered.com/app/650700/Yume_Nikki/> — T01
+- <https://thebookofshaders.com/12/?lan=en> — T09
+- <https://thebookofshaders.com/13/> — T09
+- <https://threejs.org/docs/pages/module-KaleidoShader.html> — T07
+- <https://threejs.org/manual/pages/shadertoy.html> — T07
+- <https://two.js.org/> — T06
+- <https://two.js.org/docs> — T06
+- <https://ustwo.com/blog/monument-valley-out-now/> — T01
+- <https://ustwo.com/work/monument-valley/> — T01
+- <https://weavesilk.com/> — T01
+- <https://web.math.utk.edu/~dcartwr1/iaawa/section-dihedral-groups.html> — T05
+- <https://whitney.org/education/blog/oskar-fischinger-raumlichtkunst> — T03, T04
+- <https://wikis.khronos.org/opengl/Framebuffer_Objects> — T10
+- <https://wikis.khronos.org/opengl/Memory_Model> — T10
+- <https://www.adobe.com/creativecloud/video/post-production/cuts-in-film/l-and-j-cut.html> — T04
+- <https://www.bfi.org.uk/film/e6855ee9-c56d-5914-9f9b-69307cef5b18/la-jetee> — T04
+- <https://www.criterion.com/current/posts/485-la-jet-e-unchained-melody%26lang%3Den> — T04
+- <https://www.digitaltrends.com/gaming/exploring-the-magical-reality-of-cardboard-computers-kentucky-route-zero/> — T01
+- <https://www.doublefine.com/games/psychonauts-2/updates/episode-2-putting-the-fun-of-the-mental-into-the-fundamentals> — T01
+- <https://www.doublefine.com/news/chatting-about-our-trippy-new-level-with-lisette-and-emily> — T04
+- <https://www.gamedeveloper.com/design/gone-before-you-blink-the-webcam-driven-gameplay-of-before-your-eyes> — T04
+- <https://www.gamedeveloper.com/design/road-to-the-igf-cardboard-computer-s-i-kentucky-route-zero-i-> — T01
+- <https://www.gamespot.com/articles/okami-english-version-impressions/1100-6154186/> — T01
+- <https://www.hardingfpa.com/hardingfpa-for-games/games-industry/hardingfpa-g2/> — T02
+- <https://www.inderscience.com/info/e_inarticle.php?artid=109594> — T13
+- <https://www.inderscience.com/info/inarticle.php?artid=96118> — T13
+- <https://www.karlsims.com/rd.html> — T09
+- <https://www.mdpi.com/1424-8220/20/4/1135> — T09
+- <https://www.metmuseum.org/art/collection/search/37586> — T03
+- <https://www.metmuseum.org/art/collection/search/38577> — T03
+- <https://www.metmuseum.org/art/collection/search/445116> — T03
+- <https://www.metmuseum.org/art/collection/search/448527> — T03
+- <https://www.metmuseum.org/art/collection/search/448529> — T03
+- <https://www.metmuseum.org/art/collection/search/448531> — T03
+- <https://www.metmuseum.org/art/collection/search/448906> — T03
+- <https://www.metmuseum.org/art/collection/search/452832> — T03
+- <https://www.metmuseum.org/art/collection/search/692123> — T03
+- <https://www.metmuseum.org/it/essays/geometric-patterns-in-islamic-art> — T03
+- <https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources> — T03
+- <https://www.metmuseum.org/pt/essays/textiles-island-southeast-asia> — T03
+- <https://www.metmuseum.org/pt/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/primary-characteristics-of-islamic-geometric-decoration> — T03
+- <https://www.moma.org/collection/works/299942> — T04
+- <https://www.nationalgalleries.org/art-and-artists/glossary-terms/op-art> — T03
+- <https://www.playstation.com/en-us/games/gris/> — T01
+- <https://www.prnewswire.com/news-releases/spritz-reinvents-reading-on-mobile-devices-one-word-at-a-time-246756751.html> — T13
+- <https://www.processing.org/reference/beginRecord_> — T06
+- <https://www.sciencedirect.com/science/article/abs/pii/S0747563216308755> — T13
+- <https://www.sciencedirect.com/science/article/pii/S0747563214007663> — T13
+- <https://www.sciencedirect.com/science/article/pii/S0747563218305144> — T13
+- <https://www.sciencedirect.com/science/article/pii/S0749596X19300786> — T13
+- <https://www.shadertoy.com/terms> — T07
+- <https://www.si.edu/object/dish%3Afsg_F1995.14> — T03
+- <https://www.spritzreader.com/how-it-works> — T13, T14
+- <https://www.tetriseffect.game/> — T01
+- <https://www.twinery.org/> — T01
+- <https://www.vam.ac.uk/articles/indian-textiles> — T03
+- <https://www.vam.ac.uk/blog/fabric-of-india/indian-blues-and-reds-and-yellows> — T03
+- <https://www.w3.org/TR/compositing-1/> — T08
+- <https://www.w3.org/TR/filter-effects/> — T08
+- <https://www.w3.org/TR/png-3/> — T11
+- <https://www.w3.org/TR/SVG/conform.html> — T11
+- <https://www.w3.org/TR/SVG2/coords.html> — T05
+- <https://www.w3.org/TR/WCAG22/> — T02
+- <https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html> — T02
+
+## Unresolved relative destinations (0)
+None detected.
