@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T12 research complete; 12/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T13 is next. No experiments performed.
+T00 planning and T01–T13 research complete; 13/32 substantive tasks closed. Phase A and B gates passed for documentary criteria. T14 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -21,7 +21,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T10 | Temporal feedback and visual synthesis | COMPLETE | [Report](studies/T10-temporal-feedback/README.md); two pinned runtime sources and historical MilkDrop guide, eight families, 14 candidate checks; no runtime execution. |
 | T11 | Media input/output | COMPLETE | [Report](studies/T11-media-input-output/README.md); pinned FFmpeg source, nine source families, five processing alternatives, 14 candidate checks; codec/host/export support untested. |
 | T12 | Visual synthesis consolidation | COMPLETE | [Report](studies/T12-visual-synthesis-consolidation/README.md); 19 capability rows, five execution rivals, nine fixture briefs, 88 prior checks mapped to 20 clusters; no renderer selected. |
-| T13 | RSVP and reading research | NOT STARTED | — |
+| T13 | RSVP and reading research | COMPLETE | [Report](studies/T13-rsvp-reading-research/README.md); 18 evidence entries (two marketing), seven presentation models, 12 candidate E04 checks; no optimal rate or efficacy claim. |
 | T14 | Existing RSVP software | NOT STARTED | — |
 | T15 | Text segmentation and layout | NOT STARTED | — |
 | T16 | Temporal typography and narrative delivery | NOT STARTED | — |
