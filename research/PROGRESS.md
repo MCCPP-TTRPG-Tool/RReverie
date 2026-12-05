@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T31 research closed; 31/32 substantive tasks closed (T31 with explicit review-depth gap). Phases A–F gates passed for documentary criteria. T32 is next. No experiments performed.
+T00 planning and T01–T32 research closed; 32/32 substantive tasks closed (T31 with explicit review-depth gap). Phases A–F documentary PASS; Phase G CONDITIONAL. No automatic next task. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -40,11 +40,11 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T29 | Complete experimental specification | COMPLETE | [Report](studies/T29-complete-experimental-specification/README.md); [specification](../experiments/SPECIFICATION.md), [visual reference specs](../experiments/E01_E03_VISUAL_SPEC.md), [traceability](../experiments/TRACEABILITY.md): six commissions, 14 scenarios, 270 unique check IDs, proposed runner/tolerances; no implementation or execution. |
 | T30 | Compare architecture and prioritize implementation | COMPLETE | [Report](studies/T30-architecture-priorities/README.md); [decision matrix](DECISION_MATRIX.md), conditional A-to-B posture, D rival, C deferred, M0–M7 milestones and falsifiers; no architecture approved. |
 | T31 | Critical review of all material | COMPLETE | [Report](studies/T31-critical-review/README.md); bounded review of all 30 reports' scope/closure, targeted deep checks, exact 270-ID set comparison, 14 findings; exhaustive line-by-line/independent audit not achieved (CR01); conditional finish recommended. |
-| T32 | Final research synthesis and implementation handoff | NOT STARTED | — |
+| T32 | Final research synthesis and implementation handoff | COMPLETE | [Report](studies/T32-final-synthesis-handoff/README.md); [final review](FINAL_REVIEW.md), [implementation handoff](IMPLEMENTATION_HANDOFF.md); CONDITIONAL finish, no execution authorized. |
 
 ## Phase gates
 
-A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E: [PASS — documentary synthesis only](gates/PHASE_E.md). F: [PASS — documentary synthesis only](gates/PHASE_F.md). G pending. Each gate is checked at the end of its phase using the roadmap criteria.
+A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E: [PASS — documentary synthesis only](gates/PHASE_E.md). F: [PASS — documentary synthesis only](gates/PHASE_F.md). G: [CONDITIONAL — review gap carried](gates/PHASE_G.md). Each gate is checked at the end of its phase using the roadmap criteria.
 
 ## Experiments
 
@@ -56,4 +56,4 @@ None. New material questions should not silently expand the critical path.
 
 ## Finish verdict
 
-Pending T31–T32. No runtime, integration, license or architecture approved.
+**CONDITIONAL — campaign closed.** See [final review](FINAL_REVIEW.md) and [implementation handoff](IMPLEMENTATION_HANDOFF.md). CR01 remains; owner selects bounded commission and M0 preflight before execution. No runtime, integration, license or architecture approved.
