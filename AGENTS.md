@@ -1,6 +1,6 @@
 # Agent guidance
 
-Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.md before work. For research use research/README.md, research/ROADMAP.md and research/PROGRESS.md; for experiments use experiments/README.md and experiments/SCENARIO_MATRIX.md.
+Read README.md, STATUS.md and docs/FOUNDING_BRIEF.md and docs/FOUNDING_PASS_II.md before work. For research use research/README.md, research/ROADMAP.md and research/PROGRESS.md; for experiments use experiments/README.md, experiments/SCENARIO_MATRIX.md, experiments/SPECIFICATION.md and experiments/TRACEABILITY.md. The specification contains proposed commands for future authorized implementation, not currently runnable tests.
 
 - Follow the owner's current task. No feature implementation, dependency installation, integration, license choice or external asset import is authorized merely by the founding brief.
 - Separate direct observations, interpretations, proposals and owner decisions. Pin external code references; check license evidence before suggesting reuse.
