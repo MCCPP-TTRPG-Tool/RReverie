@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase C — timed text and reading underway; T13–T16 complete, T17 next.
+Phase C complete — documentary gate passed; Phase D next (T18).
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -26,8 +26,10 @@ Phase C — timed text and reading underway; T13–T16 complete, T17 next.
 - T14 source research complete: [existing RSVP software](research/studies/T14-existing-rsvp-software/README.md). Three pinned readers, distinct alignment and scheduling models, source-preserving reader contract; no execution or code reuse.
 - T15 standards research complete: [text segmentation and layout](research/studies/T15-text-segmentation-layout/README.md). Proposed source/span contract, locale and shaping alternatives, 16 fixture briefs; no implementation or conformance trials.
 - T16 documentary research complete: [temporal typography and narrative delivery](research/studies/T16-temporal-typography/README.md). Three distinct intent policies, source-position/time/event cues, narration and legibility, seven vignettes and proposed checks; no media or experiments executed.
+- T17 synthesis complete: [text consolidation](research/studies/T17-text-consolidation/README.md). Seven presentation rivals, proposed minimal reader, 52 checks mapped to 18 clusters and [E04 specification draft](experiments/E04_TEXT_SEQUENCER_DRAFT.md); no tests run.
+- [Phase C gate](research/gates/PHASE_C.md) passed for documentary criteria only; no independent audit or runtime approval.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T16 complete; 16/32 substantive research tasks closed. T17 (text consolidation) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T17 complete; 17/32 substantive research tasks closed. T18 (composition software) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
