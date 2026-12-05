@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase G underway; T31 bounded critical review closed with carried gap, T32 final synthesis next.
+Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional due to CR01 review-depth gap.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -45,7 +45,8 @@ Phase G underway; T31 bounded critical review closed with carried gap, T32 final
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
 - T30 complete: [architecture priorities](research/studies/T30-architecture-priorities/README.md), [decision matrix](research/DECISION_MATRIX.md), and [Phase F gate](research/gates/PHASE_F.md). Conditional independent-first posture, optional compositor if justified, offline rival retained, full workshop deferred. No architecture approved.
 - T31 closed with carried gaps: [critical review](research/studies/T31-critical-review/README.md), 14 findings, exact ID-set and selected oracle checks; corrected E06 cue and E02 memory-cap clarification. Exhaustive reread/independent review not achieved; conditional finish recommended.
-- T00 planning and T01–T31 closed; 31/32 substantive research tasks closed. T32 final synthesis next. No experimental execution authorized by planning alone.
+- T32 complete: [final review](research/FINAL_REVIEW.md), [implementation handoff](research/IMPLEMENTATION_HANDOFF.md), [T32 report](research/studies/T32-final-synthesis-handoff/README.md) and [Phase G gate](research/gates/PHASE_G.md). CONDITIONAL finish; CR01 remains; selected reference criteria and M0 preflight required before owner-authorized execution.
+- T00 planning and T01–T32 closed; 32/32 substantive research tasks closed. Six documentary gates PASS, seventh CONDITIONAL; 0/6 experiments and 0/14 scenarios executed. No automatic next task. No experimental execution authorized by planning alone.
 
 ## Decision register
 
