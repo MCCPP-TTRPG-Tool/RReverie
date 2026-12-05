@@ -20,7 +20,7 @@ The broader working hypothesis is that these capabilities can share an authoring
 
 ## Status
 
-Phases A–E complete (desk/source research); T01–T27 closed, T28 next. See [Phase A gate](research/gates/PHASE_A.md), [Phase B gate](research/gates/PHASE_B.md), [Phase C gate](research/gates/PHASE_C.md), [Phase D gate](research/gates/PHASE_D.md) and [Phase E gate](research/gates/PHASE_E.md). No application, dependencies, production engine, licensed external assets or validated runtime currently exist. The initial documents are proposals, not an implementation specification. The roadmap defines the research sequence; execution proceeds under owner direction.
+Phases A–E complete (desk/source research); Phase F underway, T01–T28 closed, T29 next. See [Phase A gate](research/gates/PHASE_A.md), [Phase B gate](research/gates/PHASE_B.md), [Phase C gate](research/gates/PHASE_C.md), [Phase D gate](research/gates/PHASE_D.md) and [Phase E gate](research/gates/PHASE_E.md). No application, dependencies, production engine, licensed external assets or validated runtime currently exist. The initial documents are proposals, not an implementation specification. The roadmap defines the research sequence; execution proceeds under owner direction.
 
 RReverie remains standalone until evidence justifies an integration or consolidation. Rodaycia is the first intended consumer, not a required dependency.
 
