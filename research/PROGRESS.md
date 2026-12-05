@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T23 research complete; 23/32 substantive tasks closed. Phases A–D gates passed for documentary criteria. T24 is next. No experiments performed.
+T00 planning and T01–T24 research complete; 24/32 substantive tasks closed. Phases A–D gates passed for documentary criteria. T25 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -32,7 +32,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T21 | Human and agent authoring | COMPLETE | [Report](studies/T21-human-agent-authoring/README.md); pinned lil-gui source, three authoring rivals, eight equivalent workflows, candidate manifest/edit/trace and 14 checks; no schema or UI implemented. |
 | T22 | Runtime and delivery alternatives | COMPLETE | [Report](studies/T22-runtime-delivery/README.md); pinned raylib study, eight runtime rivals, five delivery profiles, six workload groups, 15 checks and proposed measurement plan; no benchmarks or builds. |
 | T23 | Combined presentation consolidation | COMPLETE | [Report](studies/T23-combined-presentation-consolidation/README.md); A–D provisional comparison, 14 player responsibilities, 71 checks mapped to 20 clusters; [E05](../experiments/E05_MODULATION_DRAFT.md) and [E06](../experiments/E06_COMPOSITION_DRAFT.md) drafts; not run. |
-| T24 | Internal visual and world inventory | NOT STARTED | — |
+| T24 | Internal visual and world inventory | COMPLETE | [Report](studies/T24-internal-visual-world-inventory/README.md); six internal pins, 12 source classes, 10 candidate integration checks; file-based handoff candidate, actual live adapters and rights unverified. |
 | T25 | Internal audio and studio inventory | NOT STARTED | — |
 | T26 | Host integration and failure containment | NOT STARTED | — |
 | T27 | Rodaycia-specific presentation briefs | NOT STARTED | — |
