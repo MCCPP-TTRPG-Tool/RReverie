@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase D — composition, playback and authoring underway; T18 complete, T19 next.
+Phase D — composition, playback and authoring underway; T18–T19 complete, T20 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -29,8 +29,9 @@ Phase D — composition, playback and authoring underway; T18 complete, T19 next
 - T17 synthesis complete: [text consolidation](research/studies/T17-text-consolidation/README.md). Seven presentation rivals, proposed minimal reader, 52 checks mapped to 18 clusters and [E04 specification draft](experiments/E04_TEXT_SEQUENCER_DRAFT.md); no tests run.
 - [Phase C gate](research/gates/PHASE_C.md) passed for documentary criteria only; no independent audit or runtime approval.
 - T18 composition research complete: [composition software](research/studies/T18-composition-software/README.md). Six precedents including pinned Natron, Synfig and OTIO; layer, cue, graph and offline alternatives; no architecture selected or experiment run.
+- T19 research complete: [timing and transport](research/studies/T19-timing-transport/README.md). Explicit clock domains, independent transports, synchronization groups, lifecycle and proposed timing criteria; no clock or runtime measurements.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T18 complete; 18/32 substantive research tasks closed. T19 (timing and transport) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T19 complete; 19/32 substantive research tasks closed. T20 (audiovisual modulation) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
