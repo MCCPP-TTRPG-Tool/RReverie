@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T19 research complete; 19/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T20 is next. No experiments performed.
+T00 planning and T01–T20 research complete; 20/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T21 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -28,7 +28,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T17 | Text consolidation | COMPLETE | [Report](studies/T17-text-consolidation/README.md); 16 capability rows, seven presentation rivals, 52 checks mapped to 18 clusters; [E04 draft](../experiments/E04_TEXT_SEQUENCER_DRAFT.md) with nine fixture groups, exact 120-word source and S05–S07 procedures; not run. |
 | T18 | Composition software | COMPLETE | [Report](studies/T18-composition-software/README.md); six precedents, three new pinned source studies, six models, seven comparison fixtures, 12 candidate checks; no editor/runtime selected. |
 | T19 | Timing and transport | COMPLETE | [Report](studies/T19-timing-transport/README.md); 13 references, five rival transport models, cue ordering, lifecycle/seek rules, 16 candidate checks and prospective timing criteria; no runtime measurements. |
-| T20 | Audiovisual modulation | NOT STARTED | — |
+| T20 | Audiovisual modulation | COMPLETE | [Report](studies/T20-audiovisual-modulation/README.md); pinned Meyda source, four modulation rivals, signal/clock contract, six fixtures and 14 candidate checks; no analysis or output run. |
 | T21 | Human and agent authoring | NOT STARTED | — |
 | T22 | Runtime and delivery alternatives | NOT STARTED | — |
 | T23 | Combined presentation consolidation | NOT STARTED | — |
