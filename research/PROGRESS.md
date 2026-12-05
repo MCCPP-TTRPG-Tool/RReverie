@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T26 research complete; 26/32 substantive tasks closed. Phases A–D gates passed for documentary criteria. T27 is next. No experiments performed.
+T00 planning and T01–T27 research complete; 27/32 substantive tasks closed. Phases A–E gates passed for documentary criteria. T28 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -35,7 +35,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T24 | Internal visual and world inventory | COMPLETE | [Report](studies/T24-internal-visual-world-inventory/README.md); six internal pins, 12 source classes, 10 candidate integration checks; file-based handoff candidate, actual live adapters and rights unverified. |
 | T25 | Internal audio and studio inventory | COMPLETE | [Report](studies/T25-internal-audio-studio-inventory/README.md); six internal repositories plus RSynth implementation branch, RGen foundation corroboration, 12 source classes/12 candidate checks; wind/strike/music control leads, no live integration or assets approved. |
 | T26 | Host integration and failure containment | COMPLETE | [Report](studies/T26-host-integration-failure-containment/README.md); four host boundary rivals, scoped requests/frame leases, revocation and bypass policy, 12 mock fixtures and 12 candidate checks; no real adapter or execution. |
-| T27 | Rodaycia-specific presentation briefs | NOT STARTED | — |
+| T27 | Rodaycia-specific presentation briefs | COMPLETE | [Report](studies/T27-rodaycia-presentation-briefs/README.md); five briefs, four returned-text source anchors, simpler/neutral variants, ten cross-reference checks; no canon/asset approval or output. |
 | T28 | Evidence, license, reuse and gap audit | NOT STARTED | — |
 | T29 | Complete experimental specification | NOT STARTED | — |
 | T30 | Compare architecture and prioritize implementation | NOT STARTED | — |
@@ -44,7 +44,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 
 ## Phase gates
 
-A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
+A: [PASS — desk research only](gates/PHASE_A.md). B: [PASS — documentary synthesis only](gates/PHASE_B.md). C: [PASS — documentary synthesis only](gates/PHASE_C.md). D: [PASS — documentary synthesis only](gates/PHASE_D.md). E: [PASS — documentary synthesis only](gates/PHASE_E.md). F–G pending. Each gate is checked at the end of its phase using the roadmap criteria.
 
 ## Experiments
 
