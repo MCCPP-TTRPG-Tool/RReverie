@@ -1,8 +1,8 @@
 # Project status
 
-Date: 2026-12-04
+Date: 2026-12-05
 
-Phase D — composition, playback and authoring underway; T18–T21 complete, T22 next.
+Phase D — composition, playback and authoring underway; T18–T22 complete, T23 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -32,8 +32,9 @@ Phase D — composition, playback and authoring underway; T18–T21 complete, T2
 - T19 research complete: [timing and transport](research/studies/T19-timing-transport/README.md). Explicit clock domains, independent transports, synchronization groups, lifecycle and proposed timing criteria; no clock or runtime measurements.
 - T20 research complete: [audiovisual modulation](research/studies/T20-audiovisual-modulation/README.md). Pinned Meyda study, authored/shared/recorded/live control alternatives, signal units, timing and smoothing; no audio analysis or integration run.
 - T21 research complete: [human and agent authoring](research/studies/T21-human-agent-authoring/README.md). Pinned lil-gui study, catalog/manifest/edit/trace candidates, eight equivalent workflow briefs and preview/undo boundaries; no runtime or schema approved.
+- T22 research complete: [runtime and delivery alternatives](research/studies/T22-runtime-delivery/README.md). Pinned raylib study, runtime/dependency matrix, offline and portable profiles, six workload groups and measurement plan; no builds or benchmarks.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T21 complete; 21/32 substantive research tasks closed. T22 (runtime and delivery alternatives) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T22 complete; 22/32 substantive research tasks closed. T23 (combined presentation consolidation) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
