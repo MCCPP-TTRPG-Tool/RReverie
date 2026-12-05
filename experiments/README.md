@@ -11,7 +11,7 @@ All experiments are candidates, not implemented, scheduled or approved. Prefer t
 | E05 | Modulation | Known periodic control signal and optional audio fixture | Can cue timing be measured, reproduced and synchronized independent of rendering rate? |
 | E06 | Composition | Short authored dream or loading sequence combining stills, a pattern, text and optional sound | Can each track be disabled without breaking the other tracks? Can reduced-motion/static mode preserve meaning? |
 
-See [scenario matrix](SCENARIO_MATRIX.md) for 14 candidate fixtures, observable outcomes and failure conditions. The matrix supplements rather than replaces E01–E06. [E04 text sequencer draft](E04_TEXT_SEQUENCER_DRAFT.md) now specifies the source passage and TF01–TF09 comparisons for S05–S07; no execution authorized. T29 will reconcile final fixtures, commands and acceptance tolerances.
+See [scenario matrix](SCENARIO_MATRIX.md) for 14 candidate fixtures, observable outcomes and failure conditions. The matrix supplements rather than replaces E01–E06. [E04 text sequencer draft](E04_TEXT_SEQUENCER_DRAFT.md) now specifies the source passage and TF01–TF09 comparisons for S05–S07; no execution authorized. [E05 modulation draft](E05_MODULATION_DRAFT.md) specifies AF01–AF06 and S08; [E06 composition draft](E06_COMPOSITION_DRAFT.md) specifies combined S07/S09–S14 comparisons. All drafts remain not run and not authorized. T29 will reconcile final fixtures, commands and acceptance tolerances.
 
 ## Common experiment record
 
