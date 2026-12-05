@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase E — internal inventory and integration boundaries underway; T24 complete, T25 next.
+Phase E — internal inventory and integration boundaries underway; T24–T25 complete, T26 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -36,8 +36,9 @@ Phase E — internal inventory and integration boundaries underway; T24 complete
 - T23 synthesis complete: [combined presentation consolidation](research/studies/T23-combined-presentation-consolidation/README.md). A–D provisional comparison, 71 checks mapped to 20 clusters, [E05](experiments/E05_MODULATION_DRAFT.md) and [E06](experiments/E06_COMPOSITION_DRAFT.md) drafts; no execution.
 - [Phase D gate](research/gates/PHASE_D.md) passed for documentary criteria only; internal compatibility and runtime hard gates unverified.
 - T24 read-only internal inventory complete: [visual and world inventory](research/studies/T24-internal-visual-world-inventory/README.md). Six pinned repositories, confirmed source artifacts and implementation paths, 12 source classes and integration gaps; no asset imports or changes to inspected repositories.
+- T25 read-only internal inventory complete: [audio and studio inventory](research/studies/T25-internal-audio-studio-inventory/README.md). Pinned research and implementation branches, actual strike/music/wind control interfaces, RFoley review limits and studio ruling crosswalk; no audio executed or source repos changed.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T24 complete; 24/32 substantive research tasks closed. T25 (internal audio and studio inventory) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T25 complete; 25/32 substantive research tasks closed. T26 (host integration and failure containment) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
