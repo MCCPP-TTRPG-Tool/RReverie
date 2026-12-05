@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T28 research complete; 28/32 substantive tasks closed. Phases A–E gates passed for documentary criteria. T29 is next. No experiments performed.
+T00 planning and T01–T29 research complete; 29/32 substantive tasks closed. Phases A–E gates passed for documentary criteria. T30 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -37,7 +37,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T26 | Host integration and failure containment | COMPLETE | [Report](studies/T26-host-integration-failure-containment/README.md); four host boundary rivals, scoped requests/frame leases, revocation and bypass policy, 12 mock fixtures and 12 candidate checks; no real adapter or execution. |
 | T27 | Rodaycia-specific presentation briefs | COMPLETE | [Report](studies/T27-rodaycia-presentation-briefs/README.md); five briefs, four returned-text source anchors, simpler/neutral variants, ten cross-reference checks; no canon/asset approval or output. |
 | T28 | Evidence, license, reuse and gap audit | COMPLETE | [Report](studies/T28-evidence-license-reuse-audit/README.md); [source index](SOURCE_INDEX.md) of 27 reports, 459 URL strings, 35 commit references; 22 external/12 internal dispositions, 18 reconciliations and 18 risks; targeted notice checks, no reuse or execution cleared. |
-| T29 | Complete experimental specification | NOT STARTED | — |
+| T29 | Complete experimental specification | COMPLETE | [Report](studies/T29-complete-experimental-specification/README.md); [specification](../experiments/SPECIFICATION.md), [visual reference specs](../experiments/E01_E03_VISUAL_SPEC.md), [traceability](../experiments/TRACEABILITY.md): six commissions, 14 scenarios, 270 unique check IDs, proposed runner/tolerances; no implementation or execution. |
 | T30 | Compare architecture and prioritize implementation | NOT STARTED | — |
 | T31 | Critical review of all material | NOT STARTED | — |
 | T32 | Final research synthesis and implementation handoff | NOT STARTED | — |
