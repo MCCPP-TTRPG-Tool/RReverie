@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T18 research complete; 18/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T19 is next. No experiments performed.
+T00 planning and T01–T19 research complete; 19/32 substantive tasks closed. Phases A–C gates passed for documentary criteria. T20 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -27,7 +27,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T16 | Temporal typography and narrative delivery | COMPLETE | [Report](studies/T16-temporal-typography/README.md); 16 evidence entries, three intent policies, 13 operation families, seven vignette briefs, 14 candidate checks; no runtime or human trial. |
 | T17 | Text consolidation | COMPLETE | [Report](studies/T17-text-consolidation/README.md); 16 capability rows, seven presentation rivals, 52 checks mapped to 18 clusters; [E04 draft](../experiments/E04_TEXT_SEQUENCER_DRAFT.md) with nine fixture groups, exact 120-word source and S05–S07 procedures; not run. |
 | T18 | Composition software | COMPLETE | [Report](studies/T18-composition-software/README.md); six precedents, three new pinned source studies, six models, seven comparison fixtures, 12 candidate checks; no editor/runtime selected. |
-| T19 | Timing and transport | NOT STARTED | — |
+| T19 | Timing and transport | COMPLETE | [Report](studies/T19-timing-transport/README.md); 13 references, five rival transport models, cue ordering, lifecycle/seek rules, 16 candidate checks and prospective timing criteria; no runtime measurements. |
 | T20 | Audiovisual modulation | NOT STARTED | — |
 | T21 | Human and agent authoring | NOT STARTED | — |
 | T22 | Runtime and delivery alternatives | NOT STARTED | — |
