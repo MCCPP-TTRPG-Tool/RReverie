@@ -2,7 +2,7 @@
 
 Date: 2026-12-04
 
-Phase C — timed text and reading underway; T13 complete, T14 next.
+Phase C — timed text and reading underway; T13–T14 complete, T15 next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -23,8 +23,9 @@ Phase C — timed text and reading underway; T13 complete, T14 next.
 - T12 synthesis complete: [visual synthesis consolidation](research/studies/T12-visual-synthesis-consolidation/README.md). Proposed minimal visual labs, five execution rivals, nine fixtures and 88 candidate checks mapped to 20 clusters; no tests run or renderer selected.
 - [Phase B gate](research/gates/PHASE_B.md) passed for documentary criteria only; no independent audit or runtime approval.
 - T13 literature review complete: [RSVP and reading research](research/studies/T13-rsvp-reading-research/README.md). Separate recognition, comprehension and timing; seven models and 12 candidate checks; abstract access limitations documented, no human trials.
+- T14 source research complete: [existing RSVP software](research/studies/T14-existing-rsvp-software/README.md). Three pinned readers, distinct alignment and scheduling models, source-preserving reader contract; no execution or code reuse.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
-- T00 planning and T01–T13 complete; 13/32 substantive research tasks closed. T14 (existing RSVP software) next. No experimental execution authorized by planning alone.
+- T00 planning and T01–T14 complete; 14/32 substantive research tasks closed. T15 (text segmentation and layout) next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
