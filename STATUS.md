@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Phase F complete for documentary criteria; T30 complete, T31 critical review next.
+Phase G underway; T31 bounded critical review closed with carried gap, T32 final synthesis next.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
@@ -44,7 +44,8 @@ Phase F complete for documentary criteria; T30 complete, T31 critical review nex
 - T29 complete: [experimental specification](experiments/SPECIFICATION.md), [visual reference cases](experiments/E01_E03_VISUAL_SPEC.md), [traceability](experiments/TRACEABILITY.md) and [report](research/studies/T29-complete-experimental-specification/README.md). All six commissions, 14 scenarios and 270 check IDs dispositioned; proposed runner and commands not implemented or executed.
 - Owner requested a finite research goal and sequence. [Roadmap](research/ROADMAP.md) and [progress ledger](research/PROGRESS.md) establish T00–T32, seven phase gates, and final handoff criteria.
 - T30 complete: [architecture priorities](research/studies/T30-architecture-priorities/README.md), [decision matrix](research/DECISION_MATRIX.md), and [Phase F gate](research/gates/PHASE_F.md). Conditional independent-first posture, optional compositor if justified, offline rival retained, full workshop deferred. No architecture approved.
-- T00 planning and T01–T30 complete; 30/32 substantive research tasks closed. T31 critical review next. No experimental execution authorized by planning alone.
+- T31 closed with carried gaps: [critical review](research/studies/T31-critical-review/README.md), 14 findings, exact ID-set and selected oracle checks; corrected E06 cue and E02 memory-cap clarification. Exhaustive reread/independent review not achieved; conditional finish recommended.
+- T00 planning and T01–T31 closed; 31/32 substantive research tasks closed. T32 final synthesis next. No experimental execution authorized by planning alone.
 
 ## Decision register
 
