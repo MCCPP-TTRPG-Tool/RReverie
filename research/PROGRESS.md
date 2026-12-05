@@ -2,7 +2,7 @@
 
 Campaign v0.1 | 2026-12-04 | See [roadmap](ROADMAP.md).
 
-T00 planning and T01–T25 research complete; 25/32 substantive tasks closed. Phases A–D gates passed for documentary criteria. T26 is next. No experiments performed.
+T00 planning and T01–T26 research complete; 26/32 substantive tasks closed. Phases A–D gates passed for documentary criteria. T27 is next. No experiments performed.
 
 States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (closed only with explicit disposition), BLOCKED. Update report links and outcomes as work proceeds. Report experiment execution separately from research progress.
 
@@ -34,7 +34,7 @@ States: NOT STARTED, IN PROGRESS, COMPLETE (including negative findings), GAP (c
 | T23 | Combined presentation consolidation | COMPLETE | [Report](studies/T23-combined-presentation-consolidation/README.md); A–D provisional comparison, 14 player responsibilities, 71 checks mapped to 20 clusters; [E05](../experiments/E05_MODULATION_DRAFT.md) and [E06](../experiments/E06_COMPOSITION_DRAFT.md) drafts; not run. |
 | T24 | Internal visual and world inventory | COMPLETE | [Report](studies/T24-internal-visual-world-inventory/README.md); six internal pins, 12 source classes, 10 candidate integration checks; file-based handoff candidate, actual live adapters and rights unverified. |
 | T25 | Internal audio and studio inventory | COMPLETE | [Report](studies/T25-internal-audio-studio-inventory/README.md); six internal repositories plus RSynth implementation branch, RGen foundation corroboration, 12 source classes/12 candidate checks; wind/strike/music control leads, no live integration or assets approved. |
-| T26 | Host integration and failure containment | NOT STARTED | — |
+| T26 | Host integration and failure containment | COMPLETE | [Report](studies/T26-host-integration-failure-containment/README.md); four host boundary rivals, scoped requests/frame leases, revocation and bypass policy, 12 mock fixtures and 12 candidate checks; no real adapter or execution. |
 | T27 | Rodaycia-specific presentation briefs | NOT STARTED | — |
 | T28 | Evidence, license, reuse and gap audit | NOT STARTED | — |
 | T29 | Complete experimental specification | NOT STARTED | — |
