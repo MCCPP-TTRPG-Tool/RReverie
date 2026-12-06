@@ -1,0 +1,420 @@
+{
+  "results": [
+    "PASS four mock branches: host trace and essential status invariant versus HB0",
+    "PASS paired hidden sentinel comparison; only allowlisted provider reads observed",
+    "PASS mock queue cap 3, two dropped offers, eight exactly-once logical lease releases",
+    "PASS mock stale scope, player-off and stop bypass; fresh eligible result accepted",
+    "PASS injected unavailable result bypass; actual lens identity raster exercised on eligible frames"
+  ],
+  "baseline": {
+    "mode": "HB0",
+    "fail": false,
+    "trace": [
+      {
+        "tick": 1,
+        "position": 1,
+        "loading": true,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 2,
+        "position": 1,
+        "loading": true,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 3,
+        "position": 3,
+        "loading": false,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 4,
+        "position": 2,
+        "loading": false,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 5,
+        "position": 2,
+        "loading": false,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 6,
+        "position": 3,
+        "loading": false,
+        "condition": true,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 7,
+        "position": 3,
+        "loading": false,
+        "condition": false,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      },
+      {
+        "tick": 8,
+        "position": 5,
+        "loading": false,
+        "condition": false,
+        "status": "ESSENTIAL",
+        "inputProcessed": true
+      }
+    ],
+    "visual": [],
+    "reads": [],
+    "dropped": 0,
+    "leaseCount": 0,
+    "releaseCount": 0
+  },
+  "runs": [
+    {
+      "mode": "HB1",
+      "fail": false,
+      "trace": [
+        {
+          "tick": 1,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 2,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 3,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 4,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 5,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 6,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 7,
+          "position": 3,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 8,
+          "position": 5,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        }
+      ],
+      "visual": [
+        "layer-3",
+        "layer-3",
+        "layer-3",
+        "layer-3",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass"
+      ],
+      "reads": [],
+      "dropped": 0,
+      "leaseCount": 0,
+      "releaseCount": 0
+    },
+    {
+      "mode": "HB1",
+      "fail": true,
+      "trace": [
+        {
+          "tick": 1,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 2,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 3,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 4,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 5,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 6,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 7,
+          "position": 3,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 8,
+          "position": 5,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        }
+      ],
+      "visual": [
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass"
+      ],
+      "reads": [],
+      "dropped": 0,
+      "leaseCount": 0,
+      "releaseCount": 0
+    },
+    {
+      "mode": "HB2",
+      "fail": false,
+      "trace": [
+        {
+          "tick": 1,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 2,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 3,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 4,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 5,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 6,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 7,
+          "position": 3,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 8,
+          "position": 5,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        }
+      ],
+      "visual": [
+        "candidate",
+        "bypass",
+        "candidate",
+        "bypass",
+        "bypass"
+      ],
+      "reads": [
+        "visible",
+        "visible"
+      ],
+      "dropped": 2,
+      "leaseCount": 8,
+      "releaseCount": 8
+    },
+    {
+      "mode": "HB2",
+      "fail": true,
+      "trace": [
+        {
+          "tick": 1,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 2,
+          "position": 1,
+          "loading": true,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 3,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 4,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 5,
+          "position": 2,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 6,
+          "position": 3,
+          "loading": false,
+          "condition": true,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 7,
+          "position": 3,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        },
+        {
+          "tick": 8,
+          "position": 5,
+          "loading": false,
+          "condition": false,
+          "status": "ESSENTIAL",
+          "inputProcessed": true
+        }
+      ],
+      "visual": [
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass",
+        "bypass"
+      ],
+      "reads": [],
+      "dropped": 2,
+      "leaseCount": 8,
+      "releaseCount": 8
+    }
+  ],
+  "scope": "Mock scripted host and logical leases; actual extracted Project, Composition and LensRaster core; TextEncoder compatibility adapter; no real game, GPU, fault isolation, physical stop or security proof; Node reproduction not independently run"
+}
