@@ -1,0 +1,99 @@
+{
+  "results": [
+    "PASS four prior T27 CRLF source spans revalidated",
+    "PASS exact opening excerpt and CRLF preserved through project roundtrip",
+    "PASS initial neutral and all four source-position anchors",
+    "PASS explicit AH3 anchor retains association across three rates and two groupings; unit starts separately recorded",
+    "PASS reverse seek and independent visual suppression"
+  ],
+  "timing": [
+    {
+      "rate": 120,
+      "mode": "words",
+      "unitIndex": 136,
+      "logicalStartMs": 68000,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    },
+    {
+      "rate": 120,
+      "mode": "phrases",
+      "unitIndex": 52,
+      "logicalStartMs": 68000,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    },
+    {
+      "rate": 240,
+      "mode": "words",
+      "unitIndex": 136,
+      "logicalStartMs": 34000,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    },
+    {
+      "rate": 240,
+      "mode": "phrases",
+      "unitIndex": 52,
+      "logicalStartMs": 34000,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    },
+    {
+      "rate": 360,
+      "mode": "words",
+      "unitIndex": 136,
+      "logicalStartMs": 22666.66666666669,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    },
+    {
+      "rate": 360,
+      "mode": "phrases",
+      "unitIndex": 52,
+      "logicalStartMs": 22666.66666666667,
+      "explicitAnchor": 829,
+      "unitStart": 829,
+      "target": "layer-3"
+    }
+  ],
+  "spans": [
+    {
+      "start": 70,
+      "end": 95,
+      "target": "layer-1"
+    },
+    {
+      "start": 328,
+      "end": 437,
+      "target": "layer-2"
+    },
+    {
+      "start": 829,
+      "end": 916,
+      "target": "layer-3"
+    },
+    {
+      "start": 1126,
+      "end": 1146,
+      "target": "neutral"
+    }
+  ],
+  "provenance": {
+    "repo": "MCCPP-TTRPG-Tool/Rodaycia",
+    "commit": "cb16a94f792f651331f778c5686bea3c73f87c3b",
+    "path": "stories/revised/A Household Matter.md",
+    "blob": "e1634ad486eaa6f547383f830c7e61b8ef809f59",
+    "excerpt": [
+      0,
+      1146
+    ],
+    "encoding": "ASCII prefix of returned CRLF text; raw bytes not independently retrieved"
+  },
+  "scope": "actual extracted application core with TextEncoder shim; geometric layers are placeholders, not literal illustrations; logical timing calculation only, not timed playback; no human review or host integration"
+}
