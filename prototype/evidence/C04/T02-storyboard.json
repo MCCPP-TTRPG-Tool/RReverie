@@ -1,0 +1,28 @@
+{
+  "schema": "c04.t02.study/1",
+  "duration": 8,
+  "intervals": [
+    {
+      "start": 0,
+      "end": 2,
+      "still": "doorway.svg"
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "still": "seat.svg"
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "still": null
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "still": "doorway.svg"
+    }
+  ],
+  "fallback": "neutral",
+  "note": "Study-only fixed-time storyboard; not a RReverie project format or runtime interface."
+}
