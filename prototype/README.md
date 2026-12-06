@@ -1,4 +1,7 @@
 # RReverie exploratory prototype — development ledger
+
+**Current exploratory status (2026-12-06):** A 8/8, B 9/9 initial implementation, C 2/6 (C03 T01–T03 complete; T04–T06 next), D 0/6; 19/29. C02 static authoring application at commit `4eacc756899a6b8795e086495609acc6eb8fb000`; C01 selected cumulative regressions reported PASS; C02 five automated trials and C03 first three reported PASS within scope. No independent human/agent acceptance or full original experiment acceptance. See [recovery ledger](evidence/RECOVERY_2026-12-06.md) for archived evidence, reproduction limits, missing binary artifacts and candidate requirements. Earlier prototype statements below are historical. Main research unchanged; CR01 remains open. Synchronize and verify evidence at each subsequent milestone.
+
 2026-12-05 | Owner authorized the exploratory application campaign and continuation through A03. This branch preserves a cumulative A01–A03 snapshot, not a production product or reopening of T01–T32. Research main is unchanged.
 
 ## Run
