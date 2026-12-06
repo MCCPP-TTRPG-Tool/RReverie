@@ -1,0 +1,82 @@
+{
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "fixtureBlob": "b4cd76d5423d60d25eb9189e09b99649a12b6feb",
+  "results": [
+    {
+      "id": "T01",
+      "observation": "Past edit truncates later authored events on selected track; original track remains immutable",
+      "originalTimes": [
+        0,
+        4,
+        8
+      ],
+      "editedTimes": [
+        0,
+        2
+      ],
+      "originalPhaseAt8": 250,
+      "editedPhaseAt8": 80
+    },
+    {
+      "id": "T02",
+      "observation": "Pause/resume preserves phase continuity for tested track"
+    },
+    {
+      "id": "T03",
+      "observation": "Late callback advances only one unit and starts full dwell from callback time; no catch-up skipping, elapsed presentation duration expands",
+      "initialDeadline": 500,
+      "callback": 3000,
+      "nextIndex": 1,
+      "nextDeadline": 3500
+    },
+    {
+      "id": "T04",
+      "observation": "Cue inside a phrase resolves differently at explicit word anchor versus phrase start; grouped playback needs a cue-crossing policy",
+      "cueOffset": 4,
+      "phraseStart": 0,
+      "explicit": "layer-1",
+      "groupStart": "neutral"
+    },
+    {
+      "id": "T05",
+      "observation": "One em dash disables all segmented reading and authorable word-position cues; plain source retained",
+      "profile": "plain-only",
+      "source": "A bowl — blue."
+    },
+    {
+      "id": "T06",
+      "observation": "Punctuation heuristic splits abbreviation into separate sentence",
+      "sentences": [
+        "Dr.",
+        "Sava arrived.",
+        "She waited."
+      ]
+    },
+    {
+      "id": "T07",
+      "observation": "One association per offset; adding second target replaces first, no multi-track cue group"
+    },
+    {
+      "id": "T08",
+      "observation": "Last association persists at end-of-source; explicit terminal presentation policy absent",
+      "endTarget": "layer-1"
+    },
+    {
+      "id": "T09",
+      "observation": "Reader and composition anchors persist independently; no synchronization declaration",
+      "reader": {
+        "revision": 2,
+        "offset": 829
+      },
+      "composition": {
+        "revision": 2,
+        "offset": 0
+      }
+    },
+    {
+      "id": "T10",
+      "observation": "Temporal evaluation and source-position association work independently; no shared narrative sequencing operation demonstrated"
+    }
+  ],
+  "scope": "actual extracted JS core with TextEncoder compatibility adapter; no browser playback or wall-clock measurement; independent Node rerun pending"
+}
