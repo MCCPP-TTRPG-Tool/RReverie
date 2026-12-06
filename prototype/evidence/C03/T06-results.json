@@ -1,0 +1,9 @@
+{
+  "results": [
+    "PASS exact field change: layer-2 opacity to 0.55",
+    "PASS JSON roundtrip",
+    "PASS changed SVG and exact repeated SVG equality",
+    "PASS invalid count rejection and preserved candidate"
+  ],
+  "scope": "self-authored extracted core with TextEncoder adapter; Node reproduction script not independently run; independent agent pending"
+}
