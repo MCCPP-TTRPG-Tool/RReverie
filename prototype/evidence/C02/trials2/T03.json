@@ -1,0 +1,102 @@
+{
+  "schema": "rreverie.project/2",
+  "state": {
+    "workspace": "kaleidoscope",
+    "draft": "",
+    "source": "",
+    "revision": 0,
+    "textSize": 22
+  },
+  "reader": {
+    "mode": "words",
+    "anchor": {
+      "revision": 0,
+      "offset": 0
+    },
+    "rate": 240,
+    "hold": 0
+  },
+  "geometry": {
+    "layers": [
+      {
+        "id": "layer-1",
+        "shape": "triangle",
+        "count": 6,
+        "mirror": true,
+        "radius": 0.5,
+        "scale": 0.35,
+        "phase": 0,
+        "sides": 6,
+        "inner": 0.2,
+        "e": 0.2,
+        "cx": 0.5,
+        "cy": 0.5,
+        "fill": "#ad9270",
+        "stroke": "#665d50",
+        "filled": true,
+        "width": 0.008,
+        "opacity": 1
+      }
+    ],
+    "clocks": [
+      {
+        "id": "layer-1",
+        "events": [
+          {
+            "at": 0,
+            "phase": 0,
+            "rate": 0,
+            "paused": false
+          }
+        ]
+      }
+    ],
+    "selected": "layer-1",
+    "nextId": 2,
+    "cursor": 0
+  },
+  "lens": {
+    "params": {
+      "mode": "dihedral",
+      "count": 5,
+      "phase": 0,
+      "rotation": 35,
+      "zoom": 1.4,
+      "cx": 0.5,
+      "cy": 0.5,
+      "su": 0.5,
+      "sv": 0.5
+    },
+    "probe": {
+      "w": 600,
+      "h": 600,
+      "x": 529.813332936,
+      "y": 107.163717094,
+      "crop": null
+    },
+    "clock": [
+      {
+        "at": 0,
+        "phase": 0,
+        "rate": 0,
+        "paused": false
+      }
+    ],
+    "identity": 1,
+    "asset": {
+      "kind": "png",
+      "label": "source.png",
+      "width": 640,
+      "height": 480
+    }
+  },
+  "composition": {
+    "anchor": {
+      "revision": 0,
+      "offset": 0
+    },
+    "cues": [],
+    "visual": true,
+    "text": true
+  }
+}
