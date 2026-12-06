@@ -4,10 +4,12 @@ Date: 2026-12-05
 
 Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional due to CR01 review-depth gap.
 
+**Exploratory application branch:** owner-authorized A01–A03 initial implementation now committed in [prototype/](prototype/README.md). Cumulative standalone HTML includes plain reader, radial numerical geometry, PNG import and numerical image lens. Selected A03 core/browser checks pass; actual file launch unverified. No pattern display, animation, video or production architecture. A04 next. Historical T32 research statements below describe the research baseline, not absence of the current prototype. No original experimental commission receives full PASS.
+
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
 - Pass II reviewed all six initial documents, challenged scope assumptions, compared four rival project shapes, and added 14 candidate acceptance scenarios. See [design-space review](docs/FOUNDING_PASS_II.md) and [scenario matrix](experiments/SCENARIO_MATRIX.md).
-- No executable program, schema, benchmarks, external code, assets, dependencies or license selection yet.
+- At research closure: no executable program, schema, benchmarks, external code, assets, dependencies or license selection. See prototype branch note above for subsequent application work.
 - T01 desk research complete: [use cases and precedents](research/studies/T01-use-cases/README.md).
 - T02 desk research complete: [accessibility and safety baseline](research/studies/T02-accessibility/README.md). Proposed guardrails and checks; no compliance or runtime safety established. E01–E06 not run.
 - T03 desk research complete: [art history and visual identity](research/studies/T03-art-history/README.md). Historical references, material vocabulary and provisional palettes; no assets imported or canon established.
