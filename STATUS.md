@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional due to CR01 review-depth gap.
 
-**Exploratory application branch:** owner-authorized A01–A03 initial implementation now committed in [prototype/](prototype/README.md). Cumulative standalone HTML includes plain reader, radial numerical geometry, PNG import and numerical image lens. Selected A03 core/browser checks pass; actual file launch unverified. No pattern display, animation, video or production architecture. A04 next. Historical T32 research statements below describe the research baseline, not absence of the current prototype. No original experimental commission receives full PASS.
+**Current exploratory status (2026-12-06):** A 8/8, B 9/9 initial implementation, C 2/6 (C03 T01–T03 complete; T04–T06 next), D 0/6; 19/29. C02 static authoring application at commit `4eacc756899a6b8795e086495609acc6eb8fb000`; C01 selected cumulative regressions reported PASS; C02 five automated trials and C03 first three reported PASS within scope. No independent human/agent acceptance or full original experiment acceptance. See [recovery ledger](prototype/evidence/RECOVERY_2026-12-06.md) for archived evidence, reproduction limits, missing binary artifacts and candidate requirements. Earlier prototype statements below are historical. Main research unchanged; CR01 remains open. Synchronize and verify evidence at each subsequent milestone.
 
 - Owner supplied the initial concept and repository.
 - Pass I established the research charter and initial candidate experiments (baseline eb8b14715f1a76ad79572261a4d949694a808881).
