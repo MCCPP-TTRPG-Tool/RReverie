@@ -1,0 +1,28 @@
+{
+  "results": [
+    "PASS project validation and roundtrip",
+    "PASS deterministic 3-layer / 8-instance SVG",
+    "ILLUSTRATIVE ONLY host completion traces; not an implemented adapter"
+  ],
+  "trace": [
+    {
+      "mockCompleteAt": 0.4,
+      "hostCompleted": true,
+      "presentationActive": false,
+      "requiredDwell": 0
+    },
+    {
+      "mockCompleteAt": 2,
+      "hostCompleted": true,
+      "presentationActive": false,
+      "requiredDwell": 0
+    },
+    {
+      "mockCompleteAt": 7,
+      "hostCompleted": true,
+      "presentationActive": false,
+      "requiredDwell": 0
+    }
+  ],
+  "scope": "extracted JS core; TextEncoder compatibility adapter; no browser or host integration execution; illustrative traces only"
+}
