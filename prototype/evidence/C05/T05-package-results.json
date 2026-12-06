@@ -1,0 +1,48 @@
+{
+  "results": {
+    "AP02": "real directory relocation verified",
+    "AP04": {
+      "a": "7f2538a6e81af23e034f8ca2efc2cb5f1d7d709f502fa30bdccfebe774e4ecab",
+      "b": "d765d19e41224d3eed5d7929f1f50b9bf9ebe8c9688cb5af5626a201f614f267",
+      "sizeA": 75,
+      "sizeB": 74
+    },
+    "AP05": "replacement refused",
+    "AP06": "missing explicitly reported",
+    "AP07": {
+      "manifestBytes": 250,
+      "directoryPayloadBytes": 325,
+      "archiveBytes": 480,
+      "archiveVerified": true,
+      "manifestOnlyMissing": true
+    },
+    "AP08": {
+      "sourceSha256": "7f2538a6e81af23e034f8ca2efc2cb5f1d7d709f502fa30bdccfebe774e4ecab",
+      "operation": "exact-copy-control",
+      "outputSha256": "7f2538a6e81af23e034f8ca2efc2cb5f1d7d709f502fa30bdccfebe774e4ecab"
+    },
+    "AP09": [
+      "traversal",
+      "absolute",
+      "windows",
+      "oversized",
+      "aggregate"
+    ]
+  },
+  "manifest": {
+    "schema": "study.asset-manifest/1",
+    "assets": [
+      {
+        "id": "motif-1",
+        "version": 1,
+        "path": "assets/motif.png",
+        "size": 75,
+        "sha256": "7f2538a6e81af23e034f8ca2efc2cb5f1d7d709f502fa30bdccfebe774e4ecab",
+        "mediaType": "image/png",
+        "width": 2,
+        "height": 2
+      }
+    ]
+  },
+  "scope": "Python filesystem and ZIP study only; no native loader, PNG decode, consumer import, hardened extraction or performance proof. AP08 exact-copy provenance control, not transformed output."
+}
