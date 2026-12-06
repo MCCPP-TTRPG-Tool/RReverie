@@ -1,0 +1,48 @@
+{
+  "results": [
+    "PASS study evaluator: nine boundary and seek cases",
+    "PASS study evaluator: disable/stop suppresses output",
+    "PASS actual core: four source-position cues and track disable",
+    "PASS actual core: independent geometric phase; recurring source identity",
+    "PASS actual core: project roundtrip"
+  ],
+  "trace": [
+    {
+      "t": 0,
+      "still": "doorway.svg"
+    },
+    {
+      "t": 1.999,
+      "still": "doorway.svg"
+    },
+    {
+      "t": 2,
+      "still": "seat.svg"
+    },
+    {
+      "t": 4.999,
+      "still": "seat.svg"
+    },
+    {
+      "t": 5,
+      "still": null
+    },
+    {
+      "t": 5.999,
+      "still": null
+    },
+    {
+      "t": 6,
+      "still": "doorway.svg"
+    },
+    {
+      "t": 6.5,
+      "still": "doorway.svg"
+    },
+    {
+      "t": 8,
+      "still": null
+    }
+  ],
+  "scope": "Extracted application core with TextEncoder compatibility adapter; fixed-time evaluator is study-only, no browser or host integration, no animated or human evaluation."
+}
