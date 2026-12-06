@@ -1,4 +1,4 @@
-# RReverie exploratory prototype — A03
+# RReverie exploratory prototype — development ledger
 2026-12-05 | Owner authorized the exploratory application campaign and continuation through A03. This branch preserves a cumulative A01–A03 snapshot, not a production product or reopening of T01–T32. Research main is unchanged.
 
 ## Run
@@ -22,3 +22,7 @@ Not formal E02 PASS: selected L01, L02, L03 probes only, no full provider metada
 
 ## Campaign ledger
 A01–A03 initial implementation reached; application milestones 3/8. A04 independent layer temporal controls next (numeric clock model before animated display). A05 text segmentation, A06 timed reading, A07 composition, A08 serialization/diagnostics. Phase B B01–B09 interactive workspace/layout, mandala, kaleidoscope, reader, composition, media, playback/accessibility, presets and portable build; C01–C06 correctness, human workflow, agent workflow, application studies, architectural flaws, owner revision; D01–D06 implementation/research review, dispositions, requirements, pre-SPEC/SPEC, handoff. 8+9+6+6=29 tasks (earlier conversational 23-task count was an arithmetic error). Do not treat passing partial reference tests as phase closure or automatic authority to integrate other projects. End with useful owner-reviewed interface and evidence-informed agent handoff; no merge into main performed.
+
+## Subsequent milestones
+
+A04 temporal tracks (33aed2f), A05 source segmentation (033debe), A06 timed reader (17e01b6), A07 source-position composition (1f63aa5), A08 project JSON (c848151), B01 workspace shell (07a545d). The preceding A03 section is historical, not current feature status. See [B01 report](B01_WORKSPACE.md). Initial application milestones 8/8; interface 1/9; overall 9/29. Earlier test-source synchronization remains partial. B02 next; no formal full experiment PASS.
