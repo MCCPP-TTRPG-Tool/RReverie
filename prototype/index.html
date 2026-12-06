@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>RReverie — Workshop A03</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#ebe8df;background:#171b1a;line-height:1.5;--panel:#222826;--border:#49524b;--muted:#b9c1b8;--accent:#d1bd90;--ink:#252923;--paper:#f1eee5}
+*{box-sizing:border-box}body{margin:0}button,textarea,input{font:inherit}button{cursor:pointer;color:inherit;background:#2d3530;border:1px solid #69766b;border-radius:5px;padding:.58rem .8rem}button:hover{background:#39433b}button[aria-pressed="true"],button.primary{background:var(--accent);color:#201e19;border-color:var(--accent)}button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #edcf83;outline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:1.4rem;font-weight:550;letter-spacing:.035em}h2{font-size:1.13rem;font-weight:600}h3{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.muted{color:var(--muted);font-size:.9rem}.small{font-size:.8rem}.header{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:1rem 1.35rem;border-bottom:1px solid var(--border);flex-wrap:wrap}.brand{display:flex;gap:.85rem;align-items:baseline;flex-wrap:wrap}.badge{font-size:.75rem;color:var(--accent);border:1px solid #887b5d;border-radius:4px;padding:.16rem .45rem}.nav{display:flex;gap:.5rem;flex-wrap:wrap;padding:.75rem 1.35rem;border-bottom:1px solid var(--border)}.nav button{min-width:8rem}.shell{padding:1.15rem 1.35rem;max-width:1600px;margin:auto}.intro{display:flex;justify-content:space-between;gap:1rem;align-items:start;margin-bottom:1rem;flex-wrap:wrap}.layout{display:grid;grid-template-columns:minmax(235px,1fr) minmax(300px,2fr) minmax(190px,.8fr);gap:.9rem;align-items:start}.panel{background:var(--panel);border:1px solid var(--border);border-radius:7px;min-width:0;overflow-wrap:anywhere}.panel-head{padding:.8rem 1rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}.body{padding:1rem;display:grid;gap:.85rem}.actions{display:flex;gap:.5rem;flex-wrap:wrap}textarea{display:block;width:100%;min-height:240px;resize:vertical;background:#141917;color:#f0eee6;border:1px solid #788278;border-radius:4px;padding:.7rem;line-height:1.55;overflow-wrap:anywhere}label{font-size:.9rem;font-weight:600}.preview{background:var(--paper);color:var(--ink);min-height:370px;padding:clamp(1rem,4vw,2.5rem);display:flex;flex-direction:column;justify-content:center;border-radius:0 0 6px 6px}.preview article{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-family:Georgia,"Times New Roman",serif}.preview .empty{font-size:1rem;color:#4d554c;text-align:center;max-width:30rem;margin:auto}.preview .empty strong{display:block;font-size:1.1rem;margin-bottom:.45rem}.setting{display:grid;gap:.4rem}.setting input{width:100%;accent-color:var(--accent)}.setting .value{font-variant-numeric:tabular-nums;color:var(--accent)}.rule{border-top:1px solid var(--border);padding-top:.85rem}.diag{margin-top:.9rem}.diag dl{display:grid;grid-template-columns:minmax(7rem,1fr) 2fr;gap:.35rem 1rem;margin:0;font-size:.83rem}.diag dt{color:var(--muted)}.diag dd{margin:0;font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.footer{padding:1rem 1.35rem;color:var(--muted);font-size:.8rem;border-top:1px solid var(--border)}[hidden]{display:none!important}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(220px,1fr) minmax(270px,1.6fr)}.inspector{grid-column:1/-1}.preview{min-height:310px}}@media(max-width:650px){.header,.nav,.shell,.footer{padding-left:.8rem;padding-right:.8rem}.layout{grid-template-columns:minmax(0,1fr)}.inspector{grid-column:auto}.nav button{flex:1;min-width:7rem}.preview{min-height:230px}.diag dl{grid-template-columns:1fr}.diag dd{margin-bottom:.4rem}textarea{min-height:160px}}
+.geometry-form{display:grid;gap:.65rem}.geometry-form select,.geometry-form input[type=number]{width:100%;background:#141917;color:inherit;border:1px solid #788278;border-radius:4px;padding:.4rem}.geometry-form label{display:grid;gap:.2rem}.geometry-form input[type=checkbox]{width:auto}.geom-data{white-space:pre-wrap;font:12px ui-monospace,monospace;max-height:300px;overflow:auto}.geom-note{color:#4d554c;max-width:35rem;margin:auto}select{font:inherit}button:disabled{opacity:.5;cursor:not-allowed}.body{min-width:0;grid-template-columns:minmax(0,1fr)}#lens-file{width:100%;min-width:0;max-width:100%}.geometry-form input,.geometry-form select{min-width:0;max-width:100%}.geom-note{min-width:0;max-width:100%}</style>
+</head>
+<body>
+<header class="header"><div class="brand"><h1>RReverie</h1><span class="badge">A03 · image lens lab</span></div><div class="actions"><button id="neutral" type="button">Neutral preview <span class="small">(Esc)</span></button></div></header>
+<nav class="nav" aria-label="Workspaces"><button type="button" data-workspace="mandala">Mandala</button><button type="button" data-workspace="kaleidoscope">Kaleidoscope</button><button type="button" data-workspace="reader" aria-pressed="true">Reader</button><button type="button" data-workspace="composition">Composition</button></nav>
+<main class="shell">
+<div class="intro"><div><h2 id="workspace-title">Literary workspace</h2><p class="muted" id="workspace-description">Prepare a passage and read it on an independent, untimed surface.</p></div><span class="badge" id="workspace-state">Plain reading available</span></div>
+<div class="layout">
+<section class="panel" aria-labelledby="source-heading"><div class="panel-head"><h3 id="source-heading">Source</h3></div><div class="body" id="reader-source"><label for="draft">Text draft</label><textarea id="draft" spellcheck="false" placeholder="Paste a passage here."></textarea><p class="muted small">Text stays in this page. Apply commits a draft to the reading surface; switching workspaces does not discard it.</p><div class="actions"><button type="button" id="apply" class="primary">Apply text</button><button type="button" id="sample">Replace draft with example</button></div><p id="source-status" class="muted small" role="status">No text committed.</p></div><div class="body" id="geometry-source" hidden><h3>Layers</h3><label for="layer-select">Selected layer</label><select id="layer-select"></select><div class="actions"><button id="layer-add">Add layer</button><button id="layer-remove">Remove</button></div><p class="muted small">Each layer is independently authored. Numeric preview only; visual output remains gated pending review.</p><p id="geometry-status" role="status" class="muted small"></p></div><div class="body" id="lens-source" hidden><h3>Still source</h3><label for="lens-file">Local still PNG (up to 8 MiB, 2048 × 2048)</label><input type="file" id="lens-file" accept="image/png,.png"><div class="actions"><button id="lens-chart">Use reference chart A</button><button id="lens-clear">Clear source</button></div><p class="muted small">Images are decoded locally and sampled in memory, not displayed or uploaded. Animated PNG and video are not supported.</p><p id="lens-status" role="status" class="muted small">No source selected.</p></div><div class="body" id="pending-source" hidden><p id="pending-description"></p><p class="muted">No source import or generated pattern is available in this workspace yet.</p></div></section>
+<section class="panel" aria-labelledby="preview-heading"><div class="panel-head"><h3 id="preview-heading">Preview</h3><span class="small muted" id="preview-state">Neutral</span></div><div class="preview" id="preview"><div id="empty-preview" class="empty"><strong id="empty-title">Reading surface</strong><p id="empty-detail">Apply a text draft to begin. No timed playback or decorative motion is active.</p></div><div id="geometry-preview" hidden class="geom-note"><h2>Geometry reference</h2><p>Pattern display is withheld pending spatial-pattern assessment. The geometry engine evaluates all motif instances locally.</p><pre id="geometry-data" class="geom-data"></pre></div><div id="lens-preview" hidden class="geom-note"><h2>Image lens reference</h2><p>Numerical samples only. Pattern and image display remain withheld pending applicable assessment.</p><pre class="geom-data" id="lens-data"></pre></div><article id="reading" aria-label="Committed source text" hidden></article></div></section>
+<aside class="panel inspector" aria-labelledby="inspector-heading"><div class="panel-head"><h3 id="inspector-heading">Properties</h3></div><div class="body"><div id="reader-settings" class="setting"><label for="text-size">Reading size <output id="size-value" class="value" for="text-size">22 px</output></label><input type="range" id="text-size" min="16" max="36" step="1" value="22"><button type="button" id="show-reading">Show reading surface</button></div><div id="geometry-settings" class="geometry-form" hidden><label>Motif<select id="g-shape"><option>triangle</option><option>petal</option><option>polygon</option><option>disk</option><option>annulus</option><option>rosette</option></select></label><label>Repeats (1–12)<input id="g-count" type="number" min="1" max="12" step="1"></label><label>Reflected symmetry<input id="g-mirror" type="checkbox"></label><label>Radial placement<input id="g-radius" type="number" min="0" max="1" step=".05"></label><label>Motif scale<input id="g-scale" type="number" min=".01" max="1" step=".05"></label><label>Phase (degrees)<input id="g-phase" type="number" min="-360" max="360" step="5"></label><label>Polygon sides / rosette lobes<input id="g-sides" type="number" min="3" max="12" step="1"></label><label>Rosette eccentricity<input id="g-e" type="number" min="0" max=".99" step=".05"></label><label>Annulus inner ratio<input id="g-inner" type="number" min="0" max=".95" step=".05"></label><label>Center X<input id="g-cx" type="number" min="0" max="1" step=".05"></label><label>Center Y<input id="g-cy" type="number" min="0" max="1" step=".05"></label><button id="g-apply">Apply layer parameters</button><button id="g-show">Show numerical preview</button></div><div class="geometry-form" id="lens-settings" hidden><label>Symmetry<select id="l-mode"><option value="dihedral">Dihedral (mirrored)</option><option value="cyclic">Cyclic (rotated)</option><option value="none">None</option></select></label><label>Repeats (1–12)<input id="l-count" type="number" min="1" max="12" step="1"></label><label>Output phase (degrees)<input id="l-phase" type="number" min="-360" max="360" step="1"></label><label>Source rotation (degrees)<input id="l-rotation" type="number" min="-360" max="360" step="1"></label><label>Magnification<input id="l-zoom" type="number" min=".1" max="10" step=".1"></label><label>Output center X<input id="l-cx" type="number" min="0" max="1" step=".01"></label><label>Output center Y<input id="l-cy" type="number" min="0" max="1" step=".01"></label><label>Source center U<input id="l-su" type="number" min="0" max="1" step=".01"></label><label>Source center V<input id="l-sv" type="number" min="0" max="1" step=".01"></label><h3>Probe (continuous pixels)</h3><label>Output width<input id="l-w" type="number" value="600" min="1" max="2048" step="1"></label><label>Output height<input id="l-h" type="number" value="600" min="1" max="2048" step="1"></label><label>Probe X<input id="l-x" type="number" value="529.813332936" step="any"></label><label>Probe Y<input id="l-y" type="number" value="107.163717094" step="any"></label><label>Crop bounds (left, top, right, bottom; blank = full source)<input id="l-crop" type="text" placeholder="100,50,700,350"></label><button id="lens-apply">Apply lens and probe</button><button id="lens-show">Show sample diagnostics</button><p id="lens-edit-status" role="status" class="muted small"></p></div><div class="rule"><h3>Preview policy</h3><p class="muted">Neutral, untimed text or numeric geometry/image samples only. Actual pattern display requires assessment; no animation, video or audio in A03.</p><p class="muted small" id="motion-status"></p></div><div class="rule"><h3>Session</h3><p class="muted small">Session memory only. Save your original text elsewhere before closing or reloading.</p></div></div></aside>
+</div>
+<section class="panel diag" aria-labelledby="diagnostics-heading"><div class="panel-head"><h3 id="diagnostics-heading">Diagnostics</h3><span class="small muted">Local session · no external services</span></div><div class="body"><dl><dt>Build</dt><dd>A02 / 0.0.2</dd><dt>Workspace</dt><dd id="diag-workspace">reader</dd><dt>Source revision</dt><dd id="diag-revision">0</dd><dt>Committed length</dt><dd id="diag-length">0 bytes</dd><dt>Preview state</dt><dd id="diag-preview">neutral</dd><dt>Runtime</dt><dd id="diag-runtime"></dd></dl></div></section>
+</main>
+<footer class="footer">RReverie research prototype · independent presentation instruments · no production or accessibility certification.</footer>
+<script id="radial-core">
+'use strict';
+const Radial = (()=>{
+ const TAU=2*Math.PI, shapes=['triangle','petal','polygon','disk','annulus','rosette'];
+ const finite=(v,a,b)=>typeof v==='number'&&Number.isFinite(v)&&v>=a&&v<=b;
+ const integer=(v,a,b)=>Number.isInteger(v)&&finite(v,a,b);
+ const defaults=id=>({id,shape:'triangle',count:6,mirror:true,radius:.5,scale:.35,phase:0,sides:6,inner:.2,e:.2,cx:.5,cy:.5});
+ function validate(l){if(!l||typeof l.id!=='string'||!shapes.includes(l.shape)||!integer(l.count,1,12)||typeof l.mirror!=='boolean'||!finite(l.radius,0,1)||!finite(l.scale,.01,1)||!finite(l.phase,-360,360)||!integer(l.sides,3,12)||!finite(l.inner,0,.95)||!finite(l.e,0,.99)||!finite(l.cx,0,1)||!finite(l.cy,0,1))throw RangeError('Invalid layer field');return l;}
+ function orbit(n,mirror,phi=0){if(!integer(n,1,12)||typeof mirror!=='boolean'||!Number.isFinite(phi))throw RangeError('Invalid symmetry');return Array.from({length:n*(mirror?2:1)},(_,i)=>{const j=mirror?Math.floor(i/2):i, f=mirror&&i%2===1?-1:1,a=phi+j*TAU/n,c=Math.cos(a),s=Math.sin(a);return {id:`${j}:${f}`,matrix:[c,-s*f,s,c*f]};});}
+ const transform=(m,p)=>[m[0]*p[0]+m[1]*p[1],m[2]*p[0]+m[3]*p[1]];
+ function designToPixel(p,w,h,cx=.5,cy=.5){if(!integer(w,1,2048)||!integer(h,1,2048)||!finite(cx,0,1)||!finite(cy,0,1))throw RangeError('Invalid viewport');const s=Math.min(w,h)/2;return [cx*w+s*p[0],cy*h-s*p[1]];}
+ function polygon(n,r){if(!integer(n,3,12)||!finite(r,0,1))throw RangeError('Invalid polygon');return Array.from({length:n},(_,i)=>[r*Math.cos(i*TAU/n),r*Math.sin(i*TAU/n)]);}
+ const rosette=(r,e,a,n)=>r*(1+e*Math.cos(n*a));
+ const wrap=(x,p)=>x-p*Math.floor(x/p);
+ function fold(theta,n,mirror,phi=0){const p=TAU/n,a=wrap(theta-phi,p);return mirror?Math.min(a,p-a):a;}
+ const triangle=Object.freeze([[.25,.02],[.45,.06],[.32,.14]].map(Object.freeze));
+ function points(l){validate(l);if(l.shape==='triangle')return triangle.map(([x,y])=>[(x-.32)*l.scale*4+l.radius,y*l.scale*4]);if(l.shape==='polygon')return polygon(l.sides,l.scale/2).map(([x,y])=>[x+l.radius,y]);return Array.from({length:96},(_,i)=>{const a=i*TAU/96;const r=l.shape==='rosette'?rosette(l.scale/2,l.e,a,l.sides):l.shape==='petal'?l.scale/2*(.65+.35*Math.cos(a)):l.scale/2;return [l.radius+r*Math.cos(a),r*Math.sin(a)];});}
+ function instances(l){validate(l);return orbit(l.count,l.mirror,l.phase*Math.PI/180).map(o=>({...o,vertices:points(l).map(p=>transform(o.matrix,p)),center:transform(o.matrix,[l.radius,0])}));}
+ function edit(l,patch){return validate({...l,...patch});}
+ return Object.freeze({defaults,validate,orbit,transform,designToPixel,polygon,rosette,fold,triangle,points,instances,edit});
+})();
+
+</script>
+<script id="rreverie-lens">
+'use strict';
+const Lens = (()=>{
+ const TAU=2*Math.PI, MAX_DIM=2048, MAX_FILE=8*1024*1024;
+ const finite=(v,a,b)=>typeof v==='number'&&Number.isFinite(v)&&v>=a&&v<=b;
+ const integer=(v,a,b)=>Number.isInteger(v)&&finite(v,a,b);
+ function extent(w,h){if(!integer(w,1,MAX_DIM)||!integer(h,1,MAX_DIM))throw RangeError('Dimensions must be integers 1–2048');}
+ const defaults=()=>({mode:'dihedral',count:6,phase:0,rotation:0,zoom:1,cx:.5,cy:.5,su:.5,sv:.5});
+ function validate(p){if(!p||!['none','cyclic','dihedral'].includes(p.mode)||!integer(p.count,1,12)||!finite(p.phase,-360,360)||!finite(p.rotation,-360,360)||!finite(p.zoom,.1,10)||!['cx','cy','su','sv'].every(k=>finite(p[k],0,1)))throw RangeError('Invalid lens field');return p;}
+ const edit=(p,patch)=>validate({...p,...patch});
+ const radians=a=>a*Math.PI/180;
+ const wrap=(x,p)=>x-p*Math.floor(x/p);
+ function pixelToDesign(x,y,w,h,p){extent(w,h);validate(p);if(!finite(x,0,w)||!finite(y,0,h))throw RangeError('Probe outside viewport');const s=Math.min(w,h)/2;return [(x-p.cx*w)/s,(p.cy*h-y)/s];}
+ function map(q,w,h,p){extent(w,h);validate(p);if(!Array.isArray(q)||q.length!==2||!q.every(v=>finite(v,-4096,4096)))throw RangeError('Invalid design point');const r=Math.hypot(...q);let a=0;if(r!==0){a=Math.atan2(q[1],q[0]);if(p.mode!=='none'){const period=TAU/p.count;a=wrap(a-radians(p.phase),period);if(p.mode==='dihedral')a=Math.min(a,period-a);}}const b=a+radians(p.rotation),s=Math.min(w,h)/2;return {radius:r,foldedDegrees:a*180/Math.PI,uv:[p.su+s*r*Math.cos(b)/(w*p.zoom),p.sv-s*r*Math.sin(b)/(h*p.zoom)]};}
+ function cropCheck(c,w,h){extent(w,h);if(!Array.isArray(c)||c.length!==4||!integer(c[0],0,w-1)||!integer(c[1],0,h-1)||!integer(c[2],1,w)||!integer(c[3],1,h)||c[2]<=c[0]||c[3]<=c[1])throw RangeError('Invalid crop');return c;}
+ function nearest(uv,w,h,c=[0,0,w,h]){cropCheck(c,w,h);if(!Array.isArray(uv)||uv.length!==2||!uv.every(Number.isFinite))throw RangeError('Invalid UV');const [u,v]=uv;if(u<c[0]/w||u>=c[2]/w||v<c[1]/h||v>=c[3]/h)return null;const x=Math.floor(u*w),y=Math.floor(v*h);if(x<c[0]||x>=c[2]||y<c[1]||y>=c[3])return null;return [x,y];}
+ const premultiply=(r,g,b,a)=>[r*a,g*a,b*a,a];
+ const linear=v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4;
+ function chart(id='A'){if(!['A','B','C'].includes(id))throw RangeError('Unknown chart');return {kind:'synthetic',id,width:800,height:400,read(x,y){let r=x/799,g=y/399,b=id==='A'?.25:id==='B'?.75:.5;if(id==='B')[r,g]=[g,r];if(x>=80&&x<120&&y>=40&&y<70)[r,g,b]=[.8,.1,.1];if(x>=450&&x<510&&y>=90&&y<140)[r,g,b]=[.1,.8,.2];if(x>=620&&x<700&&y>=250&&y<280)[r,g,b]=[.1,.2,.8];return premultiply(r,g,b,x<40?.5:1);}};}
+ function rgbaSource(w,h,bytes){extent(w,h);if(!(bytes instanceof Uint8ClampedArray)||bytes.length!==w*h*4)throw RangeError('Invalid RGBA data');return {kind:'png',width:w,height:h,read(x,y){const i=(y*w+x)*4;return premultiply(linear(bytes[i]/255),linear(bytes[i+1]/255),linear(bytes[i+2]/255),bytes[i+3]/255);}};}
+ function sample(source,uv,c){if(!source||typeof source.read!=='function')throw TypeError('No ready source');const texel=nearest(uv,source.width,source.height,c);return {texel,rgba:texel?source.read(...texel):[0,0,0,0]};}
+ function pngInfo(bytes){if(!(bytes instanceof Uint8Array)||bytes.length<33||bytes.length>MAX_FILE||![137,80,78,71,13,10,26,10].every((v,i)=>bytes[i]===v))throw RangeError('Choose a PNG up to 8 MiB');const d=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);let pos=8,w,h,end=false,seenData=false;while(pos+12<=bytes.length){const n=d.getUint32(pos),type=String.fromCharCode(...bytes.subarray(pos+4,pos+8));if(n>bytes.length-pos-12)throw RangeError('Truncated PNG chunk');if(pos===8){if(type!=='IHDR'||n!==13)throw RangeError('Missing PNG header');w=d.getUint32(pos+8);h=d.getUint32(pos+12);extent(w,h);}else if(type==='IHDR')throw RangeError('Duplicate PNG header');if(['acTL','fcTL','fdAT'].includes(type))throw RangeError('Animated PNG is not supported');if(type==='IDAT')seenData=true;pos+=n+12;if(type==='IEND'){if(n!==0||pos!==bytes.length)throw RangeError('Invalid PNG end');end=true;break;}}if(!end||!seenData||!w||!h)throw RangeError('Incomplete PNG');return {width:w,height:h};}
+ function mockFrame(t){if(!Number.isFinite(t)||t<0)throw RangeError('Invalid mock time');return t<40?'A':t<100?'B':t<150?'C':null;}
+ function generation(){let token=0;return {next:()=>++token,current:t=>t===token,cancel:()=>++token};}
+ function color(c){if(!Array.isArray(c)||c.length!==4||!c.every(x=>finite(x,0,1))||c.slice(0,3).some(x=>x>c[3]))throw RangeError('Invalid premultiplied color');return c;}
+ function over(a,b){color(a);color(b);return a.map((x,i)=>x+b[i]*(1-a[3]));}
+ function mix(a,b,t){color(a);color(b);if(!finite(t,0,1))throw RangeError('Invalid mix');return a.map((x,i)=>x*(1-t)+b[i]*t);}
+ return Object.freeze({defaults,validate,edit,pixelToDesign,map,cropCheck,nearest,chart,rgbaSource,sample,pngInfo,mockFrame,generation,over,mix,MAX_FILE,MAX_DIM});
+})();
+
+</script>
+<script id="rreverie-core">
+'use strict';
+const RReverie = (() => {
+  const WORKSPACES = Object.freeze(['mandala','kaleidoscope','reader','composition']);
+  const MAX_BYTES = 1048576;
+  const byteLength = value => new TextEncoder().encode(value).length;
+  const validText = value => typeof value === 'string' && byteLength(value) <= MAX_BYTES;
+  const initialState = () => ({workspace:'reader', draft:'', source:'', revision:0, textSize:22, neutral:true});
+  function transition(state, action) {
+    if (!action || typeof action.type !== 'string') throw new TypeError('Invalid action');
+    switch (action.type) {
+      case 'navigate':
+        if (!WORKSPACES.includes(action.value)) throw new RangeError('Unknown workspace');
+        return {...state, workspace:action.value};
+      case 'draft':
+        if (!validText(action.value)) throw new RangeError('Draft must be text up to 1 MiB (UTF-8 encoded)');
+        return {...state, draft:action.value};
+      case 'apply':
+        return {...state, source:state.draft, revision:state.revision+(state.draft!==state.source?1:0), neutral:false};
+      case 'size':
+        if (!Number.isInteger(action.value)||action.value<16||action.value>36) throw new RangeError('Reading size must be 16–36 px');
+        return {...state,textSize:action.value};
+      case 'neutral': return {...state,neutral:true};
+      case 'show': return {...state,neutral:false};
+      default: throw new RangeError('Unknown action');
+    }
+  }
+  const visible = state => state.workspace==='reader' && !state.neutral && state.source.length>0;
+  const diagnostic = state => ({workspace:state.workspace,revision:state.revision,bytes:byteLength(state.source),preview:visible(state)?'plain text':'neutral'});
+  return Object.freeze({initialState,transition,visible,diagnostic,byteLength,MAX_BYTES,WORKSPACES});
+})();
+</script>
+<script>
+'use strict';
+(() => {
+  const $ = id => document.getElementById(id);
+  const core = RReverie;
+  let state = core.initialState();
+  let layers=[Radial.defaults('layer-1')], selected=0, nextId=2;
+  const fields=['shape','count','mirror','radius','scale','phase','sides','e','inner','cx','cy'];
+  function loadLayer(){const l=layers[selected];for(const f of fields){const el=$('g-'+f);if(f==='mirror')el.checked=l[f];else el.value=l[f];}}
+  function geometryRender(){const sel=$('layer-select');sel.replaceChildren(...layers.map(l=>{const o=document.createElement('option');o.value=l.id;o.textContent=l.id+' · '+l.shape;return o;}));sel.selectedIndex=selected;$('layer-add').disabled=layers.length>=16;$('layer-remove').disabled=layers.length<=1;const visible=state.workspace==='mandala'&&!state.neutral;$('geometry-preview').hidden=!visible;if(visible){const l=layers[selected],list=Radial.instances(l);$('geometry-data').textContent=JSON.stringify({layers:layers.length,totalInstances:layers.reduce((n,l)=>n+Radial.instances(l).length,0),selected:l.id,instances:list.length,firstInstance:list[0].id,firstVertex:list[0].vertices[0],pixel600:Radial.designToPixel(list[0].vertices[0],600,600,l.cx,l.cy),annulusInnerRatio:l.shape==='annulus'?l.inner:undefined},null,2);}}
+  let lens=Lens.defaults(), probe={w:600,h:600,x:529.813332936,y:107.163717094,crop:null}, source=null, sourceLabel='', pending=false, decoding=false;
+  const gen=Lens.generation(), lensFields=['mode','count','phase','rotation','zoom','cx','cy','su','sv'];
+  function loadLens(){for(const k of lensFields)$('l-'+k).value=lens[k];}
+  function lensRender(){const active=state.workspace==='kaleidoscope'&&!state.neutral;$('lens-preview').hidden=!active;$('lens-data').textContent='';if(!active)return;if(!source){$('lens-data').textContent='No ready source. Choose a still PNG or the reference chart.';return;}try{const q=Lens.pixelToDesign(probe.x,probe.y,probe.w,probe.h,lens),m=Lens.map(q,source.width,source.height,lens),sample=Lens.sample(source,m.uv,probe.crop||undefined);$('lens-data').textContent=JSON.stringify({source:sourceLabel,sourceDimensions:[source.width,source.height],outputDimensions:[probe.w,probe.h],q,...m,crop:probe.crop||[0,0,source.width,source.height],...sample,color:'linear premultiplied RGBA; transparent outside crop'},null,2);}catch(e){$('lens-data').textContent=e.message;}}
+  function cancelPending(){if(pending){gen.cancel();pending=false;$('lens-status').textContent=source?'Pending import canceled; prior source retained.':'Pending import canceled.';}}
+  function installSource(s,label){source=s;sourceLabel=label;probe={...probe,crop:null};$('l-crop').value='';$('lens-status').textContent=label+' · '+s.width+' × '+s.height+' · numeric sampling ready.';render();}
+  async function importPNG(file){if(!file)return;if(decoding){$('lens-status').textContent='A previous decode is still settling; select the PNG again after it finishes.';return;}decoding=true;const ticket=gen.next();pending=true;source=null;sourceLabel='';$('lens-status').textContent='Inspecting local PNG…';render();let bitmap=null,canvas=null;try{if(file.size>Lens.MAX_FILE)throw RangeError('PNG exceeds 8 MiB');const bytes=new Uint8Array(await file.arrayBuffer());if(!gen.current(ticket))return;const meta=Lens.pngInfo(bytes);bitmap=await createImageBitmap(file);if(!gen.current(ticket))return;if(bitmap.width!==meta.width||bitmap.height!==meta.height)throw RangeError('Decoded dimensions differ from header');canvas=document.createElement('canvas');canvas.width=meta.width;canvas.height=meta.height;const ctx=canvas.getContext('2d',{willReadFrequently:true,colorSpace:'srgb'});if(!ctx)throw Error('Canvas 2D unavailable');ctx.drawImage(bitmap,0,0);const pixels=ctx.getImageData(0,0,meta.width,meta.height).data;installSource(Lens.rgbaSource(meta.width,meta.height,pixels),file.name);}catch(e){if(gen.current(ticket)){$('lens-status').textContent='Import refused: '+e.message;render();}}finally{if(bitmap)bitmap.close();if(canvas){canvas.width=0;canvas.height=0;}decoding=false;if(gen.current(ticket))pending=false;}}
+  const info = {
+    reader:['Literary workspace','Prepare a passage and read it on an independent, untimed surface.','Plain reading available',''],
+    mandala:['Mandala workspace','Author independent radial motif layers and inspect exact geometry.','A02 · numerical authoring',''],
+    kaleidoscope:['Kaleidoscope workspace','Import a local still or inspect the original reference chart with inverse sampling.','A03 · numerical image lens',''],
+    composition:['Composition workspace','A future surface for independent visual and literary tracks.','Planned · A07 onward','Composition is conditional upon independently useful instruments.']
+  };
+  const example = 'At dawn the rain stopped, and Mira opened the courtyard gate to find a small clay cup beside the threshold.\n\nShe recognized the blue painted rim because her brother had brought the cup home from the market the previous evening.';
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const updateMotion = () => {$('motion-status').textContent='System reduced motion: '+(motion.matches?'requested':'not requested')+'. Motion is disabled in this build regardless.';};
+  if (motion.addEventListener) motion.addEventListener('change',updateMotion);
+  updateMotion();
+  const render = () => {
+    const isReader=state.workspace==='reader', show=core.visible(state), d=core.diagnostic(state), meta=info[state.workspace];
+    document.querySelectorAll('[data-workspace]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.workspace===state.workspace)));
+    $('workspace-title').textContent=meta[0];$('workspace-description').textContent=meta[1];$('workspace-state').textContent=meta[2];$('pending-description').textContent=meta[3];
+    $('reader-source').hidden=!isReader;$('reader-settings').hidden=!isReader;$('pending-source').hidden=state.workspace!=='composition';$('lens-source').hidden=state.workspace!=='kaleidoscope';$('lens-settings').hidden=state.workspace!=='kaleidoscope';$('geometry-source').hidden=state.workspace!=='mandala';$('geometry-settings').hidden=state.workspace!=='mandala';geometryRender();lensRender();
+    if($('draft').value!==state.draft) $('draft').value=state.draft;
+    $('reading').textContent=state.source;$('reading').style.fontSize=state.textSize+'px';$('reading').hidden=!show;$('empty-preview').hidden=show||(['mandala','kaleidoscope'].includes(state.workspace)&&!state.neutral);
+    $('empty-title').textContent=isReader?'Reading surface':'Neutral preview';
+    $('empty-detail').textContent=!isReader?(state.workspace==='mandala'?'Choose Show numerical preview to inspect the geometry.':state.workspace==='kaleidoscope'?'Choose Show sample diagnostics to inspect the image lens.':'This instrument is not implemented yet. Your reading source is retained in session.'):state.neutral&&state.source?'Preview hidden. Show the reading surface to resume untimed reading.':'Apply a text draft to begin. No timed playback or decorative motion is active.';
+    $('preview-state').textContent=show?'Untimed text':state.workspace==='mandala'&&!state.neutral?'Numerical geometry':state.workspace==='kaleidoscope'&&!state.neutral?'Numerical image sample':'Neutral';$('text-size').value=state.textSize;$('size-value').textContent=state.textSize+' px';
+    $('diag-workspace').textContent=d.workspace;$('diag-revision').textContent=d.revision;$('diag-length').textContent=d.bytes+' bytes';$('diag-preview').textContent=state.workspace==='mandala'&&!state.neutral?'numeric geometry':state.workspace==='kaleidoscope'&&!state.neutral?'numeric image sample':d.preview;$('diag-runtime').textContent=location.protocol==='file:'?'local file':'browser page';
+  };
+  const dispatch=action=>{try{if(action.type==='neutral'||(action.type==='navigate'&&action.value!=='kaleidoscope'))cancelPending();state=core.transition(state,action);render();return true;}catch(error){render();$('source-status').textContent=error.message;return false;}};
+  document.querySelectorAll('[data-workspace]').forEach(button=>button.addEventListener('click',()=>dispatch({type:'navigate',value:button.dataset.workspace})));
+  $('draft').addEventListener('input',event=>{if(dispatch({type:'draft',value:event.target.value})) $('source-status').textContent=state.draft===state.source?'Draft matches committed text.':'Draft changed; Apply text to commit.';});
+  $('sample').addEventListener('click',()=>{if(state.draft && state.draft!==example && !window.confirm('Replace the current draft? The committed reading source will be retained until you apply.')) return; if(dispatch({type:'draft',value:example})) $('source-status').textContent='Example placed in draft; Apply text to commit.';});
+  $('apply').addEventListener('click',()=>{if(dispatch({type:'apply'})) $('source-status').textContent='Committed revision '+state.revision+'.';});
+  $('text-size').addEventListener('input',event=>dispatch({type:'size',value:Number(event.target.value)}));
+  $('neutral').addEventListener('click',()=>dispatch({type:'neutral'}));
+  $('show-reading').addEventListener('click',()=>dispatch({type:'show'}));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'){dispatch({type:'neutral'});}});
+  $('layer-select').addEventListener('change',()=>{selected=$('layer-select').selectedIndex;loadLayer();render();});
+  $('layer-add').addEventListener('click',()=>{if(layers.length<16){layers.push(Radial.defaults('layer-'+nextId++));selected=layers.length-1;loadLayer();render();}});
+  $('layer-remove').addEventListener('click',()=>{if(layers.length>1){layers.splice(selected,1);selected=Math.min(selected,layers.length-1);loadLayer();render();}});
+  $('g-apply').addEventListener('click',()=>{try{const patch={};for(const f of fields){const el=$('g-'+f);patch[f]=f==='mirror'?el.checked:f==='shape'?el.value:el.value===''?NaN:Number(el.value);}layers[selected]=Radial.edit(layers[selected],patch);$('geometry-status').textContent='Layer committed.';render();}catch(e){$('geometry-status').textContent=e.message;}});
+  $('g-show').addEventListener('click',()=>dispatch({type:'show'}));
+  $('lens-file').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';importPNG(f);});
+  $('lens-chart').addEventListener('click',()=>{gen.cancel();pending=false;installSource(Lens.chart(),'Original reference chart A');});
+  $('lens-clear').addEventListener('click',()=>{gen.cancel();pending=false;source=null;sourceLabel='';probe={...probe,crop:null};$('l-crop').value='';$('lens-status').textContent='Source cleared.';render();});
+  $('lens-apply').addEventListener('click',()=>{try{const patch={};for(const k of lensFields){const el=$('l-'+k);patch[k]=k==='mode'?el.value:el.value.trim()===''?NaN:Number(el.value);}const candidate=Lens.edit(lens,patch),next={};for(const k of ['w','h','x','y']){const v=$('l-'+k).value;next[k]=v.trim()===''?NaN:Number(v);}Lens.pixelToDesign(next.x,next.y,next.w,next.h,candidate);const c=$('l-crop').value.trim();next.crop=c?c.split(',').map(v=>v.trim()===''?NaN:Number(v)):null;if(next.crop){if(!source)throw Error('Select a source before setting a crop');Lens.cropCheck(next.crop,source.width,source.height);}lens=candidate;probe=next;$('lens-edit-status').textContent='Lens and probe committed.';render();}catch(e){$('lens-edit-status').textContent=e.message;}});
+  $('lens-show').addEventListener('click',()=>dispatch({type:'show'}));
+  loadLayer();loadLens();render();
+})();
+</script>
+</body>
+</html>
