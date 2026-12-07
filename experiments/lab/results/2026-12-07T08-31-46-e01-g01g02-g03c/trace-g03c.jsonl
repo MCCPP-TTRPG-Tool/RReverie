@@ -1,0 +1,97 @@
+{"caseId":"G03C-inventory-reconciliation","note":"24 SVG files exist on disk (generated during testing)","result":"PASS"}
+{"caseId":"G03C-inventory-reconciliation","note":"24 SVG exports retained as deliverables in the manifest","result":"PASS"}
+{"caseId":"G03C-inventory-reconciliation","note":"every raster PNG on disk is recorded in the manifest","result":"PASS"}
+{"caseId":"G03C-inventory-reconciliation","note":"every manifest entry matches the file on disk (SHA-256)","result":"FAIL","reason":"structural inequality: Expected values to be strictly deep-equal:\n\n1 !== 0\n"}
+{"caseId":"G03C-identifier-convention","note":"explicit identifier convention is exported","result":"PASS","detail":"/^[A-Za-z0-9._-]{1,64}$/"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a\\\"><script>alert(1)</script>\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>alert(1)</script>\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"ring id=\\\"x\\\" onload=\\\"alert(1)\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"ring id=\\\"x\\\" onload=\\\"alert(1)\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a<b\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a<b\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a&b\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a b\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a\\nb\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\nb\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"a'b\"","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a'b\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"\"","result":"PASS","diagnostic":"field 'id': occurrence id must be a non-empty string","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed occurrence id rejected: \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","result":"PASS","diagnostic":"field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"","expectedField":"id","actualField":"id"}
+{"caseId":"G03C-identifier-convention","note":"malformed motif reference rejected: \"a\\\"><script>\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed catalog key rejected: \"a\\\"><script>\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed motif reference rejected: \"a b\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed catalog key rejected: \"a b\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed motif reference rejected: \"a&b\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed catalog key rejected: \"a&b\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed motif reference rejected: \"<motif>\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"<motif>\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed catalog key rejected: \"<motif>\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"<motif>\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed motif reference rejected: \"\"","result":"PASS","diagnostic":"field 'motifId': must reference a catalog motif","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"malformed catalog key rejected: \"\"","result":"PASS","diagnostic":"field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"\"","expectedField":"motifId","actualField":"motifId"}
+{"caseId":"G03C-identifier-convention","note":"supported identifier characters accepted","result":"PASS"}
+{"caseId":"G03C-identifier-convention","result":"PASS","detail":"identifier convention /^[A-Za-z0-9._-]{1,64}$/ enforced at Occurrence and Catalog boundaries; 14 adversarial identifiers refused"}
+{"caseId":"G03C-attribute-escaping","note":"escaped attribute value contains no raw angle bracket or double quote","result":"PASS","detail":"a&quot;&gt;&lt;script&gt;alert(1)&lt;/script&gt;&lt;g id=&quot;b"}
+{"caseId":"G03C-attribute-escaping","note":"markup is escaped as inert text","result":"PASS","detail":"a&quot;&gt;&lt;script&gt;alert(1)&lt;/script&gt;&lt;g id=&quot;b"}
+{"caseId":"G03C-attribute-escaping","note":"hostile identifiers render within the restricted vocabulary","result":"PASS","detail":""}
+{"caseId":"G03C-attribute-escaping","note":"no forbidden marker introduced by hostile identifiers","result":"PASS"}
+{"caseId":"G03C-attribute-escaping","note":"no script element introduced","result":"PASS","detail":"escaped"}
+{"caseId":"G03C-attribute-escaping","note":"exactly one authored group; no injected element","result":"PASS"}
+{"caseId":"G03C-attribute-escaping","note":"exactly one authored polygon","result":"PASS"}
+{"caseId":"G03C-attribute-escaping","note":"hostile identifier text is inert escaped content","result":"PASS","detail":"escaped"}
+{"caseId":"G03C-attribute-escaping","result":"PASS","detail":"identifier-derived attributes are escaped; adversarial identifiers cannot introduce elements, attributes or executable content"}
+{"caseId":"G03C-forbidden-marker-case","note":"every forbidden marker is lowercase (consistent with lowercased input)","result":"PASS"}
+{"caseId":"G03C-forbidden-marker-case","note":"mixed-case foreignObject is detected after lowercasing","result":"PASS","detail":"marker matched"}
+{"caseId":"G03C-forbidden-marker-case","note":"restricted validator rejects foreignObject","result":"PASS","detail":"forbidden marker: <foreignobject; element not permitted: <foreignobject>; element not permitted: </foreignobject>"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: <script>","result":"PASS","detail":"<script>"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: onload=","result":"PASS","detail":"onload="}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: javascript:","result":"PASS","detail":"javascript:"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: xlink:href","result":"PASS","detail":"xlink:href"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: <animate","result":"PASS","detail":"<animate"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: <set","result":"PASS","detail":"<set"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: <style","result":"PASS","detail":"<style"}
+{"caseId":"G03C-forbidden-marker-case","note":"marker detected: <iframe","result":"PASS","detail":"<iframe"}
+{"caseId":"G03C-forbidden-marker-case","result":"PASS","detail":"forbidden-marker list is uniformly lowercase and the previously unreachable mixed-case foreignObject marker is now detected"}
+{"caseId":"G03C-restricted-vocabulary","note":"all 24 retained SVGs validated","result":"PASS"}
+{"caseId":"G03C-restricted-vocabulary","note":"non-vocabulary element rejected","result":"PASS","detail":"element not permitted: <rect>; attribute not permitted on <rect>: width; attribute not permitted on <rect>: height"}
+{"caseId":"G03C-restricted-vocabulary","note":"non-vocabulary attribute rejected","result":"PASS","detail":"attribute not permitted on <polygon>: stroke"}
+{"caseId":"G03C-restricted-vocabulary","note":"event-handler attribute rejected","result":"PASS","detail":"attribute not permitted on <g>: onclick"}
+{"caseId":"G03C-restricted-vocabulary","note":"unclosed element rejected","result":"PASS","detail":"unclosed elements: svg,g"}
+{"caseId":"G03C-restricted-vocabulary","note":"raw angle bracket in text rejected","result":"PASS","detail":"malformed tag at offset 72; unclosed elements: svg,title"}
+{"caseId":"G03C-restricted-vocabulary","note":"validator does not rewrite its input (validation, not sanitization)","result":"PASS"}
+{"caseId":"G03C-restricted-vocabulary","result":"PASS","detail":"self-produced restricted SVG validated against the documented element/attribute allowlist; synthetic violations rejected; input never rewritten. This is NOT sanitization of arbitrary imported SVG.","validator":"validateRestrictedSvg (self-produced output only)"}
+{"caseId":"G03C-presentation-policy","note":"default review surface embeds no images","result":"PASS","detail":"text only"}
+{"caseId":"G03C-presentation-policy","note":"default review surface links no images","result":"PASS","detail":"text only"}
+{"caseId":"G03C-presentation-policy","note":"review surface distinguishes: Technical inspection","result":"PASS","detail":"Technical inspection"}
+{"caseId":"G03C-presentation-policy","note":"review surface distinguishes: Offscreen diagnostic analysis","result":"PASS","detail":"Offscreen diagnostic analysis"}
+{"caseId":"G03C-presentation-policy","note":"review surface distinguishes: Named-profile spatial pattern assessment","result":"PASS","detail":"Named-profile spatial pattern assessment"}
+{"caseId":"G03C-presentation-policy","note":"review surface distinguishes: Human artistic assessment","result":"PASS","detail":"Human artistic assessment"}
+{"caseId":"G03C-presentation-policy","note":"default review surface states UNASSESSED status","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet marked historical experimental material","result":"PASS","detail":"banner"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet explicitly unavailable for approved human presentation","result":"PASS","detail":"banner"}
+{"caseId":"G03C-presentation-policy","note":"review package contains no motion/script/autoplay marker: <script","result":"PASS","detail":"<script"}
+{"caseId":"G03C-presentation-policy","note":"review package contains no motion/script/autoplay marker: <animate","result":"PASS","detail":"<animate"}
+{"caseId":"G03C-presentation-policy","note":"review package contains no motion/script/autoplay marker: autoplay=","result":"PASS","detail":"autoplay="}
+{"caseId":"G03C-presentation-policy","note":"review package contains no motion/script/autoplay marker: <video","result":"PASS","detail":"<video"}
+{"caseId":"G03C-presentation-policy","note":"review package contains no motion/script/autoplay marker: <audio","result":"PASS","detail":"<audio"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet contains no motion/script/autoplay marker: <script","result":"PASS","detail":"<script"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet contains no motion/script/autoplay marker: <animate","result":"PASS","detail":"<animate"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet contains no motion/script/autoplay marker: autoplay=","result":"PASS","detail":"autoplay="}
+{"caseId":"G03C-presentation-policy","note":"contact sheet contains no motion/script/autoplay marker: <video","result":"PASS","detail":"<video"}
+{"caseId":"G03C-presentation-policy","note":"contact sheet contains no motion/script/autoplay marker: <audio","result":"PASS","detail":"<audio"}
+{"caseId":"G03C-presentation-policy","note":"manifest presentation status remains UNASSESSED","result":"PASS","detail":"ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only"}
+{"caseId":"G03C-presentation-policy","note":"named-profile spatial pattern assessment not performed","result":"PASS"}
+{"caseId":"G03C-presentation-policy","note":"offscreen diagnostic analysis not performed","result":"PASS"}
+{"caseId":"G03C-presentation-policy","note":"technical inspection separated and recorded as performed","result":"PASS"}
+{"caseId":"G03C-presentation-policy","note":"human artistic assessment separated and pending","result":"PASS"}
+{"caseId":"G03C-presentation-policy","note":"artifact-manifest.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/comp-g03-c1.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/comp-g03-c2.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/comp-g03-c3.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/dream-sparse.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/kaleido-dense.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/mandala-layers.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"compositions/ornament-quiet.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"contact-sheet.html: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/comp-g03-c1.t2.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/comp-g03-c2.t2.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/comp-g03-c3.t2.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/dream-sparse.t0.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/kaleido-dense.t0.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/mandala-layers.t0.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"geometry/ornament-quiet.t0.json: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","note":"REVIEW_PACKAGE.md: no screened state claimed","result":"PASS","detail":"UNASSESSED"}
+{"caseId":"G03C-presentation-policy","result":"PASS","detail":"default review surface is a neutral text inventory; contact sheet retained as historical experimental material and marked not an approved human-presentation surface; all artifacts remain UNASSESSED; no safety inferred from grayscale/static/symmetry/numerical correctness"}

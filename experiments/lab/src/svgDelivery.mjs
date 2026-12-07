@@ -74,7 +74,7 @@ export function renderCompositionSVG({ evaluation, W, H, cx = 0.5, cy = 0.5, fil
   let polygonCount = 0;
   for (const occ of evaluation.occurrences) {
     const occFill = fillFor(occ);
-    lines.push(`  <g id="${occ.id}" data-motif="${occ.motifId}" data-revision="${occ.motifRevision}" data-operator="${occ.operator}" data-phase="${fmtCoord(occ.phaseDeg)}" data-scale="${fmtCoord(occ.scale)}" data-layer="${occ.layerOrder}">`);
+    lines.push(`  <g id="${escapeAttr(occ.id)}" data-motif="${escapeAttr(occ.motifId)}" data-revision="${occ.motifRevision}" data-operator="${escapeAttr(occ.operator)}" data-phase="${fmtCoord(occ.phaseDeg)}" data-scale="${fmtCoord(occ.scale)}" data-layer="${occ.layerOrder}">`);
     for (const inst of occ.geometry) {
       const pts = inst.vertices
         .map((v) => {
@@ -106,8 +106,114 @@ function escapeText(s) {
   return String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
-/** Element/content types that must never appear in an exported artifact. */
-export const FORBIDDEN_SVG_MARKERS = ['<script', 'javascript:', 'onload=', '<image', '<foreignObject', 'xlink:href', 'href=', '<use', '<animate', '<set'];
+/**
+ * G03-C F2 defense-in-depth: attribute-value escaping for identifier-derived
+ * attributes. Primary protection is the authored-state identifier convention
+ * (instances.validateIdentifier); this escaper additionally guarantees that
+ * even a nonconforming value cannot break out of its attribute, introduce an
+ * element or inject content. Quotes are never emitted raw.
+ */
+export function escapeAttr(s) {
+  return String(s)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;')
+    .replaceAll('`', '&#96;');
+}
+
+/**
+ * Element/content markers that must never appear in an exported artifact.
+ * Every marker is lowercase and is matched against lowercased input (G03-C F3:
+ * the previous mixed-case '<foreignObject' marker could never match).
+ */
+export const FORBIDDEN_SVG_MARKERS = [
+  '<script', 'javascript:', 'onload=', '<image', '<foreignobject', 'xlink:href',
+  'href=', '<use', '<animate', '<set', '<style', '<iframe', '<object', '<embed', 'data:',
+];
+
+/** Documented restricted vocabulary: only these elements may be emitted. */
+export const ALLOWED_SVG_ELEMENTS = ['svg', 'title', 'desc', 'g', 'polygon'];
+
+/** Documented restricted attributes, per element. */
+export const ALLOWED_SVG_ATTRIBUTES = {
+  svg: ['xmlns', 'width', 'height', 'viewBox'],
+  title: [],
+  desc: [],
+  g: ['id', 'data-motif', 'data-revision', 'data-operator', 'data-phase', 'data-scale', 'data-layer'],
+  polygon: ['points', 'fill', 'fill-opacity'],
+};
+
+/**
+ * G03-C F3: validate that a document is within the adapter's documented
+ * restricted SVG vocabulary.
+ *
+ * This validates SELF-PRODUCED adapter output only (a small structural check
+ * against an element/attribute allowlist). It is NOT a sanitizer for arbitrary
+ * imported SVG: it never rewrites, cleans or accepts untrusted documents, and
+ * violations are reported, not repaired. It is not a general XML parser and
+ * makes no security claim about third-party SVG.
+ */
+export function validateRestrictedSvg(svg) {
+  if (typeof svg !== 'string') return { ok: false, violations: ['not a string'], elements: [] };
+  const violations = [];
+  const lower = svg.toLowerCase();
+  for (const marker of FORBIDDEN_SVG_MARKERS) {
+    if (lower.includes(marker)) violations.push(`forbidden marker: ${marker}`);
+  }
+  const elements = [];
+  const stack = [];
+  let i = 0;
+  let rootCount = 0;
+  const checkText = (start, end) => {
+    const text = svg.slice(start, end);
+    if (text.includes('<') || text.includes('>')) violations.push(`raw angle bracket in text content near offset ${start}`);
+  };
+  while (i < svg.length) {
+    const lt = svg.indexOf('<', i);
+    if (lt === -1) { checkText(i, svg.length); break; }
+    checkText(i, lt);
+    if (svg.startsWith('<!--', lt)) { violations.push(`comment not permitted at offset ${lt}`); break; }
+    const gt = svg.indexOf('>', lt);
+    if (gt === -1) { violations.push(`unterminated tag at offset ${lt}`); break; }
+    const raw = svg.slice(lt + 1, gt);
+    if (raw.startsWith('/')) {
+      const name = raw.slice(1).trim().toLowerCase();
+      if (!ALLOWED_SVG_ELEMENTS.includes(name)) violations.push(`element not permitted: </${name}>`);
+      const open = stack.pop();
+      if (open !== name) violations.push(`mismatched close </${name}> (open ${open ?? 'none'})`);
+    } else {
+      const selfClosing = raw.endsWith('/');
+      const body = selfClosing ? raw.slice(0, -1) : raw;
+      const nameMatch = body.match(/^([A-Za-z][A-Za-z0-9:_-]*)/);
+      if (!nameMatch) { violations.push(`malformed tag at offset ${lt}`); break; }
+      const name = nameMatch[1].toLowerCase();
+      if (!ALLOWED_SVG_ELEMENTS.includes(name)) violations.push(`element not permitted: <${name}>`);
+      if (stack.length === 0) rootCount++;
+      elements.push(name);
+      const attrText = body.slice(nameMatch[1].length);
+      const allowed = ALLOWED_SVG_ATTRIBUTES[name] || [];
+      let consumed = 0;
+      const attrRe = /\s+([A-Za-z_][A-Za-z0-9:._-]*)\s*=\s*"([^"]*)"/g;
+      let am;
+      while ((am = attrRe.exec(attrText)) !== null) {
+        consumed += am[0].length;
+        const attrName = am[1];
+        const value = am[2];
+        if (!allowed.includes(attrName)) violations.push(`attribute not permitted on <${name}>: ${attrName}`);
+        if (/[<>]/.test(value)) violations.push(`raw angle bracket in attribute ${attrName} on <${name}>`);
+        if (/\son[a-z]+\s*=/.test(value.toLowerCase())) violations.push(`event-handler text in attribute ${attrName} on <${name}>`);
+      }
+      if (consumed !== attrText.length) violations.push(`unparsed attribute syntax on <${name}>: ${JSON.stringify(attrText.slice(consumed))}`);
+      if (!selfClosing) stack.push(name);
+    }
+    i = gt + 1;
+  }
+  if (rootCount !== 1) violations.push(`expected exactly one root element, saw ${rootCount}`);
+  if (stack.length > 0) violations.push(`unclosed elements: ${stack.join(',')}`);
+  return { ok: violations.length === 0, violations, elements };
+}
 
 /** Structural reopen of self-produced deterministic SVG (inspection, not a general parser). */
 export function inspectSvg(svg, expected = {}) {

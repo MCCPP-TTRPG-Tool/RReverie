@@ -57,6 +57,11 @@ export const MANDATORY_CASES = {
     'G03D-center-placement', 'G03D-clipping-no-rescale', 'G03E-svg-contract', 'G03E-raster',
     'G03F-collection', 'G03-manifest', 'G03-review-package',
   ],
+  g03c: [
+    'G03C-inventory-reconciliation', 'G03C-identifier-convention',
+    'G03C-attribute-escaping', 'G03C-forbidden-marker-case',
+    'G03C-restricted-vocabulary', 'G03C-presentation-policy',
+  ],
 };
 
 const SUITE_FILES = {
@@ -64,6 +69,7 @@ const SUITE_FILES = {
   harness: 'tests/harness.test.mjs',
   mutations: 'tests/mutations.test.mjs',
   g03: 'tests/g03.test.mjs',
+  g03c: 'tests/g03c.test.mjs',
 };
 
 function listFiles(dir, base = dir, acc = []) {

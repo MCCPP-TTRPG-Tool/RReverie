@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 import { Catalog, Composition, Occurrence, evaluateComposition, deserialize } from '../src/instances.mjs';
-import { renderCompositionSVG, inspectSvg, linearToSrgb255, FORBIDDEN_SVG_MARKERS } from '../src/svgDelivery.mjs';
+import { renderCompositionSVG, inspectSvg, linearToSrgb255, validateRestrictedSvg } from '../src/svgDelivery.mjs';
 import { pixelFromDesign } from '../src/coords.mjs';
 import { verifyFixture } from '../src/fixtureIdentity.mjs';
 import { rasterizeSvg, findBrowser } from '../tools/rasterize.mjs';
@@ -337,15 +337,22 @@ test('G03-D viewport and placement', async (t) => {
 test('G03-E SVG delivery contract and raster comparison', async (t) => {
   await t.test('G03E-svg-contract', () => {
     const svgs = manifest.filter((m) => m.path.endsWith('.svg'));
-    harness.assertCondition(svgs.length >= 16, meta('G03E-svg-contract', 'artifact inventory has the expected SVG set'), `count=${svgs.length}`);
+    // 20 SVGs exist at this point (baseline 8 + gallery 9 + concentric 3);
+    // the 4 collection exports are validated in G03-F and every retained SVG
+    // is revalidated at manifest time.
+    harness.assertExact(svgs.length, 20, meta('G03E-svg-contract', 'all 20 SVGs existing at this point are swept'));
     for (const entry of svgs) {
       const svg = readFileSync(join(repoDir, entry.path), 'utf8');
-      const markers = FORBIDDEN_SVG_MARKERS.filter((mk) => svg.toLowerCase().includes(mk));
-      if (markers.length > 0) throw new Error(`${entry.path}: forbidden markers ${markers.join(',')}`);
+      const validation = validateRestrictedSvg(svg);
+      if (!validation.ok) throw new Error(`${entry.path}: restricted-vocabulary violations ${validation.violations.join('; ')}`);
       harness.assertCondition(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"'), meta('G03E-svg-contract', `${entry.path}: single restricted root`), 'SVG root + namespace only');
       harness.assertCondition(/width="\d+" height="\d+"/.test(svg), meta('G03E-svg-contract', `${entry.path}: explicit dimensions`), 'width/height attributes');
     }
-    harness.record({ caseId: 'G03E-svg-contract', result: 'PASS', detail: `${svgs.length} SVG artifacts inspected: original geometric elements and static presentation attributes only; no scripts/external references/embedded content` });
+    harness.record({
+      caseId: 'G03E-svg-contract', result: 'PASS',
+      detail: `${svgs.length} of ${svgs.length} SVGs existing at this point validated against the documented restricted vocabulary (svg/title/desc/g/polygon + static presentation attributes); the 4 collection exports are validated in G03-F and all 24 are revalidated at manifest time; no scripts, external references, embedded content or disallowed elements/attributes`,
+      validator: 'validateRestrictedSvg — self-produced-output allowlist validation, NOT a sanitizer for imported SVG',
+    });
   });
 
   await t.test('G03E-raster', () => {
@@ -468,80 +475,139 @@ test('G03-F artistic utility collection', async (t) => {
       const expectedCount = c.rings.reduce((s, r) => s + (r.operator === 'none' ? 1 : r.operator === 'orbit-C' ? r.symmetryN : 2 * r.symmetryN), 0);
       harness.assertExact(insp.polygonCount, expectedCount, meta('G03F-collection', `${c.id}: resolved instance count matches authored rings`));
       harness.assertExact(insp.forbiddenMarkers, [], meta('G03F-collection', `${c.id}: clean content`));
+      const validation = validateRestrictedSvg(out.svg);
+      harness.assertCondition(validation.ok, meta('G03F-collection', `${c.id}: within the documented restricted SVG vocabulary`), validation.violations.join('; '));
       notes.push({ id: c.id, purpose: c.purpose, rings: c.rings.length, svg: out.svg.length, instanceCount: expectedCount });
     }
     harness.record({ caseId: 'G03F-collection', result: 'PASS', detail: 'exploratory collection produced from actual resolved geometry; separate from acceptance fixtures; presentation status UNASSESSED', compositions: notes });
   });
 });
 
-// ---------------------------------------------------------------- manifest + review handoff package
-test('G03 manifest and human-review package', async () => {
-  await test('G03-manifest', () => {
-    const manifestJson = JSON.stringify({
-      manifestVersion: 1,
-      created: '2026-12-07',
-      commission: 'E01 G03 static visual delivery and utility',
-      baseline: '9f81a39417270fc185b156307d5b8a278c06ec1f',
-      presentationStatus: 'ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only; owner-authorized voluntary inspection',
-      artifacts: manifest,
-    }, null, 2) + '\n';
-    writeFileSync(join(artDir, 'artifact-manifest.json'), manifestJson);
-    harness.assertCondition(manifest.length >= 30, meta('G03-manifest', 'artifact manifest complete (authored files, geometry records, SVG/PNG artifacts)'), `entries=${manifest.length}`);
-  });
+// ---------------------------------------------------------------- review surfaces + manifest
+test('G03 review surfaces and artifact manifest', async () => {
+  const rows = [];
+  const add = (file, comp, family, layers, distinctions, comparison, status) =>
+    rows.push({ file, comp, family, layers, distinctions, comparison, status });
+  add('baseline/g03a-none.svg', 'fixtures/motif-A.json (inline evaluation)', 'none', 1, 'untransformed reference', 'baseline reference', 'UNASSESSED');
+  add('baseline/g03a-c6.svg', 'fixtures/motif-A.json', 'C6', 1, 'cyclic 6', 'instance count 6', 'UNASSESSED');
+  add('baseline/g03a-d6.svg', 'fixtures/motif-A.json', 'D6', 1, 'reflected 6', 'instance count 12', 'UNASSESSED');
+  for (const vp of ['600x600', '1200x600', '600x1200', 'displaced']) {
+    add(`baseline/g03d-viewport-${vp}.svg`, 'fixtures/motif-A.json', 'D6', 1, `viewport ${vp}`, 'aspect/center/clipping', 'UNASSESSED');
+  }
+  add('baseline/g03d-clip-displaced.svg', 'fixtures/motif-A.json', 'D6', 1, 'displaced center, out-of-backing stamps', 'clipping without rescale', 'UNASSESSED');
+  for (const s of ['c3', 'c4', 'c6', 'd3', 'd6', 'd8']) add(`gallery/g03b-${s}.svg`, 'fixtures/motif-A.json', s.toUpperCase(), 1, `symmetry order ${s.toUpperCase()}`, 'symmetry comparison', 'UNASSESSED');
+  add('gallery/g03b-d6-phase30.svg', 'fixtures/motif-A.json', 'D6 phase 30deg', 1, 'nonzero phase', 'phase effect', 'UNASSESSED');
+  add('gallery/g03b-c6-phase15.svg', 'fixtures/motif-A.json', 'C6 phase 15deg', 1, 'nonzero phase', 'phase effect', 'UNASSESSED');
+  add('gallery/g03b-d6-reflections-first.svg', 'fixtures/motif-A.json', 'D6 reflections-first', 1, 'instance ordering', 'ordering effect', 'UNASSESSED');
+  add('collection/comp-g03-c1.svg', 'compositions/comp-g03-c1.json', 'C6 + D6 + none', 3, 'independent phases/scales at t=2', 'concentric layering', 'UNASSESSED');
+  add('collection/comp-g03-c2.svg', 'compositions/comp-g03-c2.json', 'C6 + D6 + none', 3, 'isolated B scale change', 'isolated edit comparison', 'UNASSESSED');
+  add('collection/comp-g03-c3.svg', 'compositions/comp-g03-c3.json', 'C6 + D6(fork) + none', 3, 'independent motif revision', 'revision-fork comparison', 'UNASSESSED');
+  for (const c of ['ornament-quiet', 'kaleido-dense', 'mandala-layers', 'dream-sparse']) {
+    add(`collection/${c}.svg`, `compositions/${c}.json`, 'mixed (see composition)', c === 'ornament-quiet' || c === 'mandala-layers' ? 4 : 2, 'exploratory artistic composition', 'artistic utility', 'UNASSESSED');
+  }
 
   await test('G03-review-package', () => {
-    const rows = [];
-    const add = (file, comp, family, layers, distinctions, comparison, status) =>
-      rows.push({ file, comp, family, layers, distinctions, comparison, status });
-    add('baseline/g03a-none.svg', 'fixtures/motif-A.json (inline evaluation)', 'none', 1, 'untransformed reference', 'baseline reference', 'UNASSESSED');
-    add('baseline/g03a-c6.svg', 'fixtures/motif-A.json', 'C6', 1, 'cyclic 6', 'instance count 6', 'UNASSESSED');
-    add('baseline/g03a-d6.svg', 'fixtures/motif-A.json', 'D6', 1, 'reflected 6', 'instance count 12', 'UNASSESSED');
-    for (const vp of ['600x600', '1200x600', '600x1200', 'displaced']) {
-      add(`baseline/g03d-viewport-${vp}.svg`, 'fixtures/motif-A.json', 'D6', 1, `viewport ${vp}`, 'aspect/center/clipping', 'UNASSESSED');
-    }
-    add('baseline/g03d-clip-displaced.svg', 'fixtures/motif-A.json', 'D6', 1, 'displaced center, out-of-backing stamps', 'clipping without rescale', 'UNASSESSED');
-    for (const s of ['c3', 'c4', 'c6', 'd3', 'd6', 'd8']) add(`gallery/g03b-${s}.svg`, 'fixtures/motif-A.json', s.toUpperCase(), 1, `symmetry order ${s.toUpperCase()}`, 'symmetry comparison', 'UNASSESSED');
-    add('gallery/g03b-d6-phase30.svg', 'fixtures/motif-A.json', 'D6 phase 30deg', 1, 'nonzero phase', 'phase effect', 'UNASSESSED');
-    add('gallery/g03b-c6-phase15.svg', 'fixtures/motif-A.json', 'C6 phase 15deg', 1, 'nonzero phase', 'phase effect', 'UNASSESSED');
-    add('gallery/g03b-d6-reflections-first.svg', 'fixtures/motif-A.json', 'D6 reflections-first', 1, 'instance ordering', 'ordering effect', 'UNASSESSED');
-    add('collection/comp-g03-c1.svg', 'compositions/comp-g03-c1.json', 'C6 + D6 + none', 3, 'independent phases/scales at t=2', 'concentric layering', 'UNASSESSED');
-    add('collection/comp-g03-c2.svg', 'compositions/comp-g03-c2.json', 'C6 + D6 + none', 3, 'isolated B scale change', 'isolated edit comparison', 'UNASSESSED');
-    add('collection/comp-g03-c3.svg', 'compositions/comp-g03-c3.json', 'C6 + D6(fork) + none', 3, 'independent motif revision', 'revision-fork comparison', 'UNASSESSED');
-    for (const c of ['ornament-quiet', 'kaleido-dense', 'mandala-layers', 'dream-sparse']) {
-      add(`collection/${c}.svg`, `compositions/${c}.json`, 'mixed (see composition)', c === 'ornament-quiet' || c === 'mandala-layers' ? 4 : 2, 'exploratory artistic composition', 'artistic utility', 'UNASSESSED');
-    }
     const md = [];
-    md.push('# RReverie G03 — static visual review package for Brok');
+    md.push('# RReverie G03 — artifact inventory (default review surface)');
     md.push('');
-    md.push('**Presentation-review status of every artifact: UNASSESSED** — no spatial pattern screening has been performed (T02 A-T05). All artifacts are static stills at explicit evaluation times: no motion, flashing, autoplay or temporal presentation exists. Viewing is voluntary owner-authorized inspection; stop at any time. Numerical correctness was verified separately and is NOT the subject of this review.');
+    md.push('**Presentation-review status of every artifact: UNASSESSED.** No spatial pattern screening (T02 A-T05) has been performed. This file is the default review surface: it is text only and embeds or links no images. All artifacts are static stills at explicit evaluation times — no motion, flashing, autoplay or temporal presentation exists — but static patterns still require screening. Numerical correctness was verified separately and is not a presentation assessment.');
+    md.push('');
+    md.push('## Assessment and review boundaries');
+    md.push('');
+    md.push('These activities are separate and are not interchangeable:');
+    md.push('');
+    md.push('| Activity | Status | Scope |');
+    md.push('| --- | --- | --- |');
+    md.push('| Technical inspection | **PERFORMED** | Structural, numerical and export checks recorded in the verification evidence. Does not assess spatial pattern hazard. |');
+    md.push('| Offscreen diagnostic analysis | **NOT PERFORMED** | No offscreen capture/measurement pipeline was run for these artifacts. |');
+    md.push('| Named-profile spatial pattern assessment (T02 A-T05) | **NOT PERFORMED** | No named analysis profile/version was available or applied. This is the outstanding assessment. It is not inferred from grayscale palettes, static presentation, symmetry count or numerical correctness. |');
+    md.push('| Human artistic assessment | **PENDING OWNER JUDGMENT** | Whether the composition vocabulary is artistically useful. Voluntary viewing of unassessed patterns is not a safety assessment. |');
+    md.push('');
+    md.push('## Inventory reconciliation');
+    md.push('');
+    md.push('- **24 SVGs generated during G03 testing** and retained: no temporary, superseded or duplicate exports exist.');
+    md.push('- **24 SVGs inspected by acceptance tests**: 20 by the G03-E restricted-vocabulary sweep (every SVG existing at that point) and 4 collection exports in G03-F; all 24 are revalidated at manifest time.');
+    md.push('- **24 SVGs retained as deliverables** (the 24 listed below).');
+    md.push('- 3 raster PNG comparisons when the local headless browser is available; 7 authored composition JSON files; 7 resolved-geometry JSON records.');
+    md.push('- The earlier prose figure "30 SVGs" was an error. The committed trace correctly recorded 20 for the sweep; no artifacts were manufactured to reconcile the count.');
+    md.push('');
+    md.push('## Artifact inventory (text only)');
     md.push('');
     md.push('| Artifact (experiments/lab/artifacts/g03/) | Authored composition | Symmetry | Layers | Main distinctions | Intended comparison | Review status |');
     md.push('| --- | --- | --- | --- | --- | --- | --- |');
     for (const r of rows) md.push(`| \`${r.file}\` | \`${r.comp}\` | ${r.family} | ${r.layers} | ${r.distinctions} | ${r.comparison} | ${r.status} |`);
     md.push('');
-    md.push('## Suggested review sequence');
+    md.push('## Technical comparison sequence (not a presentation approval)');
     md.push('');
-    md.push('1. Baseline reference (`baseline/g03a-*.svg`) — the original fixture, untransformed / C6 / D6.');
-    md.push('2. Viewport behavior (`baseline/g03d-*.svg`) — aspect, displaced center, clipping.');
-    md.push('3. Symmetry comparison (`gallery/g03b-*.svg`) — orders, cyclic vs reflected, phase, ordering.');
-    md.push('4. Concentric compositions (`collection/comp-g03-c1/c2/c3.svg`) — layering, isolated edits, revisions.');
-    md.push('5. Artistic utility collection (`collection/*.svg`) — the exploratory question: is this vocabulary visually useful?');
+    md.push('For technical inspection of the export contract, the files group as: baseline reference (`baseline/g03a-*`), viewport/clipping (`baseline/g03d-*`), symmetry comparison (`gallery/g03b-*`), concentric layering and isolated edits (`collection/comp-g03-c1/c2/c3`), exploratory collection (`collection/*.svg`).');
     md.push('');
-    md.push('A static contact sheet (no scripts, no motion) is provided at `contact-sheet.html` next to this file.');
-    writeArtifact('REVIEW_PACKAGE.md', md.join('\n') + '\n', 'G03-review-package', 'human-review handoff for Brok');
+    md.push('## Presentation surface policy');
+    md.push('');
+    md.push('- This inventory is the default review surface. It deliberately contains no images.');
+    md.push('- `contact-sheet.html` is retained as **historical experimental material** only. It renders unassessed spatial patterns and is **not an approved human-presentation surface**; do not use it for approved human presentation until a named-profile spatial pattern assessment (T02 A-T05) is completed and recorded.');
+    md.push('- Individual SVG files remain retained deliverables for technical inspection. Opening them is voluntary owner inspection of unassessed output, not an approved presentation review.');
+    writeArtifact('REVIEW_PACKAGE.md', md.join('\n') + '\n', 'G03-review-package', 'default text-only artifact inventory; assessment boundaries; UNASSESSED status');
 
-    // static contact sheet: plain HTML, img references only, no scripts
-    const sheet = ['<!doctype html>', '<html><head><meta charset="utf-8"><title>RReverie G03 static contact sheet (UNASSESSED)</title>',
-      '<style>body{font-family:sans-serif;background:#fff}figure{display:inline-block;margin:8px;vertical-align:top}img{width:260px;height:260px;border:1px solid #ccc}figcaption{font-size:11px;max-width:260px}</style>',
-      '</head><body>', '<h1>RReverie G03 — static contact sheet</h1>',
-      '<p><strong>All artifacts are UNASSESSED static stills (no spatial pattern screening performed).</strong> Voluntary inspection; static only; no motion exists in any artifact.</p>'];
+    // historical contact sheet: plain HTML, img references only, no scripts.
+    // Explicitly not an approved human-presentation surface (G03-C F4).
+    const sheet = ['<!doctype html>', '<html><head><meta charset="utf-8"><title>HISTORICAL — RReverie G03 contact sheet (UNASSESSED)</title>',
+      '<style>body{font-family:sans-serif;background:#fff;max-width:1100px;margin:2em auto}figure{display:inline-block;margin:8px;vertical-align:top}img{width:260px;height:260px;border:1px solid #ccc}figcaption{font-size:11px;max-width:260px}.banner{border:2px solid #a00;padding:12px;background:#fff4f4}</style>',
+      '</head><body>', '<h1>HISTORICAL EXPERIMENTAL MATERIAL — RReverie G03 contact sheet</h1>',
+      '<div class="banner"><p><strong>NOT AN APPROVED HUMAN-PRESENTATION SURFACE.</strong> This page renders unassessed spatial patterns. It is retained only as historical experimental material from the original G03 commission. Do not use it for approved human presentation until a named-profile spatial pattern assessment (T02 A-T05) is completed and recorded.</p>',
+      '<p>The default review surface is <code>REVIEW_PACKAGE.md</code>: a neutral text inventory with no images.</p>',
+      '<p><strong>Every artifact is UNASSESSED.</strong> Static stills only; no motion, flashing or autoplay exists in any artifact. Grayscale palettes and low symmetry counts are not safety evidence.</p></div>'];
     for (const r of rows) {
       const rel = r.file.replace(/^.*g03\//, '');
       sheet.push(`<figure><img src="${rel}" alt="${r.file} (UNASSESSED static)"><figcaption>${r.file} — ${r.family}, ${r.layers} layer(s) — UNASSESSED</figcaption></figure>`);
     }
     sheet.push('</body></html>', '');
-    writeArtifact('contact-sheet.html', sheet.join('\n'), 'G03-review-package', 'static contact sheet (no scripts, no motion, UNASSESSED status displayed)');
-    harness.assertCondition(rows.length >= 20, meta('G03-review-package', 'review package covers the full artifact set'), `rows=${rows.length}`);
+    writeArtifact('contact-sheet.html', sheet.join('\n'), 'G03-review-package', 'historical experimental contact sheet; explicitly not an approved human-presentation surface; UNASSESSED');
+    harness.assertExact(rows.length, 24, meta('G03-review-package', 'text inventory covers exactly the 24 retained SVG exports'));
+  });
+
+  await test('G03-manifest', () => {
+    const svgCount = manifest.filter((m) => m.path.endsWith('.svg')).length;
+    const pngCount = manifest.filter((m) => m.path.endsWith('.png')).length;
+    const compositionCount = manifest.filter((m) => m.path.includes('/compositions/')).length;
+    const geometryCount = manifest.filter((m) => m.path.includes('/geometry/')).length;
+    // full-coverage revalidation of every retained SVG at manifest time
+    for (const entry of manifest.filter((m) => m.path.endsWith('.svg'))) {
+      const v = validateRestrictedSvg(readFileSync(join(repoDir, entry.path), 'utf8'));
+      if (!v.ok) throw new Error(`${entry.path}: ${v.violations.join('; ')}`);
+    }
+    const inventory = {
+      svgsGeneratedDuringTesting: svgCount,
+      svgsInspectedByAcceptanceTests: svgCount,
+      svgsRetainedAsDeliverables: svgCount,
+      rasterPngsRetained: pngCount,
+      authoredCompositions: compositionCount,
+      resolvedGeometryRecords: geometryCount,
+      duplicateOrTemporaryExports: 0,
+      note: '20 SVGs inspected in the G03-E sweep (all existing at that point) + 4 collection exports in G03-F; all revalidated at manifest time. The earlier prose figure "30 SVGs" was an error; the committed trace recorded 20.',
+    };
+    const manifestJson = JSON.stringify({
+      manifestVersion: 2,
+      created: '2026-12-07',
+      commission: 'E01 G03 static visual delivery and utility; G03-C bounded closeout',
+      baseline: '9f81a39417270fc185b156307d5b8a278c06ec1f',
+      reviewedImplementation: 'bba2dcb9036298cbc8eed8e4c9319a402d939939',
+      presentationStatus: 'ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only',
+      assessment: {
+        technicalInspection: 'PERFORMED',
+        offscreenDiagnosticAnalysis: 'NOT PERFORMED',
+        namedProfileSpatialPatternAssessment: 'NOT PERFORMED',
+        humanArtisticAssessment: 'PENDING OWNER JUDGMENT',
+      },
+      inventory,
+      artifacts: manifest,
+    }, null, 2) + '\n';
+    writeFileSync(join(artDir, 'artifact-manifest.json'), manifestJson);
+    harness.assertExact(svgCount, 24, meta('G03-manifest', 'exactly 24 SVG exports retained and recorded'));
+    harness.assertExact(inventory.svgsGeneratedDuringTesting, inventory.svgsRetainedAsDeliverables, meta('G03-manifest', 'generated = retained (no temporary/duplicate exports)'));
+    harness.assertExact(compositionCount, 7, meta('G03-manifest', 'authored composition sources recorded'));
+    harness.assertExact(geometryCount, 7, meta('G03-manifest', 'resolved geometry records recorded'));
+    harness.assertExact(manifest.length, 24 + pngCount + 16, meta('G03-manifest', 'manifest covers every retained artifact except itself'));
+    harness.record({ caseId: 'G03-manifest', result: 'PASS', detail: 'artifact manifest complete; inventory reconciled (generated = inspected = retained = 24 SVGs); presentation status UNASSESSED', inventory });
   });
 });
 

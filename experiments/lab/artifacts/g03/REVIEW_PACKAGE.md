@@ -1,6 +1,27 @@
-# RReverie G03 — static visual review package for Brok
+# RReverie G03 — artifact inventory (default review surface)
 
-**Presentation-review status of every artifact: UNASSESSED** — no spatial pattern screening has been performed (T02 A-T05). All artifacts are static stills at explicit evaluation times: no motion, flashing, autoplay or temporal presentation exists. Viewing is voluntary owner-authorized inspection; stop at any time. Numerical correctness was verified separately and is NOT the subject of this review.
+**Presentation-review status of every artifact: UNASSESSED.** No spatial pattern screening (T02 A-T05) has been performed. This file is the default review surface: it is text only and embeds or links no images. All artifacts are static stills at explicit evaluation times — no motion, flashing, autoplay or temporal presentation exists — but static patterns still require screening. Numerical correctness was verified separately and is not a presentation assessment.
+
+## Assessment and review boundaries
+
+These activities are separate and are not interchangeable:
+
+| Activity | Status | Scope |
+| --- | --- | --- |
+| Technical inspection | **PERFORMED** | Structural, numerical and export checks recorded in the verification evidence. Does not assess spatial pattern hazard. |
+| Offscreen diagnostic analysis | **NOT PERFORMED** | No offscreen capture/measurement pipeline was run for these artifacts. |
+| Named-profile spatial pattern assessment (T02 A-T05) | **NOT PERFORMED** | No named analysis profile/version was available or applied. This is the outstanding assessment. It is not inferred from grayscale palettes, static presentation, symmetry count or numerical correctness. |
+| Human artistic assessment | **PENDING OWNER JUDGMENT** | Whether the composition vocabulary is artistically useful. Voluntary viewing of unassessed patterns is not a safety assessment. |
+
+## Inventory reconciliation
+
+- **24 SVGs generated during G03 testing** and retained: no temporary, superseded or duplicate exports exist.
+- **24 SVGs inspected by acceptance tests**: 20 by the G03-E restricted-vocabulary sweep (every SVG existing at that point) and 4 collection exports in G03-F; all 24 are revalidated at manifest time.
+- **24 SVGs retained as deliverables** (the 24 listed below).
+- 3 raster PNG comparisons when the local headless browser is available; 7 authored composition JSON files; 7 resolved-geometry JSON records.
+- The earlier prose figure "30 SVGs" was an error. The committed trace correctly recorded 20 for the sweep; no artifacts were manufactured to reconcile the count.
+
+## Artifact inventory (text only)
 
 | Artifact (experiments/lab/artifacts/g03/) | Authored composition | Symmetry | Layers | Main distinctions | Intended comparison | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,12 +50,12 @@
 | `collection/mandala-layers.svg` | `compositions/mandala-layers.json` | mixed (see composition) | 4 | exploratory artistic composition | artistic utility | UNASSESSED |
 | `collection/dream-sparse.svg` | `compositions/dream-sparse.json` | mixed (see composition) | 2 | exploratory artistic composition | artistic utility | UNASSESSED |
 
-## Suggested review sequence
+## Technical comparison sequence (not a presentation approval)
 
-1. Baseline reference (`baseline/g03a-*.svg`) — the original fixture, untransformed / C6 / D6.
-2. Viewport behavior (`baseline/g03d-*.svg`) — aspect, displaced center, clipping.
-3. Symmetry comparison (`gallery/g03b-*.svg`) — orders, cyclic vs reflected, phase, ordering.
-4. Concentric compositions (`collection/comp-g03-c1/c2/c3.svg`) — layering, isolated edits, revisions.
-5. Artistic utility collection (`collection/*.svg`) — the exploratory question: is this vocabulary visually useful?
+For technical inspection of the export contract, the files group as: baseline reference (`baseline/g03a-*`), viewport/clipping (`baseline/g03d-*`), symmetry comparison (`gallery/g03b-*`), concentric layering and isolated edits (`collection/comp-g03-c1/c2/c3`), exploratory collection (`collection/*.svg`).
 
-A static contact sheet (no scripts, no motion) is provided at `contact-sheet.html` next to this file.
+## Presentation surface policy
+
+- This inventory is the default review surface. It deliberately contains no images.
+- `contact-sheet.html` is retained as **historical experimental material** only. It renders unassessed spatial patterns and is **not an approved human-presentation surface**; do not use it for approved human presentation until a named-profile spatial pattern assessment (T02 A-T05) is completed and recorded.
+- Individual SVG files remain retained deliverables for technical inspection. Opening them is voluntary owner inspection of unassessed output, not an approved presentation review.

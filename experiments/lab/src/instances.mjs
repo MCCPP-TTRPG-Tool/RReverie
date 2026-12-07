@@ -14,6 +14,20 @@ export const INSTANCE_ORDERS = ['rotations-then-reflections', 'reflections-then-
 export const MAX_OCCURRENCES = 16; // SPEC section 3 bound: 16 layer occurrences
 export const SCHEMA_VERSION = 2;   // R1 B03: rotation order + symmetryN added
 
+// G03-C F2: explicit supported identifier convention. Occurrence and motif IDs
+// are interpolated into SVG delivery attributes; only conservative identifier
+// characters are supported, and malformed identifiers are refused at the
+// authored-state boundary (so no unintended element, attribute or executable
+// content can reach the delivery adapter through an identifier).
+export const IDENTIFIER_PATTERN = /^[A-Za-z0-9._-]{1,64}$/;
+
+export function validateIdentifier(value, field) {
+  if (typeof value !== 'string' || !IDENTIFIER_PATTERN.test(value)) {
+    fail(field, `identifier must match ${IDENTIFIER_PATTERN.toString()} (1-64 chars of letters, digits, '.', '_' '-'), got ${JSON.stringify(value)}`);
+  }
+  return value;
+}
+
 function fail(field, msg) {
   const e = new Error(`field '${field}': ${msg}`);
   e.field = field;
@@ -41,7 +55,9 @@ export class Occurrence {
     phase0Deg, rateDegPerSec, scale = 1, layerOrder, schedule = [],
   }) {
     if (typeof id !== 'string' || id.length === 0) fail('id', 'occurrence id must be a non-empty string');
+    validateIdentifier(id, 'id'); // G03-C F2: supported identifier convention (SVG delivery attribute safety)
     if (typeof motifId !== 'string' || motifId.length === 0) fail('motifId', 'must reference a catalog motif');
+    validateIdentifier(motifId, 'motifId'); // G03-C F2
     if (!Number.isInteger(motifRevision) || motifRevision < 1) fail('motifRevision', `must be a positive integer, got ${JSON.stringify(motifRevision)}`);
     if (!OPERATORS.includes(operator)) fail('operator', `unknown operator ${JSON.stringify(operator)}`);
     if ((operator === 'orbit-C' || operator === 'orbit-D')) {
@@ -164,6 +180,7 @@ export class Occurrence {
 export class Catalog {
   constructor() { this.motifs = new Map(); }
   put(motifId, revision, def) {
+    validateIdentifier(motifId, 'motifId'); // G03-C F2: catalog keys feed delivery attributes too
     const validated = deepFreeze(validateDefinition(def));
     const key = `${motifId}@${revision}`;
     if (this.motifs.has(key)) fail('motif', `${key} already exists; definitions are immutable per revision`);

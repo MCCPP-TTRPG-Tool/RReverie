@@ -1,9 +1,26 @@
 {
-  "manifestVersion": 1,
+  "manifestVersion": 2,
   "created": "2026-12-07",
-  "commission": "E01 G03 static visual delivery and utility",
+  "commission": "E01 G03 static visual delivery and utility; G03-C bounded closeout",
   "baseline": "9f81a39417270fc185b156307d5b8a278c06ec1f",
-  "presentationStatus": "ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only; owner-authorized voluntary inspection",
+  "reviewedImplementation": "bba2dcb9036298cbc8eed8e4c9319a402d939939",
+  "presentationStatus": "ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only",
+  "assessment": {
+    "technicalInspection": "PERFORMED",
+    "offscreenDiagnosticAnalysis": "NOT PERFORMED",
+    "namedProfileSpatialPatternAssessment": "NOT PERFORMED",
+    "humanArtisticAssessment": "PENDING OWNER JUDGMENT"
+  },
+  "inventory": {
+    "svgsGeneratedDuringTesting": 24,
+    "svgsInspectedByAcceptanceTests": 24,
+    "svgsRetainedAsDeliverables": 24,
+    "rasterPngsRetained": 3,
+    "authoredCompositions": 7,
+    "resolvedGeometryRecords": 7,
+    "duplicateOrTemporaryExports": 0,
+    "note": "20 SVGs inspected in the G03-E sweep (all existing at that point) + 4 collection exports in G03-F; all revalidated at manifest time. The earlier prose figure \"30 SVGs\" was an error; the committed trace recorded 20."
+  },
   "artifacts": [
     {
       "path": "experiments/lab/artifacts/g03/baseline/g03a-none.svg",
@@ -291,6 +308,20 @@
       "bytes": 1090,
       "caseId": "G03F-collection",
       "note": "Static dreamlike imagery: wide sparse cyclic stamps with large phase offsets (static, UNASSESSED)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/REVIEW_PACKAGE.md",
+      "sha256": "bb091a1a2b2a355074854fe83cd1725c736c7722c4622a1833bab6b93aabdad5",
+      "bytes": 6652,
+      "caseId": "G03-review-package",
+      "note": "default text-only artifact inventory; assessment boundaries; UNASSESSED status"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/contact-sheet.html",
+      "sha256": "ed81d75327406fce80454b307cb8a90f832a824733b7a7540b2dde7631f7f8a1",
+      "bytes": 6045,
+      "caseId": "G03-review-package",
+      "note": "historical experimental contact sheet; explicitly not an approved human-presentation surface; UNASSESSED"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # RReverie experiments/lab
 
-Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**. Remediated 2026-12-07 under commission **E01-R1** (independent-review remediation) — see [REMEDIATION_R1.md](REMEDIATION_R1.md). Closeout: [CLOSEOUT_R1C.md](CLOSEOUT_R1C.md). **E01 G03 static delivery** (2026-12-07): restricted SVG adapter + local raster comparison + exploratory collection under [artifacts/g03/](artifacts/g03/REVIEW_PACKAGE.md); all artifacts UNASSESSED for pattern screening. Final reconciled verdict: **PASS** (wrapper-verified, reproducible).
+Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**. Remediated 2026-12-07 under commission **E01-R1** (independent-review remediation) — see [REMEDIATION_R1.md](REMEDIATION_R1.md). Closeout: [CLOSEOUT_R1C.md](CLOSEOUT_R1C.md). **E01 G03 static delivery** (2026-12-07): restricted SVG adapter + local raster comparison + exploratory collection under [artifacts/g03/](artifacts/g03/REVIEW_PACKAGE.md). **G03-C bounded closeout** (2026-12-07): inventory reconciled (24 generated = inspected = retained), identifier convention + attribute escaping, restricted-output validator, and presentation-policy correction — see [CLOSEOUT_G03C.md](CLOSEOUT_G03C.md). Default review surface is the text-only `artifacts/g03/REVIEW_PACKAGE.md`; the contact sheet is historical material and not an approved human-presentation surface. All artifacts UNASSESSED for pattern screening. Final reconciled verdict: **PASS** (wrapper-verified, reproducible).
 
 ## Authority and scope
 
@@ -8,6 +8,7 @@ Reference test laboratory for owner-commissioned experiments. Established 2026-1
 - Baseline: `1b0bd840dcc5e37961e903f2c7dd0e23b357b67c` (main). Work isolated on review branch `review/e01-g01g02`; not merged.
 - **Not in scope (NOT RUN):** G03 delivery/static export, E02–E06, scenarios S01–S14 full PASS, human-facing UI, accessibility assessment, any actual backend. No renderer, no animation, no dependencies installed, no external code or assets.
 - Human-safety note: nothing produced here is presented to humans. No pattern (static or animated) was rendered or displayed; no photosensitivity or accessibility claim is made or implied.
+- **Later commissions (recorded separately):** E01 G03 static delivery and the G03-C bounded closeout were subsequently owner-authorized on `review/e01-g03` / `review/e01-g03-c`. They are outside the original G01–G02 scope above; see [CLOSEOUT_G03C.md](CLOSEOUT_G03C.md). All G03 artifacts remain UNASSESSED for spatial pattern screening and are not approved for human presentation.
 
 ## Environment (M0 preflight record)
 
