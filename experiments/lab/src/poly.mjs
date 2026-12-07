@@ -55,3 +55,44 @@ export function edgeDistance(p, verts) {
   }
   return minDist;
 }
+
+/**
+ * R1 A03: supported polygon domain. The cross-product classifier in this
+ * module (and its caller) is a CONVEX polygon classifier. Validated supported
+ * domain: simple, strictly convex, nondegenerate polygons.
+ *
+ * Rejected with a field diagnostic:
+ * - concave polygons,
+ * - self-intersecting polygons (a strictly convex vertex sequence cannot
+ *   self-intersect; sign flips reject bowties),
+ * - degenerate collinear configurations (any collinear consecutive triple
+ *   yields a zero cross product),
+ * - repeated vertices (repeated or first=last vertices produce a zero cross),
+ * - malformed/nonfinite coordinates (checked by the caller before this runs).
+ *
+ * Winding convention: either CW or CCW winding is accepted; the membership
+ * classifier is orientation-agnostic (it requires sign consistency, not a
+ * specific sign). Boundary convention: a point within 1e-8 design units of an
+ * edge classifies as 'boundary' (see classifyPolygon).
+ */
+export function validateConvexPolygon(verts, field = 'vertices') {
+  const n = verts.length;
+  let sign = 0;
+  for (let k = 0; k < n; k++) {
+    const a = verts[k], b = verts[(k + 1) % n], c = verts[(k + 2) % n];
+    const cross = (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]);
+    if (cross === 0) {
+      const e = new Error(`field '${field}': polygon is degenerate (collinear triple or repeated vertex) at vertex index ${k}; supported domain is strictly convex simple polygons`);
+      e.field = field;
+      throw e;
+    }
+    const s = cross > 0 ? 1 : -1;
+    if (sign === 0) sign = s;
+    else if (s !== sign) {
+      const e = new Error(`field '${field}': polygon is not convex (concave or self-intersecting) at vertex index ${k}; supported domain is strictly convex simple polygons`);
+      e.field = field;
+      throw e;
+    }
+  }
+  return true;
+}

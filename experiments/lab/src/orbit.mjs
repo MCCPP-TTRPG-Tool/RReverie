@@ -35,6 +35,7 @@ export const REFLECT_F = [[1, 0], [0, -1]];
  */
 export function orbit(n, phi = 0, group = 'C') {
   validateSymmetryCount(n);
+  assertFinite(phi, 'phi'); // R1 A02: phase must be finite (NaN/Infinity rejected)
   if (group !== 'C' && group !== 'D') {
     const e = new Error(`field 'group': unsupported symmetry group ${JSON.stringify(group)}`);
     e.field = 'group';

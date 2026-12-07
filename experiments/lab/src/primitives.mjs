@@ -2,6 +2,7 @@
 // Validation is whole-definition: reject with a field diagnostic and never
 // partially commit an authored edit. No hidden clamping.
 import { assertFinite } from './orbit.mjs';
+import { validateConvexPolygon } from './poly.mjs';
 
 export const MAX_VERTICES = 256; // SPEC section 3 bound: max 256 vertices/motif.
 
@@ -17,9 +18,9 @@ function positiveRadius(v, field) {
   return v;
 }
 
-function checkCount(n, field) {
-  if (!Number.isInteger(n) || n < 1 || n > 12) {
-    fail(field, `count must be an integer in 1..12, got ${JSON.stringify(n)}`);
+function checkCount(n, field, { min = 1, max = 12 } = {}) {
+  if (!Number.isInteger(n) || n < min || n > max) {
+    fail(field, `count must be an integer in ${min}..${max}, got ${JSON.stringify(n)}`);
   }
   return n;
 }
@@ -39,6 +40,11 @@ export function validateDefinition(def) {
         assertFinite(v[0], `vertices[${i}].x`); assertFinite(v[1], `vertices[${i}].y`);
         return [v[0], v[1]];
       });
+      // R1 A03: supported domain is simple strictly convex nondegenerate
+      // polygons; concave, self-intersecting, degenerate collinear and
+      // repeated-vertex configurations are rejected here (not clamped or
+      // silently reclassified later).
+      validateConvexPolygon(out.vertices, 'vertices');
       break;
     }
     case 'disk': {
@@ -61,7 +67,10 @@ export function validateDefinition(def) {
       break;
     }
     case 'rosette': {
-      checkCount(def.lobes, 'lobes');
+      // R1 A04: T05 controlling convention (research/studies/T05 line: "R0>0,
+      // 3–12 lobes; e=0,0.2,0.4 for comparisons; require e<1") — the narrower
+      // 3..12 lobe range supersedes the previous 1..12 implementation range.
+      checkCount(def.lobes, 'lobes', { min: 3, max: 12 });
       const R0 = positiveRadius(def.R0, 'R0');
       if (!(R0 > 0)) fail('R0', `must be > 0, got ${R0}`);
       const e = def.e;

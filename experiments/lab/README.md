@@ -1,6 +1,6 @@
 # RReverie experiments/lab
 
-Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**.
+Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**. Remediated 2026-12-07 under commission **E01-R1** (independent-review remediation) — see [REMEDIATION_R1.md](REMEDIATION_R1.md) for the full 33-finding disposition register, mutation experiment results and final scope gate. Final reconciled verdict: **PASS** (wrapper-verified, reproducible).
 
 ## Authority and scope
 
@@ -43,11 +43,11 @@ experiments/lab/
 ## Reproduce
 
 ```sh
-node --version                      # v24.15.0
-node --test experiments/lab/tests/e01.test.mjs
+node --version                      # runtime-derived, not hardcoded (E02)
+node experiments/lab/tools/verify.mjs   # R1: runs all suites, reconciles runner outcome, writes final-verdict.json + provenance.json
 ```
 
-Every run writes a fresh `results/<run-id>/` triple. **Reproducibility evidence:** three fresh runs (`2026-12-07T05-08-25`, `-31`, `-52`) produced byte-identical `trace.jsonl` (SHA-256 `D3DE529B…3BA16`). Only `environment.json`/`summary.json` carry the volatile runId.
+Standalone suite runs remain possible (`node --test experiments/lab/tests/e01.test.mjs`), but the reconciled final verdict is produced by the wrapper (C03): PASS=exit 0, FAIL=1, INCONCLUSIVE=3, BLOCKED=4.
 
 ## Result
 
