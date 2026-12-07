@@ -1,5 +1,9 @@
 # Project status
 
+Date: 2026-12-07
+
+Owner-commissioned first execution (2026-12-07): **M0 preflight + E01 G01–G02 reference-only** on review branch `review/e01-g01g02` (baseline 1b0bd840dcc5e37961e903f2c7dd0e23b357b67c). Reference verdict **PASS**: 385 checks / 0 fail / 1 DEFERRED (optional keyed variation) across 29 named subtests, Node v24.15.0 standard-library runner, no dependencies. Reproducibility: three fresh runs byte-identical trace. Evidence and readout: [experiments/lab/README.md](experiments/lab/README.md), run `experiments/lab/results/2026-12-07T05-08-52-e01-g01g02/`. Scope stays reference-only: G03 delivery, E02–E06, human-facing UI/accessibility and actual backends remain NOT RUN; S01/S02 scenario PASS withheld pending G03 and remaining scenario elements. Not merged to main; awaiting owner review and next commission. T31 CR01 carried gap remains open (no oracle-affecting contradiction encountered in this scope).
+
 Date: 2026-12-05
 
 Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional due to CR01 review-depth gap.

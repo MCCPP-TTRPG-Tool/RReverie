@@ -1,0 +1,2029 @@
+{
+  "runId": "2026-12-07T05-08-52-e01-g01g02",
+  "scope": "E01 G01-G02 reference-only (commissioned by owner 2026-12-07); no renderer, UI, static export, other experiments or integration",
+  "verdict": "PASS",
+  "counts": {
+    "pass": 385,
+    "fail": 0,
+    "deferred": 1,
+    "totalChecks": 385
+  },
+  "deferred": [
+    {
+      "caseId": "G02-keyed-variation",
+      "reason": "Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission.",
+      "result": "DEFERRED"
+    }
+  ],
+  "note": "Reference scope only: G01/G02 numeric criteria. G03 delivery, E02-E06 and human-facing branches NOT RUN.",
+  "cases": [
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-odd-center-probe",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'W': backing dimension must be a positive integer, got 0"
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'H': backing dimension must be a positive integer, got -1"
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'W': backing dimension must be a positive integer, got 600.5"
+    },
+    {
+      "caseId": "G01-coord-no-auto-rescale",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 7.568874693664185e-11,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 7.105427357601002e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 1.7763568394002505e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 7.105427357601002e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 1.0658141036401503e-14,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 3.753507921144816e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 0"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 13"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 1.5"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 6.123233995736766e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 0"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 1..12, got 0"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got -1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 1..12, got -1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 1.5"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 1..12, got 1.5"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 13"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 1..12, got 13"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': expected a finite number, got null"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': expected a finite number, got null"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'e': eccentricity must be in [0, 1), got 1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': radius must be >= 0, got -0.1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'inner': inverted inner/outer radii (inner 0.4 must be < outer 0.2)"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': motif payload exceeds 256 vertices (got 257)"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS",
+      "diagnostic": "field 'r': radius must be >= 0, got -5"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rate-edit-live",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rate-edit-live",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-save-reload-logical",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-save-reload-logical",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-reject-wrong-revision-and-unknown-operator",
+      "result": "PASS",
+      "diagnostic": "field 'motifRevision': unknown motif reference motif-A@2"
+    },
+    {
+      "caseId": "G02-reject-wrong-revision-and-unknown-operator",
+      "result": "PASS",
+      "diagnostic": "field 'operator': unknown operator \"zoom\""
+    },
+    {
+      "caseId": "G02-reject-wrong-revision-and-unknown-operator",
+      "result": "PASS",
+      "diagnostic": "field 'schemaVersion': wrong revision: expected 1, got 2"
+    },
+    {
+      "caseId": "G02-optional-keyed-variation-deferred",
+      "result": "PASS"
+    }
+  ]
+}

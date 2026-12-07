@@ -1,0 +1,20 @@
+{
+  "runId": "2026-12-07T05-08-52-e01-g01g02",
+  "baseline": "1b0bd840dcc5e37961e903f2c7dd0e23b357b67c",
+  "branch": "review/e01-g01g02",
+  "scope": "E01 G01-G02 reference-only (commissioned by owner 2026-12-07); no renderer, UI, static export, other experiments or integration",
+  "node": "v24.15.0",
+  "platform": "win32 x64",
+  "osRelease": "10.0.26300",
+  "runner": "node:test (built-in), no third-party dependencies",
+  "commands": [
+    "node --test experiments/lab/tests/e01.test.mjs"
+  ],
+  "dependenciesInstalled": false,
+  "commission": "M0 + E01 G01-G02 reference-only",
+  "nodeVersionCheck": "v24.15.0 satisfies Node.js 22+ requirement",
+  "dependencies": "none installed (built-in node:test/assert/fs only)",
+  "carriedGaps": [
+    "T31 CR01 review-depth gap remains open (documented in fixture manifest)"
+  ]
+}
