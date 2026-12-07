@@ -1,0 +1,86 @@
+# RReverie — Pre-SPEC 0.1
+2026-12-06 | D05 | PROVISIONAL — ready for implementation-agent design review, not a ratified SPEC, release approval or implementation commission.
+
+## 1. Purpose and authority
+RReverie originates in the owner's request for independently useful mandala/kaleidoscope generation and optional speed-reading presentation over still/moving images for Rodaycia. It may become a broader creative instrument for ornament, authored montage and optional subjective presentation. Preserve that original intent. The research corpus supplies alternatives, not a mandatory feature backlog. The exploratory application is a behavioral laboratory, not production software.
+
+This pre-SPEC consolidates D01–D04, C05/C06 and the original T01–T32 synthesis. It does not supersede exact original experimental criteria in [T29](../experiments/SPECIFICATION.md), [traceability](../experiments/TRACEABILITY.md), or owner authorization boundaries in [original handoff](../research/IMPLEMENTATION_HANDOFF.md). In conflict, preserve evidence, report discrepancy and seek resolution in the selected commission; never silently relax original oracle or promote a provisional recommendation to approved scope. No new owner feedback, runtime tests or external source audit occurred in D05.
+
+## 2. Product scope and alternatives
+| Delivery tier | Proposed scope | Capability IDs |
+|---|---|---|
+| Initial independent instruments | Radial ornament, still-image lens, ordinary/manual/paced reader, explicit local clocks, editable document, bounded human/agent operations, verified assets, static artifact export | CP01–07 |
+| Staged original goal | Actual local moving-image input and transformation, with measured supported formats and truthful seek behavior | CP02 |
+| Separate numerical reference labs | Known/recorded typed control and one bounded visual history channel; compare direct keyframes and authored echoes | CP09–10 |
+| Conditional expansion | Small optional source/time/event-linked compositor, selected transforms and offline sequence/clip delivery | CP08,11,14 |
+| Conditional host boundary | HB0 approved file output first, HB1 authorized presentation only on demonstrated need, HB2 scene-only lease separately commissioned | CP16 |
+| Deferred | General field suite, advanced geometry, archive/library infrastructure, live audio analysis/internal adapters, full graph, advanced simulations, specialized backends | CP12,13,15,17,18 |
+| Throughout | Policy, provenance, resource bounds and evidence; exclude coercive effects, unauthorized access and arbitrary executable presets | CP19–20 |
+
+Original T30 rival A = independent tools, B = optional shared compositor, C = comprehensive graph/timeline, D = offline media + reader. Retain A; test incremental B against A/D; defer C. C05's modular implementation candidate B is a different naming scheme, not a product-shape commitment. A visual canvas does not require a universal timeline. Independent ornament authoring and ordinary reading must remain possible without the compositor. No feature is promoted merely because a precedent exists.
+
+## 3. Current baseline and reuse
+Application: [prototype/index.html](../prototype/index.html) at commit 4eacc756899a6b8795e086495609acc6eb8fb000, blob b383564161d01bb4cc489e9e5649f86a0f45932b. Standalone browser HTML, CSS and JS; eleven named core modules, unnamed DOM controller, workspace shell. No production dependency/backend selected. Four workspaces: mandala, kaleidoscope, reader, composition. Source inventory [D01](../prototype/evidence/D01/README.md), study crosswalk [D02](../prototype/evidence/D02/README.md).
+- Preserve tested mathematical conventions for radial transforms, inverse folding, crop/alpha, phase evaluation and source-linked neutral fallback as reference semantics. Independently test before reuse.
+- Redesign incomplete contours, phase authority, source identity, segmentation, destructive temporal editing, persistence and controller responsibilities. Preserve legacy project/2 and limited project/1 migration evidence; do not overwrite original authored files.
+- Reuse candidate construction and deterministic rendering as behavioral references, not a complete transaction API. No shared authoring service, native digest resolver, undo history, integrated compositor or actual feedback/modulation evaluator demonstrated.
+- C04 host harness and C05 package study are external experiments, not integrated features. Browser and actual media reports are historical; Windows direct launch, MP4 behavior, full visual review and consumer imports remain unverified. C02 prototype stays available as pinned reference.
+
+## 4. Logical architecture
+Human inspector and structured agent interface -> bounded query/preview/commit/history operations -> versioned authored document. Specialized geometry, image, literary and temporal evaluators consume validated revision + authorized resolved resources + explicit time/anchor, producing typed outputs and diagnostics. Optional compositor coordinates independent outputs; offline export and conditional runtime adapters consume them. Workspace preferences, transient session state, presentation policy and host simulation remain distinct from authored content. The arrows are semantic boundaries, not a mandatory process/package/class graph.
+
+### 4.1 Authored model (AR01–03)
+Distinguish document ID, schema/catalog version, monotonically advancing authored revision, immutable source/asset versions, definition and occurrence IDs, ordered relationships and parameter units/defaults. One canonical authority for authored phase; no silent precedence conflict. Strict validation before commit; refuse ambiguous duplicate keys, invalid numbers, exhausted IDs and unsupported schema. Explicit migrations preserve IDs, source, relationships and original bytes/file. Text offsets explicitly versioned; current prototype UTF-16 and original UTF-8 hypothesis are alternatives, not a selected final convention. Original source remains recoverable, malformed input refused, changed source requires new version and explicit reanchor/mismatch. Workspace selection/zoom/preferences, pending handles, playback cursors/history and user/host restrictions must not acquire authored authority. Reopen neutral and paused.
+
+### 4.2 Authoring contract (AR04–05)
+Operation request includes document identity, base revision, target/scope, supported kind, typed arguments and explicit edit policy. Query is read-only; validate complete batch before mutation. Candidate is detached; preview bound to base revision + operation + evaluation inputs; discard no effect. Commit rechecks revision/authority; stale proposals refused or explicitly re-proposed, never silently rebased. Structured diagnostics identify field/path/code/expected/actual. GUI and agent equivalent operations produce equivalent authored state; direct manipulation groups one gesture; undo/redo bounded and restore authored content through new revisions, with explicit divergent history. File export and transient playback are not implicitly reversible. No arbitrary patch/script privilege. Interface should support independent task-first workspaces, static canvas, meaningful selection and inspector; exact GUI layout remains for review.
+
+### 4.3 Evaluation contracts (AR06–10)
+Geometry: y-up normalized design space, explicit aspect/center, C_n/D_n and unique occurrence transforms, complete contours incl. holes, order, declared bounds/tessellation/framing. Compare exact G01/G02 and G03 export. Image: inverse coordinates, independent source/output centers, orientation, magnification, crop and sampling, premultiplied linear reference math, explicit operator order, alpha/border/filter policy, capability and allocation checks. Bypass is not another lens mapping. Media provider: identified source version, format/dimensions, readiness, PTS interval/timebase, generation, owner/release and explicit unsupported/approximate seek. Stale results rejected; actual video branch distinct from mock.
+Temporal: independent procedural, reader, media, composition and host clocks; explicit mappings only when coordinated. Pause/resume/rate edits continuous where intended, insert/replace/truncate explicit, no silent deletion of unrelated future events. Literary reader: conventional semantic source always available; manual and paced display derived from explicit locale/segmentation profile and source spans; preserve position and coverage, no forced pace or claims of comprehension from timer counts. Unsupported segmentation gives honest plain fallback, not guessed word boundaries. Use original TF02 corpus before claiming multilingual support.
+
+### 4.4 Assets and derivatives (AR11–12, AR16)
+Logical asset identity separate from immutable content version/digest and location hints. Verified resolution returns resource or missing/mismatch/denied/unsupported diagnostic; no silent substitution or unauthorized fetch. Directory recipe/manifest candidate first; archive and shared library conditional. Record source/derivative hash, evaluator version, parameters, intended consumer, actual format/extent/color/alpha and completeness. Hash is not permission. Export scope explicit; restricted original SVG elements, static PNG where supported, no arbitrary active content. Incomplete outputs marked incomplete; preserve native editable recipe separately. Actual decode, same-size tamper rejection, relocation and consumer import remain gates; prior packaging study not hardened security proof.
+
+### 4.5 Optional composition and reference facilities (AR13–15)
+Small layered/cue player only if useful over independent tools and fixed assets. Separate source-position/time/event triggers, state versus one-shot event, half-open intervals, terminal behavior and track toggles; seeking restores active state without silently replaying historical events. Simple cuts/stills/plain reading remain rivals.
+E05 control lab: known/recorded scalar/event inputs, timestamp/availability, unit/range, clock mapping, interpolation/hold, stale and overload policy; no audio capture prerequisite. E03 history lab: one owned read/write pair, fixed-step recurrence, whole-step atomic swap, reset/replay or unsupported seek, bounds and stop; compare authored echo. Both labs are separately commissioned numerical experiments, not automatically product features. No unassessed motion preview.
+Conditional offline export uses explicitly sampled frame times, verified completeness and actual supported encode/decode; no automatic codec dependency.
+
+### 4.6 Presentation boundary (AR17–18)
+HB0 offline authored artifact; HB1 bounded authorized presentation request only when dynamic utility warrants it; HB2 separately scoped scene-only read lease/owned copy with generation/scope, format/timebase, bounded queue and ownership/fence lifecycle. No raw world state, hidden knowledge, whole-screen capture by default or simulation authority. Host owns conditions, essential HUD/input, loading, stop/revoke and final display. User off/static/neutral and host cancellation override authored effects; plain equivalent preserved; failed/late/missing/denied output bypasses. Do not infer physical timing, accessibility, security, clinical fidelity or safety from logical probes or mock host invariance. Actual final composite assessment and accessibility evidence are separate requirements. No unassessed automatic presentation.
+
+## 5. Verification contract (AR19–20)
+Before any implementation commission, M0 freezes actual branch/working tree, environment, authorized scope, fixture bytes/recipes and SHA-256, exact original IDs, independently derived expected values, tolerances, resource bounds, rights and explicit exclusions. No install or external adoption by default. Selected original criteria govern; D04 supplemental oracles do not replace them. Separate reference numerical, actual renderer/media, UI/owner, independent agent, accessibility, host and performance verdicts. Per-run evidence: environment, commands/exit, source/fixture versions, expected/actual, trace, artifact hashes, failures, scope and disposition PASS/FAIL/INCONCLUSIVE/NOT RUN/DEFERRED. Never pass missing mandatory evidence; preserve failures and original history. Compare equivalent fixtures and actual cost (dependencies, setup, edits, duplication, resource use and observed utility), not invented benchmarks. Stop on source loss, stale commits, unbounded work, policy bypass, scope leak, essential content/input loss or host mutation.
+
+| Commission | Original fixture groups | Current state |
+|---|---|---|
+| E01 geometry | G01–03 | Partial |
+| E02 image/media | L01–03, M01 | Partial; actual video staged |
+| E03 history | H01–03 | Not demonstrated |
+| E04 literary | TF01–09 | Partial |
+| E05 modulation | AF01–06 | Not demonstrated |
+| E06 composition/authoring/host | CF01–07, AU01–08, HF01–12 | Partial/mock |
+All six full formal acceptances and all 14 scenario acceptances remain open (0/6, 0/14). Original 270 check IDs remain in T29, not individually re-audited here. D04 requirements are mapped at fixture-group level. C03 independent acceptance, C06-B owner acceptance, AP10 actual consumer fidelity, CR01 exhaustive/independent review, original binary evidence gaps and physical runtime/assessment gates remain open.
+
+## 6. Proposed finite implementation direction (not commissioned)
+P0 design review and M0: inspect repository independently, challenge this document, choose first scope, resolve selected conflicts, propose actual technical decisions and freeze exact criteria. Recommended first comparison E01 G01–02 geometry OR E04 selected logical reader; owner chooses. A small vertical slice is preferable to building all infrastructure first; apply necessary document/operation boundaries only to selected scope.
+P1 independent geometry/reader and minimal authored model/operation surface, reviewed static/plain UI only when separately scoped. P2 still lens, verified references and static exports, actual local video after format/rights/provider evidence. P3 separate E05/E03 reference labs independently where selected; do not wait for full UI. P4 optional compositor and offline sequence after measured usefulness over simpler alternatives. P5 host boundaries only separately approved. These are dependency suggestions, not a fixed schedule or permission to execute. Original M1–M7 in research handoff remain reference commissions, not renamed or superseded by P0–P5. Review after each bounded commission. No automatic merge or cross-repository modification.
+
+## 7. Decisions deliberately unratified
+| Decision | Evidence needed / decision owner |
+|---|---|
+| Initial creative priority and product scope | Owner review; compare independent ornament, lens, reader and optional montage |
+| Language, framework, renderer, desktop/web and delivery | Codex alternatives grounded in local environment, measurable workload and maintenance; owner approval |
+| Document format/offsets, operation transport, runtime/package boundaries | Formal SPEC with migration, explicit invariants and selected oracle coverage |
+| GUI layout and artistic quality | Actual owner evaluation; C06-B deferred |
+| Media/codec/font, dependencies, asset rights and license | T28 targeted review and explicit approval before adoption/distribution |
+| Performance, portability, accessibility and visual review | Actual measured target and applicable review, not proxy fixture |
+| Actual studio/game adapters | Authorized use case, pinned interface, consumer and host boundary verification |
+| E03/E05 and advanced features | Separate bounded comparison; adopt only on evidence |
+No owner ratification inferred from continuation prompts. No production implementation, dependency, license, canon or integration decision made by this pre-SPEC.
+
+## 8. Repository reading routes
+Start here, then [D04 requirements](../prototype/evidence/D04/README.md) and [D03 capabilities](../prototype/evidence/D03/README.md). Use [D01](../prototype/evidence/D01/README.md) for source implementation and [D02](../prototype/evidence/D02/README.md) for original research gaps. [C05 debt](../prototype/evidence/C05/README.md), [C06 review](../prototype/evidence/C06/README.md), [C04 host/application trials](../prototype/evidence/C04/README.md), [C03 agent packet](../prototype/evidence/C03/AUTHORING_PACKET.md), [recovery ledger](../prototype/evidence/RECOVERY_2026-12-06.md) preserve original evidence scopes. Read [final research review](../research/FINAL_REVIEW.md), [decision matrix](../research/DECISION_MATRIX.md), [original handoff](../research/IMPLEMENTATION_HANDOFF.md), T29 specification and exact selected fixtures before work. Machine-readable D01–04 registers adjacent to each report. D05 source manifest pins the synthesis inputs; original studies and historical reports remain intact. D06 will provide repository-contained design-review commission, stop line and handoff checklist, not authorize coding automatically.
+
+**Disposition:** Pre-SPEC 0.1 complete for design review; formal SPEC deferred pending owner decisions, independent review and selected evidence. Campaign D5/6; 28/29 (96.6%) conditional preparation milestones. No application or main changes.
