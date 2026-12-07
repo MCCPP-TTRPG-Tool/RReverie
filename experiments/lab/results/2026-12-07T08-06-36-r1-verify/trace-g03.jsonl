@@ -1,0 +1,144 @@
+{"caseId":"G03-fixture-identity","note":"baseline motif-A fixture unchanged before any G03 artifact","result":"PASS"}
+{"caseId":"G03A-eval-counts","note":"untransformed motif: 1 instance","result":"PASS"}
+{"caseId":"G03A-eval-counts","note":"C6 arrangement: 6 instances","result":"PASS"}
+{"caseId":"G03A-eval-counts","note":"D6 arrangement: 12 instances","result":"PASS"}
+{"caseId":"G03A-eval-counts","note":"untransformed first vertex = original fixture","result":"PASS","actual":[0.25,0.02],"expected":[0.25,0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03A-eval-counts","note":"C6 j=0 first vertex","result":"PASS","actual":[0.25,0.02],"expected":[0.25,0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03A-eval-counts","note":"D6 reflected first vertex","result":"PASS","actual":[0.25,-0.02],"expected":[0.25,-0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03A-svg-baseline","note":"none: viewBox correct","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"none: polygon count matches evaluation","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"none: no forbidden SVG content","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"none: every exported point matches pixelFromDesign of resolved geometry (max deviation 0.00e+0, within 1e-6 formatting)","result":"PASS","detail":"coordinates inspected against evaluator"}
+{"caseId":"G03A-svg-baseline","note":"none: stamp ordering preserved","result":"PASS","detail":"1:1 with resolved geometry"}
+{"caseId":"G03A-svg-baseline","note":"c6: viewBox correct","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"c6: polygon count matches evaluation","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"c6: no forbidden SVG content","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"c6: every exported point matches pixelFromDesign of resolved geometry (max deviation 4.89e-7, within 1e-6 formatting)","result":"PASS","detail":"coordinates inspected against evaluator"}
+{"caseId":"G03A-svg-baseline","note":"c6: stamp ordering preserved","result":"PASS","detail":"1:1 with resolved geometry"}
+{"caseId":"G03A-svg-baseline","note":"d6: viewBox correct","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"d6: polygon count matches evaluation","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"d6: no forbidden SVG content","result":"PASS"}
+{"caseId":"G03A-svg-baseline","note":"d6: every exported point matches pixelFromDesign of resolved geometry (max deviation 4.89e-7, within 1e-6 formatting)","result":"PASS","detail":"coordinates inspected against evaluator"}
+{"caseId":"G03A-svg-baseline","note":"d6: stamp ordering preserved","result":"PASS","detail":"1:1 with resolved geometry"}
+{"caseId":"G03A-orientation-y-up","note":"qy=+0.02 maps 6px above center (SVG y-down flip through accepted evaluator)","result":"PASS","actual":[375,294],"expected":[375,294],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03A-orientation-y-up","note":"positive design-y appears above center; orientation correct","result":"PASS","detail":"py=294"}
+{"caseId":"G03A-orientation-y-up","note":"larger design-y renders higher on the page","result":"PASS","detail":"py(.14)=258 < py(.02)=294"}
+{"caseId":"G03A-fill-neutral-gray","note":"authored linear-srgb 0.5 gray converts to sRGB 188 (documented adapter transfer)","result":"PASS"}
+{"caseId":"G03A-fill-neutral-gray","note":"declared neutral-gray fill present in exported artifact","result":"PASS","detail":"constant opaque neutral gray"}
+{"caseId":"G03A-fill-neutral-gray","note":"fill is fully opaque as authored (alpha 1)","result":"PASS","detail":"opaque"}
+{"caseId":"G03B-gallery","note":"C3: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"C3: clean content","result":"PASS"}
+{"caseId":"G03B-gallery","note":"C4: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"C4: clean content","result":"PASS"}
+{"caseId":"G03B-gallery","note":"C6: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"C6: clean content","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D3: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D3: clean content","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D6: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D6: clean content","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D8: instance count exact","result":"PASS"}
+{"caseId":"G03B-gallery","note":"D8: clean content","result":"PASS"}
+{"caseId":"G03B-nonzero-phase","note":"D6 phase 30: rotation applied to resolved geometry","result":"PASS","actual":[0.20650635094610967,0.14232050807568875],"expected":[0.20650635094610967,0.14232050807568875],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03B-nonzero-phase","note":"D6 phase 30: reflected stamp rotates the reflected vertex","result":"PASS","actual":[0.22650635094610969,0.10767949192431121],"expected":[0.22650635094610969,0.10767949192431121],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03B-nonzero-phase","note":"C6 phase 15: rotation applied","result":"PASS","actual":[0.23630507567021666,0.08402327780141156],"expected":[0.23630507567021666,0.08402327780141156],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03B-nonzero-phase","note":"g03b-d6-phase30: instance count","result":"PASS"}
+{"caseId":"G03B-nonzero-phase","note":"g03b-d6-phase30: exported coordinates match evaluator","result":"PASS","actual":[361.951905,257.303848],"expected":[361.9519052838329,257.30384757729337],"tolerance":0.000001,"maxDeviation":4.227066483508679e-7}
+{"caseId":"G03B-nonzero-phase","note":"g03b-c6-phase15: instance count","result":"PASS"}
+{"caseId":"G03B-nonzero-phase","note":"g03b-c6-phase15: exported coordinates match evaluator","result":"PASS","actual":[370.891523,274.793017],"expected":[370.891522701065,274.79301665957655],"tolerance":0.000001,"maxDeviation":3.40423468969675e-7}
+{"caseId":"G03B-instance-order","note":"explicit 'reflections-then-rotations' order: first exported stamp is the reflected instance","result":"PASS"}
+{"caseId":"G03B-instance-order","note":"first exported polygon is the reflection-first stamp","result":"PASS","actual":[375,306],"expected":[375,306],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03B-instance-order","note":"both orderings produce the same instance set (only sequence differs)","result":"PASS"}
+{"caseId":"G03C-layering","note":"rings resolve independent phases at explicit t=2","result":"PASS","actual":[12,22,19],"expected":[12,22,19],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03C-layering","note":"explicit layer order preserved","result":"PASS"}
+{"caseId":"G03C-layering","note":"layer polygon counts sum (6 + 12 + 1)","result":"PASS"}
+{"caseId":"G03C-layering","note":"clean content","result":"PASS"}
+{"caseId":"G03C-layering","note":"SVG element order equals authored layer order","result":"PASS"}
+{"caseId":"G03C-isolated-change","note":"A resolved state unchanged by isolated B edit","result":"PASS"}
+{"caseId":"G03C-isolated-change","note":"C resolved state unchanged by isolated B edit","result":"PASS"}
+{"caseId":"G03C-isolated-change","note":"B geometry changed by the intended scale edit","result":"PASS","detail":"isolated effect"}
+{"caseId":"G03C-revision-fork","note":"B references the forked revision","result":"PASS"}
+{"caseId":"G03C-revision-fork","note":"A unaffected by the fork","result":"PASS"}
+{"caseId":"G03C-revision-fork","note":"C unaffected by the fork","result":"PASS"}
+{"caseId":"G03C-revision-fork","note":"B resolves forked geometry","result":"PASS","detail":"revision effect visible"}
+{"caseId":"G03D-viewports","note":"600x600: viewBox matches backing dimensions","result":"PASS"}
+{"caseId":"G03D-viewports","note":"600x600: 12 instances","result":"PASS"}
+{"caseId":"G03D-viewports","note":"600x600: aspect-correct coordinates (max deviation 4.89e-7)","result":"PASS","detail":"no independent axis scaling"}
+{"caseId":"G03D-viewports","note":"1200x600: viewBox matches backing dimensions","result":"PASS"}
+{"caseId":"G03D-viewports","note":"1200x600: 12 instances","result":"PASS"}
+{"caseId":"G03D-viewports","note":"1200x600: aspect-correct coordinates (max deviation 4.89e-7)","result":"PASS","detail":"no independent axis scaling"}
+{"caseId":"G03D-viewports","note":"600x1200: viewBox matches backing dimensions","result":"PASS"}
+{"caseId":"G03D-viewports","note":"600x1200: 12 instances","result":"PASS"}
+{"caseId":"G03D-viewports","note":"600x1200: aspect-correct coordinates (max deviation 4.89e-7)","result":"PASS","detail":"no independent axis scaling"}
+{"caseId":"G03D-viewports","note":"displaced: viewBox matches backing dimensions","result":"PASS"}
+{"caseId":"G03D-viewports","note":"displaced: 12 instances","result":"PASS"}
+{"caseId":"G03D-viewports","note":"displaced: aspect-correct coordinates (max deviation 4.89e-7)","result":"PASS","detail":"no independent axis scaling"}
+{"caseId":"G03D-center-placement","note":"600x600: design center at (cx*W+150, cy*H-150)","result":"PASS","actual":[450,150],"expected":[450,150],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03D-center-placement","note":"600x600: authored provenance retained in document","result":"PASS","detail":"phase/scale/layer attributes present"}
+{"caseId":"G03D-center-placement","note":"1200x600: design center at (cx*W+150, cy*H-150)","result":"PASS","actual":[750,150],"expected":[750,150],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03D-center-placement","note":"1200x600: authored provenance retained in document","result":"PASS","detail":"phase/scale/layer attributes present"}
+{"caseId":"G03D-center-placement","note":"600x1200: design center at (cx*W+150, cy*H-150)","result":"PASS","actual":[450,450],"expected":[450,450],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03D-center-placement","note":"600x1200: authored provenance retained in document","result":"PASS","detail":"phase/scale/layer attributes present"}
+{"caseId":"G03D-center-placement","note":"displaced: design center at (cx*W+150, cy*H-150)","result":"PASS","actual":[300,300],"expected":[300,300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G03D-center-placement","note":"displaced: authored provenance retained in document","result":"PASS","detail":"phase/scale/layer attributes present"}
+{"caseId":"G03D-clipping-no-rescale","note":"displaced-center enlarged stamps produce out-of-backing coordinates","result":"PASS","detail":"count=6"}
+{"caseId":"G03D-clipping-no-rescale","note":"out-of-backing points exported unclamped (max deviation within formatting)","result":"PASS","detail":"no unexpected rescaling"}
+{"caseId":"G03E-svg-contract","note":"artifact inventory has the expected SVG set","result":"PASS","detail":"count=20"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-none.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-none.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-c6.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-c6.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-d6.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03a-d6.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c3.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c3.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c4.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c4.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c6.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c6.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d3.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d3.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d8.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d8.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6-phase30.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6-phase30.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c6-phase15.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-c6-phase15.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6-reflections-first.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/gallery/g03b-d6-reflections-first.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c1.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c1.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c2.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c2.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c3.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/collection/comp-g03-c3.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-600x600.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-600x600.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-1200x600.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-1200x600.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-600x1200.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-600x1200.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-displaced.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-viewport-displaced.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-clip-displaced.svg: single restricted root","result":"PASS","detail":"SVG root + namespace only"}
+{"caseId":"G03E-svg-contract","note":"experiments/lab/artifacts/g03/baseline/g03d-clip-displaced.svg: explicit dimensions","result":"PASS","detail":"width/height attributes"}
+{"caseId":"G03E-svg-contract","result":"PASS","detail":"20 SVG artifacts inspected: original geometric elements and static presentation attributes only; no scripts/external references/embedded content"}
+{"caseId":"G03E-raster","note":"baseline/g03a-none.svg: raster dimensions exactly 600x600 (canvas clips, no rescale)","result":"PASS"}
+{"caseId":"G03E-raster","note":"raster interior probe is neutral gray (channels equal within antialias tolerance)","result":"PASS","detail":"rgb=188,188,188"}
+{"caseId":"G03E-raster","note":"raster interior gray near the documented converted value 188","result":"PASS","detail":"rgb=188,188,188 (expected backend coverage differences; exact equivalence NOT claimed)"}
+{"caseId":"G03E-raster","note":"baseline/g03d-clip-displaced.svg: raster dimensions exactly 600x600 (canvas clips, no rescale)","result":"PASS"}
+{"caseId":"G03E-raster","note":"canvas-background probe is white (stamps clipped at backing bounds)","result":"PASS","detail":"rgb=255,255,255"}
+{"caseId":"G03E-raster","note":"collection/comp-g03-c1.svg: raster dimensions exactly 600x600 (canvas clips, no rescale)","result":"PASS"}
+{"caseId":"G03E-raster","result":"PASS","method":"local headless Edge screenshot (existing installation, no dependency installed)","detail":"raster comparison: dimensions exact; interior/background pixel probes consistent with the converted authored fill; antialiasing and pixel-coverage backend differences expected and NOT claimed equivalent to SVG","artifacts":[{"svg":"baseline/g03a-none.svg","png":"raster/g03a-none.png","dimensions":[600,600],"colorType":2,"sha256":"61006efa8c412ddadc8284206739a86afc8fd0e1596c77d242d519887f3a29cf","probe":{"pixel":[396,279],"rgb":[188,188,188],"expect":"gray interior of the untransformed ring"}},{"svg":"baseline/g03d-clip-displaced.svg","png":"raster/g03d-clip-displaced.png","dimensions":[600,600],"colorType":2,"sha256":"8dd3edda0b14edab961ea732d5d7ce2b038fcc29fe24f13bb263c83c58725b49","probe":{"pixel":[0,0],"rgb":[255,255,255],"expect":"empty canvas corner (white background): canvas clipping at backing bounds"}},{"svg":"collection/comp-g03-c1.svg","png":"raster/comp-g03-c1.png","dimensions":[600,600],"colorType":2,"sha256":"6e606fb8ebc8f42a14a61064663422bdbbc1f8c469a47f24da7aeef2ba7e9593","probe":null}]}
+{"caseId":"G03F-collection","note":"ornament-quiet: resolved instance count matches authored rings","result":"PASS"}
+{"caseId":"G03F-collection","note":"ornament-quiet: clean content","result":"PASS"}
+{"caseId":"G03F-collection","note":"kaleido-dense: resolved instance count matches authored rings","result":"PASS"}
+{"caseId":"G03F-collection","note":"kaleido-dense: clean content","result":"PASS"}
+{"caseId":"G03F-collection","note":"mandala-layers: resolved instance count matches authored rings","result":"PASS"}
+{"caseId":"G03F-collection","note":"mandala-layers: clean content","result":"PASS"}
+{"caseId":"G03F-collection","note":"dream-sparse: resolved instance count matches authored rings","result":"PASS"}
+{"caseId":"G03F-collection","note":"dream-sparse: clean content","result":"PASS"}
+{"caseId":"G03F-collection","result":"PASS","detail":"exploratory collection produced from actual resolved geometry; separate from acceptance fixtures; presentation status UNASSESSED","compositions":[{"id":"ornament-quiet","purpose":"Loading-screen style ornament: calm, concentric, restrained","rings":3,"svg":2646,"instanceCount":15},{"id":"kaleido-dense","purpose":"Kaleidoscopic structure: one elongated asymmetric stamp, dense reflection order","rings":2,"svg":5583,"instanceCount":48},{"id":"mandala-layers","purpose":"Mandala-like layered composition: mixed orders, mixed scales, explicit layering","rings":4,"svg":5400,"instanceCount":31},{"id":"dream-sparse","purpose":"Static dreamlike imagery: wide sparse cyclic stamps with large phase offsets","rings":2,"svg":1090,"instanceCount":6}]}
+{"caseId":"G03-manifest","note":"artifact manifest complete (authored files, geometry records, SVG/PNG artifacts)","result":"PASS","detail":"entries=41"}
+{"caseId":"G03-review-package","note":"review package covers the full artifact set","result":"PASS","detail":"rows=24"}

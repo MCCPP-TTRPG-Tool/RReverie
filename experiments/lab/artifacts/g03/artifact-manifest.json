@@ -1,0 +1,296 @@
+{
+  "manifestVersion": 1,
+  "created": "2026-12-07",
+  "commission": "E01 G03 static visual delivery and utility",
+  "baseline": "9f81a39417270fc185b156307d5b8a278c06ec1f",
+  "presentationStatus": "ALL ARTIFACTS UNASSESSED for spatial pattern screening (T02 A-T05); static only; owner-authorized voluntary inspection",
+  "artifacts": [
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03a-none.svg",
+      "sha256": "0e08ca8974e6c67da5f104db7c072d80eb2cfa4892c3642a1e8f973d02601415",
+      "bytes": 455,
+      "caseId": "G03A-svg-baseline",
+      "note": "none arrangement, 600x600, center (.5,.5), neutral gray"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03a-c6.svg",
+      "sha256": "854aee9481f2cbe923b6922e86831689714373ce34afe43f9792979bf217bae2",
+      "bytes": 985,
+      "caseId": "G03A-svg-baseline",
+      "note": "orbit-C arrangement, 600x600, center (.5,.5), neutral gray"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03a-d6.svg",
+      "sha256": "072fcdb52ebe76a2ff888fb4bef111b723a9c3a2b2b74e96a16aebfb8150533b",
+      "bytes": 1581,
+      "caseId": "G03A-svg-baseline",
+      "note": "orbit-D arrangement, 600x600, center (.5,.5), neutral gray"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-c3.svg",
+      "sha256": "7027418f4a410c05059dade4f190325d6e01cfee888b39feb017d4fb167ca7c7",
+      "bytes": 559,
+      "caseId": "G03B-gallery",
+      "note": "C3 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-c4.svg",
+      "sha256": "47b959019a0cba877e2b69206b1b5c0e2f6b2a7c6f15fe226508dcd2a446b5d5",
+      "bytes": 549,
+      "caseId": "G03B-gallery",
+      "note": "C4 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-c6.svg",
+      "sha256": "bf168c68ecd744b0c14ceef00f8b68d09592a7345624676d275963a557b40707",
+      "bytes": 857,
+      "caseId": "G03B-gallery",
+      "note": "C6 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-d3.svg",
+      "sha256": "c9bcf5f5bc5bf8891ace4eca72f470d4dd12286be81f6a45dbdc8fc64578ad00",
+      "bytes": 857,
+      "caseId": "G03B-gallery",
+      "note": "D3 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-d6.svg",
+      "sha256": "933920931d7b33e67884222a87d5437de60bb3a90e5991689273ea99bef613ce",
+      "bytes": 1453,
+      "caseId": "G03B-gallery",
+      "note": "D6 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-d8.svg",
+      "sha256": "3383cc30f694832a65b580f33270477a6e3b359c3381fa57b6a969a4ded57ea8",
+      "bytes": 1749,
+      "caseId": "G03B-gallery",
+      "note": "D8 arrangement, 600x600"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-d6-phase30.svg",
+      "sha256": "8e3c7bc81e25ff8785aee6a799e5ab7aface52efdb80782165dbc22930396060",
+      "bytes": 1470,
+      "caseId": "G03B-nonzero-phase",
+      "note": "nonzero authored phase, static still"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-c6-phase15.svg",
+      "sha256": "00ef8d61602c28c32f0f814e58e07a32ae6b3e6ff9f2da6fc19423c5e771d31c",
+      "bytes": 962,
+      "caseId": "G03B-nonzero-phase",
+      "note": "nonzero authored phase, static still"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/gallery/g03b-d6-reflections-first.svg",
+      "sha256": "2a24400c6cd7f119153f94328e2c9a71f82c84ad863824e03af2c633d72ff7c2",
+      "bytes": 1470,
+      "caseId": "G03B-instance-order",
+      "note": "D6 with authored reflections-first instance ordering"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/comp-g03-c1.json",
+      "sha256": "0c94a7a2930e028de1a058e88b8efb6fe9d31d8e319d6cad228e32b5e264b7f6",
+      "bytes": 1664,
+      "caseId": "G03C-layering",
+      "note": "authored concentric composition (3 layers, shared motif, explicit clocks)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/comp-g03-c1.t2.json",
+      "sha256": "a68f3348e5dc137efd8f3ef6fa34f4d763f2ba78710ff1cbe6ea70232a7e15fa",
+      "bytes": 14252,
+      "caseId": "G03C-layering",
+      "note": "resolved geometry record at t=2"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/comp-g03-c1.svg",
+      "sha256": "09e9a7235555fecdfdc6b6fef595e5bae3ec46d8f9ae43536540eba169f88586",
+      "bytes": 2664,
+      "caseId": "G03C-layering",
+      "note": "static still, 3 layers, two-tone"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/comp-g03-c2.json",
+      "sha256": "1b141b211b62b4c6ee92afde7c283dfc37ee325ccdea4be08f02138bce771359",
+      "bytes": 1664,
+      "caseId": "G03C-isolated-change",
+      "note": "c1 with one isolated authored change (B scale .6 -> .9)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/comp-g03-c2.t2.json",
+      "sha256": "a57bb9c6480854e0b60fce6199ad758a0f94f077e198fedb5d64b1742544a47a",
+      "bytes": 14244,
+      "caseId": "G03C-isolated-change",
+      "note": "resolved geometry record at t=2"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/comp-g03-c2.svg",
+      "sha256": "83ad9cc9a1ad8ecfb0543a841a57a8ed81e86c51eb459bf78f69c8f4b60e7bbe",
+      "bytes": 2671,
+      "caseId": "G03C-isolated-change",
+      "note": "comparison still for the isolated change"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/comp-g03-c3.json",
+      "sha256": "fe9d0c5b207f83501a234c09374c07440ad9fda35d7986701c25328c6741c3d4",
+      "bytes": 1664,
+      "caseId": "G03C-revision-fork",
+      "note": "independent motif revision: B on forked motif-B@1"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/comp-g03-c3.t2.json",
+      "sha256": "bb50c8133c6387c4f218eeffcb410ae091b97276d61e58d6ff14cd5af044e049",
+      "bytes": 14248,
+      "caseId": "G03C-revision-fork",
+      "note": "resolved geometry record at t=2"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/comp-g03-c3.svg",
+      "sha256": "b6e72455ecde414eaf3418f1ca4b8e4f1da641af7bafa922512faf6e89bae651",
+      "bytes": 2665,
+      "caseId": "G03C-revision-fork",
+      "note": "static still for the revision-fork comparison"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03d-viewport-600x600.svg",
+      "sha256": "64a2cfaaacc520fad904e316766f12ea1a7bd495d8d10d8b59197bd3a5d9059f",
+      "bytes": 1455,
+      "caseId": "G03D-viewports",
+      "note": "D6 motif-A at 600x600 center (0.5,0.5)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03d-viewport-1200x600.svg",
+      "sha256": "759d6969dc2e2a6d1166319bff384433ec097154a694b57a4b72cd86fc5283a0",
+      "bytes": 1458,
+      "caseId": "G03D-viewports",
+      "note": "D6 motif-A at 1200x600 center (0.5,0.5)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03d-viewport-600x1200.svg",
+      "sha256": "fc611dfe74ab36a8e9575b63ad2f924e3dd359608caf50d06863317b001cf2ad",
+      "bytes": 1458,
+      "caseId": "G03D-viewports",
+      "note": "D6 motif-A at 600x1200 center (0.5,0.5)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03d-viewport-displaced.svg",
+      "sha256": "5766a5e89cf7ceafe5501b180603da8991eb91bc66dc8c667838c7c8b662a6b5",
+      "bytes": 1445,
+      "caseId": "G03D-viewports",
+      "note": "D6 motif-A at 600x600 center (0.25,0.75)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/baseline/g03d-clip-displaced.svg",
+      "sha256": "1877d18013cfdb8140ff86d6ea510fb0637948d876a9dae8552f9e5578a9f1bc",
+      "bytes": 2830,
+      "caseId": "G03D-clipping-no-rescale",
+      "note": "displaced center; scale-1.4 stamps extend beyond the backing; no rescale, canvas clips"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/raster/g03a-none.png",
+      "sha256": "61006efa8c412ddadc8284206739a86afc8fd0e1596c77d242d519887f3a29cf",
+      "bytes": 2867,
+      "caseId": "G03E-raster",
+      "note": "raster of baseline/g03a-none.svg"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/raster/g03d-clip-displaced.png",
+      "sha256": "8dd3edda0b14edab961ea732d5d7ce2b038fcc29fe24f13bb263c83c58725b49",
+      "bytes": 14714,
+      "caseId": "G03E-raster",
+      "note": "raster of baseline/g03d-clip-displaced.svg"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/raster/comp-g03-c1.png",
+      "sha256": "6e606fb8ebc8f42a14a61064663422bdbbc1f8c469a47f24da7aeef2ba7e9593",
+      "bytes": 12686,
+      "caseId": "G03E-raster",
+      "note": "raster of collection/comp-g03-c1.svg"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/ornament-quiet.json",
+      "sha256": "91977140b39d1137db12a8a875020fda97147ea718dd95e5253566ca6439991d",
+      "bytes": 1958,
+      "caseId": "G03F-collection",
+      "note": "authored composition: Loading-screen style ornament: calm, concentric, restrained"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/ornament-quiet.t0.json",
+      "sha256": "44d35005717990c4975d736ec9ef2a8f7588f0cdfcfde660b6d792741cf67bca",
+      "bytes": 13893,
+      "caseId": "G03F-collection",
+      "note": "resolved geometry at t=0: ornament-quiet"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/ornament-quiet.svg",
+      "sha256": "5fbb9e0401e8ec0b9aea75930f652df8bb239f6b67b8540cd8361d2de0ea90ff",
+      "bytes": 2646,
+      "caseId": "G03F-collection",
+      "note": "Loading-screen style ornament: calm, concentric, restrained (static, UNASSESSED)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/kaleido-dense.json",
+      "sha256": "8347599268161b636d64687932b7b5dcf8f743a22f31b81039a8854a6020f6c2",
+      "bytes": 1661,
+      "caseId": "G03F-collection",
+      "note": "authored composition: Kaleidoscopic structure: one elongated asymmetric stamp, dense reflection order"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/kaleido-dense.t0.json",
+      "sha256": "1cf7762e1fe0fcf3f4a25ea58295a33d17f450e2fb952b9de706cf08e41ba638",
+      "bytes": 34150,
+      "caseId": "G03F-collection",
+      "note": "resolved geometry at t=0: kaleido-dense"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/kaleido-dense.svg",
+      "sha256": "c98087db10001bcb1543e3f8510841134d0bdd90725bdd9a607f8425dd54bce7",
+      "bytes": 5583,
+      "caseId": "G03F-collection",
+      "note": "Kaleidoscopic structure: one elongated asymmetric stamp, dense reflection order (static, UNASSESSED)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/mandala-layers.json",
+      "sha256": "1fddc93d166952ee4deb4c2e7c38a73b72e58f090b9a368aa6e2f3a2bccf34e9",
+      "bytes": 2266,
+      "caseId": "G03F-collection",
+      "note": "authored composition: Mandala-like layered composition: mixed orders, mixed scales, explicit layering"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/mandala-layers.t0.json",
+      "sha256": "2ee652c24cd2276dee277559882dadab472439bde009a60e874e745fdc606c00",
+      "bytes": 29852,
+      "caseId": "G03F-collection",
+      "note": "resolved geometry at t=0: mandala-layers"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/mandala-layers.svg",
+      "sha256": "3c0879bfc57f29ad197200922748e628a459ab52c7812b18013c0a4a823c09b0",
+      "bytes": 5400,
+      "caseId": "G03F-collection",
+      "note": "Mandala-like layered composition: mixed orders, mixed scales, explicit layering (static, UNASSESSED)"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/compositions/dream-sparse.json",
+      "sha256": "7199fd881d8ac3445fe95c6c29eb2ffa8f225200cdfe51ddc2017fb4d6fb185d",
+      "bytes": 1654,
+      "caseId": "G03F-collection",
+      "note": "authored composition: Static dreamlike imagery: wide sparse cyclic stamps with large phase offsets"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/geometry/dream-sparse.t0.json",
+      "sha256": "63373b62cd9f5cce2e62bdd116c476177e96a21da69792d61536f27f8a569455",
+      "bytes": 4804,
+      "caseId": "G03F-collection",
+      "note": "resolved geometry at t=0: dream-sparse"
+    },
+    {
+      "path": "experiments/lab/artifacts/g03/collection/dream-sparse.svg",
+      "sha256": "cf1583aebb27453628108683417e7adb9bda1772a7d5096cc628d22669d042ed",
+      "bytes": 1090,
+      "caseId": "G03F-collection",
+      "note": "Static dreamlike imagery: wide sparse cyclic stamps with large phase offsets (static, UNASSESSED)"
+    }
+  ]
+}

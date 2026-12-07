@@ -1,0 +1,2844 @@
+{
+  "runId": "2026-12-07T08-06-28-e01-g01g02",
+  "suite": "e01",
+  "scope": "E01 G01-G02 reference-only (original commission 2026-12-07; R1 remediation 2026-12-07); no renderer, UI, static export, other experiments or integration",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 563,
+    "fail": 0,
+    "refused": 0,
+    "deferred": 1,
+    "totalChecks": 564
+  },
+  "deferred": [
+    {
+      "caseId": "G02-keyed-variation",
+      "reason": "Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS.",
+      "result": "DEFERRED"
+    }
+  ],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "G00-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G00-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-aspect-map",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-odd-center-probe",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'W': backing dimension must be an integer in 1..2048, got 0"
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'H': backing dimension must be an integer in 1..2048, got -1"
+    },
+    {
+      "caseId": "G01-coord-invalid-dimensions",
+      "result": "PASS",
+      "diagnostic": "field 'W': backing dimension must be an integer in 1..2048, got 600.5"
+    },
+    {
+      "caseId": "G01-coord-no-auto-rescale",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-coord-center-validation",
+      "result": "PASS",
+      "diagnostic": "field 'cx': center must be a finite number, got null"
+    },
+    {
+      "caseId": "G01-coord-center-validation",
+      "result": "PASS",
+      "diagnostic": "field 'cy': center must be a finite number, got null"
+    },
+    {
+      "caseId": "G01-coord-center-validation",
+      "result": "PASS",
+      "diagnostic": "field 'cx': center must be a finite number, got \"0.5\""
+    },
+    {
+      "caseId": "G01-coord-center-validation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-coord-dimension-bounds",
+      "result": "PASS",
+      "diagnostic": "field 'W': backing dimension must be an integer in 1..2048, got 2049"
+    },
+    {
+      "caseId": "G01-coord-dimension-bounds",
+      "result": "PASS",
+      "diagnostic": "field 'H': backing dimension must be an integer in 1..2048, got 3000"
+    },
+    {
+      "caseId": "G01-coord-dimension-bounds",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0
+    },
+    {
+      "caseId": "G01-coord-dimension-bounds",
+      "result": "PASS",
+      "diagnostic": "field 'cx': center must be a finite number, got null"
+    },
+    {
+      "caseId": "G01-coord-dimension-bounds",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 1.1102230246251565e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-counts-ids-dets",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-first-vertices",
+      "result": "PASS",
+      "maxDeviation": 7.568874693664185e-11,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 2.7755575615628914e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 5.551115123125783e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-isometry",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-orbit-invariance",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 7.105427357601002e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 1.7763568394002505e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 7.105427357601002e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 1.0658141036401503e-14,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-angle-table",
+      "result": "PASS",
+      "maxDeviation": 3.552713678800501e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 3.753507921144816e-15,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-epsilon-boundaries",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-inverse-r0-deterministic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D04-membership-grid-evidence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-membership-inverse-vs-forward",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D04-membership-grid-evidence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 0"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 13"
+    },
+    {
+      "caseId": "G01-symmetry-count-validation",
+      "result": "PASS",
+      "diagnostic": "field 'n': symmetry count must be an integer in 1..12, got 1.5"
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'phi': expected a finite number, got null"
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'phi': expected a finite number, got null"
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'group': unsupported symmetry group \"Q\""
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'group': unsupported symmetry group \"Z\""
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'group': unsupported symmetry group \"R\" (must not silently fall back to cyclic symmetry)"
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'p[0]': expected a finite number, got null"
+    },
+    {
+      "caseId": "A02-symmetry-validation",
+      "result": "PASS",
+      "diagnostic": "field 'phi': expected a finite number, got null"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS",
+      "diagnostic": "field 'motif-domain': vertex 1 at angle 45.0000deg lies outside the D6 fundamental domain [0, 30.0000deg); inverse folding is unsupported for this motif (forward stamping remains available)"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A02-membership-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-disk-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-annulus-boundary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 6.123233995736766e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-regular-polygon-vertices-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rosette-radius",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 0"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got 0"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got -1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got -1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 1.5"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got 1.5"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'n': count must be an integer in 1..12, got 13"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got 13"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': expected a finite number, got null"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': expected a finite number, got null"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'e': eccentricity must be in [0, 1), got 1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'r': radius must be >= 0, got -0.1"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'inner': inverted inner/outer radii (inner 0.4 must be < outer 0.2)"
+    },
+    {
+      "caseId": "G02-invalid-definition-rejections",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': motif payload exceeds 256 vertices (got 257)"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS",
+      "diagnostic": "field 'r': radius must be >= 0, got -5"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-rejection-is-atomic",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': polygon is not convex (concave or self-intersecting) at vertex index 2; supported domain is strictly convex simple polygons"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': polygon is not convex (concave or self-intersecting) at vertex index 1; supported domain is strictly convex simple polygons"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 0; supported domain is strictly convex simple polygons"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 0; supported domain is strictly convex simple polygons"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 2; supported domain is strictly convex simple polygons"
+    },
+    {
+      "caseId": "A03-polygon-domain",
+      "result": "PASS",
+      "diagnostic": "field 'vertices[1].x': expected a finite number, got null"
+    },
+    {
+      "caseId": "A04-rosette-range",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got 1"
+    },
+    {
+      "caseId": "A04-rosette-range",
+      "result": "PASS",
+      "diagnostic": "field 'lobes': count must be an integer in 3..12, got 2"
+    },
+    {
+      "caseId": "A04-rosette-range",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A04-rosette-range",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A04-rosette-range",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-shared-motif-clocks",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rate-edit-live",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-rate-edit-live",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-isolated-preview",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-fork-definition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B07-fork-all-rings",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-save-reload-logical",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-save-reload-logical",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B08-evaluated-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B08-evaluated-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B08-evaluated-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B08-evaluated-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B08-evaluated-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G02-reject-wrong-revision-and-unknown-operator",
+      "result": "PASS",
+      "diagnostic": "field 'motifRevision': unknown motif reference motif-A@2"
+    },
+    {
+      "caseId": "G02-reject-wrong-revision-and-unknown-operator",
+      "result": "PASS",
+      "diagnostic": "field 'operator': unknown operator \"zoom\""
+    },
+    {
+      "caseId": "B03-schema-version-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'schemaVersion': wrong revision: expected 2, got 1; schema 2 adds symmetryN/instanceOrder — earlier documents are refused (explicit migration required, no silent reinterpretation)"
+    },
+    {
+      "caseId": "B03-schema-version-refusal",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B01-motif-immutability",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B01-motif-immutability",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B01-motif-immutability",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B01-motif-immutability",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B01-motif-immutability",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B02-unique-occurrence-ids",
+      "result": "PASS",
+      "diagnostic": "field 'id': duplicate occurrence id 'A'"
+    },
+    {
+      "caseId": "B02-unique-occurrence-ids",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B02-unique-occurrence-ids",
+      "result": "PASS",
+      "diagnostic": "field 'motifRevision': unknown motif reference motif-nope@1"
+    },
+    {
+      "caseId": "B02-unique-occurrence-ids",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B02-occurrence-count-bound",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B02-occurrence-count-bound",
+      "result": "PASS",
+      "diagnostic": "field 'occurrences': composition already holds 16 occurrences (controlling bound); refuse rather than partially commit"
+    },
+    {
+      "caseId": "B02-occurrence-count-bound",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS",
+      "diagnostic": "field 'symmetryN': orbit operators require an integer symmetry count, got undefined"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS",
+      "diagnostic": "field 'symmetryN': operator 'none' takes no symmetry count (got 6)"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS",
+      "diagnostic": "field 'instanceOrder': unknown instance order \"rotations-only\""
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B03-authored-symmetry-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS",
+      "diagnostic": "field 'time': expected a finite time >= 0, got -1"
+    },
+    {
+      "caseId": "B04-evaluate-composition",
+      "result": "PASS",
+      "diagnostic": "field 'time': expected a finite time >= 0, got null"
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B05-none-operator-bypass",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS",
+      "diagnostic": "field 'layerOrder': unknown occurrence id 'nope'"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "B06-reorder-and-unrelated-edit",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 1.3877787807814457e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 1.3877787807814457e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 2.4492935982947064e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 7.966394000823679e-16,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 1.3877787807814457e-17,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "D03-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "diagnostic": "field 'snapshot-interval': advancing 3.1s from localT=2 crosses the next scheduled event at t=5; snapshot advancement is restricted to its uninterrupted interval — use phaseAt(5.1) for full-schedule evaluation"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "diagnostic": "field 'snapshot-interval': advancing 6s from localT=2 crosses the next scheduled event at t=5; snapshot advancement is restricted to its uninterrupted interval — use phaseAt(8) for full-schedule evaluation"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "diagnostic": "field 'snapshot': expected a snapshot produced by snapshotAt (phaseDeg, rateDegPerSec, paused, localT)"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "diagnostic": "field 'dt': expected a finite elapsed >= 0, got -1"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "diagnostic": "field 't': expected a finite time >= 0, got -1"
+    },
+    {
+      "caseId": "A05-snapshot-interval",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "C04-supported-access-routes",
+      "result": "PASS",
+      "diagnostic": "field 'id': duplicate occurrence id 'X'"
+    },
+    {
+      "caseId": "C04-supported-access-routes",
+      "result": "PASS",
+      "diagnostic": "field 'motif': m@1 already exists; definitions are immutable per revision"
+    },
+    {
+      "caseId": "C04-supported-access-routes",
+      "result": "PASS",
+      "diagnostic": "field 'motifRevision': unknown motif reference missing@1"
+    },
+    {
+      "caseId": "C04-supported-access-routes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'composition-geometry': motif for occurrence 'G' has kind 'disk' with no authored vertex list; composition geometry supports 'polygon' and 'regular-polygon' primitives in this commission (implicit-field primitives like 'disk' are refused rather than assumed polygonal)"
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'composition-geometry': motif for occurrence 'G' has kind 'annulus' with no authored vertex list; composition geometry supports 'polygon' and 'regular-polygon' primitives in this commission (implicit-field primitives like 'annulus' are refused rather than assumed polygonal)"
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'composition-geometry': motif for occurrence 'G' has kind 'rosette' with no authored vertex list; composition geometry supports 'polygon' and 'regular-polygon' primitives in this commission (implicit-field primitives like 'rosette' are refused rather than assumed polygonal)"
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C05-composition-geometry-refusal",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G02-keyed-variation",
+      "result": "DEFERRED",
+      "reason": "Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS."
+    },
+    {
+      "caseId": "C05-deferred-accounting",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C05-deferred-accounting",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C05-deferred-accounting",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D01-independent-barycentric-oracle",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    },
+    {
+      "caseId": "D02-independent-boundary-exclusions",
+      "result": "PASS"
+    }
+  ]
+}

@@ -50,12 +50,20 @@ export const MANDATORY_CASES = {
     'MT01', 'MT02', 'MT03', 'MT04', 'MT05', 'MT06', 'MT07',
     'MT08', 'MT09', 'MT10', 'MT11',
   ],
+  g03: [
+    'G03-fixture-identity', 'G03A-eval-counts', 'G03A-svg-baseline', 'G03A-orientation-y-up',
+    'G03A-fill-neutral-gray', 'G03B-gallery', 'G03B-nonzero-phase', 'G03B-instance-order',
+    'G03C-layering', 'G03C-isolated-change', 'G03C-revision-fork', 'G03D-viewports',
+    'G03D-center-placement', 'G03D-clipping-no-rescale', 'G03E-svg-contract', 'G03E-raster',
+    'G03F-collection', 'G03-manifest', 'G03-review-package',
+  ],
 };
 
 const SUITE_FILES = {
   e01: 'tests/e01.test.mjs',
   harness: 'tests/harness.test.mjs',
   mutations: 'tests/mutations.test.mjs',
+  g03: 'tests/g03.test.mjs',
 };
 
 function listFiles(dir, base = dir, acc = []) {

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <title>G03-B: C4 of motif-A</title>
+  <g id="R" data-motif="motif-A" data-revision="1" data-operator="orbit-C" data-phase="0" data-scale="1" data-layer="0">
+    <polygon points="375,294 435,282 396,258" fill="rgb(188,188,188)"/>
+    <polygon points="294,225 282,165 258,204" fill="rgb(188,188,188)"/>
+    <polygon points="225,306 165,318 204,342" fill="rgb(188,188,188)"/>
+    <polygon points="306,375 318,435 342,396" fill="rgb(188,188,188)"/>
+  </g>
+</svg>

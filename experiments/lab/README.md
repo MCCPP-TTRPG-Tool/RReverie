@@ -1,6 +1,6 @@
 # RReverie experiments/lab
 
-Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**. Remediated 2026-12-07 under commission **E01-R1** (independent-review remediation) — see [REMEDIATION_R1.md](REMEDIATION_R1.md) for the full 33-finding disposition register, mutation experiment results and final scope gate. Final reconciled verdict: **PASS** (wrapper-verified, reproducible).
+Reference test laboratory for owner-commissioned experiments. Established 2026-12-07 under commission **M0 + E01 G01–G02 reference-only**. Remediated 2026-12-07 under commission **E01-R1** (independent-review remediation) — see [REMEDIATION_R1.md](REMEDIATION_R1.md). Closeout: [CLOSEOUT_R1C.md](CLOSEOUT_R1C.md). **E01 G03 static delivery** (2026-12-07): restricted SVG adapter + local raster comparison + exploratory collection under [artifacts/g03/](artifacts/g03/REVIEW_PACKAGE.md); all artifacts UNASSESSED for pattern screening. Final reconciled verdict: **PASS** (wrapper-verified, reproducible).
 
 ## Authority and scope
 

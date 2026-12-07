@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "layerOrder": [
+    "A",
+    "B",
+    "C"
+  ],
+  "occurrences": [
+    {
+      "id": "A",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "orbit-C",
+      "symmetryN": 6,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 6,
+      "scale": 1,
+      "schedule": []
+    },
+    {
+      "id": "B",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "orbit-D",
+      "symmetryN": 6,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 30,
+      "rate0DegPerSec": -4,
+      "scale": 0.9,
+      "schedule": [
+        [
+          2,
+          "pause",
+          null
+        ],
+        [
+          5,
+          "resume",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "none",
+      "symmetryN": null,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 15,
+      "rate0DegPerSec": 2,
+      "scale": 0.35,
+      "schedule": []
+    }
+  ],
+  "motifs": [
+    [
+      "motif-A@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.25,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-B@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <title>G03-B nonzero phase: g03b-c6-phase15</title>
+  <g id="R" data-motif="motif-A" data-revision="1" data-operator="orbit-C" data-phase="15" data-scale="1" data-layer="0">
+    <polygon points="370.891523,274.793017 425.741244,247.672764 381.858479,234.584487" fill="rgb(188,188,188)"/>
+    <polygon points="313.615873,226.002649 317.553906,164.941271 284.277744,196.400721" fill="rgb(188,188,188)"/>
+    <polygon points="242.724351,251.209632 191.812662,217.268507 202.419264,261.816234" fill="rgb(188,188,188)"/>
+    <polygon points="229.108477,325.206983 174.258756,352.327236 218.141521,365.415513" fill="rgb(188,188,188)"/>
+    <polygon points="286.384127,373.997351 282.446094,435.058729 315.722256,403.599279" fill="rgb(188,188,188)"/>
+    <polygon points="357.275649,348.790368 408.187338,382.731493 397.580736,338.183766" fill="rgb(188,188,188)"/>
+  </g>
+</svg>
