@@ -5,7 +5,7 @@
 // instanceOrder (B03), snapshot interval restriction (A05), atomic reorder
 // (B06), minimal pure evaluation evaluateComposition (B04), and serialization
 // schemaVersion 2 with explicit refusal of earlier incomplete documents.
-import { validateDefinition } from './primitives.mjs';
+import { validateDefinition, regularPolygonVertices } from './primitives.mjs';
 import { orbit } from './orbit.mjs';
 import { validateSymmetryCount } from './orbit.mjs';
 
@@ -141,6 +141,25 @@ export class Occurrence {
   }
 }
 
+/**
+ * R1-C C04 — supported access and mutation routes (documented contract).
+ *
+ * SUPPORTED routes (all invariant-enforcing):
+ * - Catalog.put / Catalog.get            — validated, immutable per revision.
+ * - Composition constructor / add        — validates motif reference, unique
+ *   occurrence id and the 16-occurrence bound before commit.
+ * - Composition.reorder                  — atomic swap, validates ids.
+ * - Composition.serialize / deserialize  — schema-checked (v2 only).
+ * - evaluateComposition                  — pure read.
+ *
+ * UNSUPPORTED (explicitly out of contract): direct mutation of the publicly
+ * exposed backing collections (`catalog.motifs`, `composition.occurrences`
+ * and their entries). These are readable for inspection and agent tooling,
+ * but writing them directly BYPASSES validation, identity and bound checks.
+ * The laboratory is a trusted environment; hostile-code hardening is out of
+ * scope. All invariant claims in the evidence apply to supported routes only.
+ */
+
 /** Motif catalog: definitions are immutable per revision; edits fork a new revision. */
 export class Catalog {
   constructor() { this.motifs = new Map(); }
@@ -235,6 +254,24 @@ export function deserialize(jsonText, { expectSchemaVersion = SCHEMA_VERSION } =
 }
 
 /**
+ * R1-C C05 — supported composition geometry (explicit contract).
+ * evaluateComposition resolves vertex-explicit primitives:
+ *   - 'polygon'         (authored vertex list) — supported;
+ *   - 'regular-polygon' (deterministic vertex derivation, R1-C) — supported.
+ * Implicit-field primitives ('disk', 'annulus', 'rosette') have no authored
+ * vertex list; composing them is REFUSED with a field diagnostic rather than
+ * an unexpected TypeError. General primitive composition, a geometry engine
+ * or a rendering abstraction remain out of scope.
+ */
+export function resolveCompositionGeometry(motifDef, occurrenceId) {
+  if (motifDef.kind === 'polygon') return motifDef.vertices;
+  if (motifDef.kind === 'regular-polygon') return regularPolygonVertices(motifDef);
+  const e = new Error(`field 'composition-geometry': motif for occurrence '${occurrenceId}' has kind '${motifDef.kind}' with no authored vertex list; composition geometry supports 'polygon' and 'regular-polygon' primitives in this commission (implicit-field primitives like '${motifDef.kind}' are refused rather than assumed polygonal)`);
+  e.field = 'composition-geometry';
+  throw e;
+}
+
+/**
  * R1 B04: minimal pure resolved-geometry evaluation. Connects authored
  * compositions to the mathematical orbit functions without a renderer.
  * Authored data stays authoritative; the return value is a reproducible
@@ -255,6 +292,7 @@ export function evaluateComposition(composition, time) {
     layerOrder: ordered.map((o) => o.id),
     occurrences: ordered.map((o) => {
       const motif = composition.catalog.get(o.motifId, o.motifRevision);
+      const motifVertices = resolveCompositionGeometry(motif.def, o.id); // R1-C C05: explicit supported-geometry contract
       const phaseDeg = o.phaseAt(time);
       let instances;
       if (o.operator === 'none') {
@@ -270,7 +308,7 @@ export function evaluateComposition(composition, time) {
       }
       const geometry = instances.map((inst) => ({
         id: inst.id,
-        vertices: motif.def.vertices.map((v) => [
+        vertices: motifVertices.map((v) => [
           o.scale * (inst.matrix[0][0] * v[0] + inst.matrix[0][1] * v[1]),
           o.scale * (inst.matrix[1][0] * v[0] + inst.matrix[1][1] * v[1]),
         ]),

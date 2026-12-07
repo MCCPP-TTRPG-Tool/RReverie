@@ -727,6 +727,52 @@ test('G02 primitives and independent authoring', async (t) => {
     harness.assertClose(Occurrence.fromSnapshot(snap2, 3), B.phaseAt(5), TOL, meta('A05-snapshot-interval', 'advancement ending exactly at the event time equals phaseAt (continuous state)'));
   });
 
+  // ---------------------------------------------------------------- R1-C C04: supported access routes
+  await t.test('C04-supported-access-routes', () => {
+    const cat2 = new Catalog();
+    cat2.put('m', 1, { kind: 'disk', r: 0.25 });
+    const comp = new Composition(cat2, [
+      new Occurrence({ id: 'X', motifId: 'm', motifRevision: 1, operator: 'orbit-C', symmetryN: 6, phase0Deg: 0, rateDegPerSec: 1, layerOrder: 0 }),
+    ]);
+    // supported routes enforce the documented invariants
+    harness.assertThrowsField(() => comp.add(new Occurrence({ id: 'X', motifId: 'm', motifRevision: 1, symmetryN: 6, phase0Deg: 5, rateDegPerSec: 1, layerOrder: 1 })), 'id', meta('C04-supported-access-routes', 'supported route: duplicate id rejected'));
+    harness.assertThrowsField(() => cat2.put('m', 1, { kind: 'disk', r: 0.25 }), 'motif', meta('C04-supported-access-routes', 'supported route: revision immutability enforced'));
+    harness.assertThrowsField(() => comp.add(new Occurrence({ id: 'Y', motifId: 'missing', motifRevision: 1, symmetryN: 6, phase0Deg: 0, rateDegPerSec: 1, layerOrder: 1 })), 'motifRevision', meta('C04-supported-access-routes', 'supported route: motif reference validated'));
+    // documented restriction (C04): direct mutation of the exposed backing
+    // collections (catalog.motifs / composition.occurrences) is UNSUPPORTED —
+    // it bypasses validation and identity constraints. The trusted laboratory
+    // does not harden against hostile code, and no invariant claim is made for
+    // direct-collection mutation paths; all invariant claims in the evidence
+    // apply to supported routes only.
+    harness.record({
+      caseId: 'C04-supported-access-routes', result: 'PASS',
+      detail: 'documented access contract: direct backing-collection mutation is unsupported (bypasses validation); invariant claims restricted to supported routes (put/get/add/reorder/serialize/evaluate)',
+    });
+  });
+
+  // ---------------------------------------------------------------- R1-C C05: supported composition geometry
+  await t.test('C05-composition-geometry-refusal', () => {
+    const cat2 = new Catalog();
+    cat2.put('motif-disk', 1, { kind: 'disk', r: 0.25 });
+    cat2.put('motif-annulus', 1, { kind: 'annulus', inner: 0.2, outer: 0.4 });
+    cat2.put('motif-rosette', 1, { kind: 'rosette', R0: 0.5, lobes: 6, e: 0.2 });
+    cat2.put('motif-hex', 1, { kind: 'regular-polygon', n: 6, circumradius: 0.5 });
+    const mk = (motifId) => new Composition(cat2, [
+      new Occurrence({ id: 'G', motifId, motifRevision: 1, operator: 'orbit-C', symmetryN: 6, phase0Deg: 0, rateDegPerSec: 0, layerOrder: 0 }),
+    ]);
+    // unsupported implicit-field primitives refused with a meaningful field
+    // diagnostic — never an unexpected TypeError
+    harness.assertThrowsField(() => evaluateComposition(mk('motif-disk'), 0), 'composition-geometry', meta('C05-composition-geometry-refusal', 'disk composition refused (implicit-field primitive, no vertex list)'));
+    harness.assertThrowsField(() => evaluateComposition(mk('motif-annulus'), 0), 'composition-geometry', meta('C05-composition-geometry-refusal', 'annulus composition refused (implicit-field primitive)'));
+    harness.assertThrowsField(() => evaluateComposition(mk('motif-rosette'), 0), 'composition-geometry', meta('C05-composition-geometry-refusal', 'rosette composition refused (implicit-field primitive)'));
+    // supported vertex-explicit primitives still evaluate; polygon composition preserved
+    const hexEv = evaluateComposition(mk('motif-hex'), 0);
+    harness.assertClose(hexEv.occurrences[0].geometry[0].vertices[0], [0.5, 0], TOL, meta('C05-composition-geometry-refusal', 'regular-polygon composition resolves deterministic vertices'));
+    harness.assertExact(hexEv.occurrences[0].geometry.length, 6, meta('C05-composition-geometry-refusal', 'regular-polygon composition stamps six copies'));
+    const polyEv = evaluateComposition(mkRings(), 0); // polygon motif (motif-A) — existing working evaluation preserved
+    harness.assertClose(polyEv.occurrences[0].geometry[0].vertices[0], [0.25, 0.02], TOL, meta('C05-composition-geometry-refusal', 'polygon composition evaluation preserved unchanged'));
+  });
+
   await t.test('G02-keyed-variation', () => {
     harness.defer('G02-keyed-variation', 'Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS.');
   });

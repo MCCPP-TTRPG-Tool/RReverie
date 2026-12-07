@@ -38,7 +38,8 @@ export const MANDATORY_CASES = {
     'B01-motif-immutability', 'B02-unique-occurrence-ids', 'B02-occurrence-count-bound',
     'B03-authored-symmetry-state', 'B03-schema-version-refusal', 'B04-evaluate-composition',
     'B05-none-operator-bypass', 'B06-reorder-and-unrelated-edit', 'D03-nonzero-phase',
-    'A05-snapshot-interval', 'C05-deferred-accounting',
+    'A05-snapshot-interval', 'C05-deferred-accounting', 'C04-supported-access-routes',
+    'C05-composition-geometry-refusal',
   ],
   harness: [
     'C01-refusals-no-pass', 'C02-structural-equality', 'C03-reconcile-semantics',
