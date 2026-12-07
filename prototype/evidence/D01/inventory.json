@@ -1,0 +1,334 @@
+{
+  "schema": "study.prototype-inventory/1",
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "applicationCommit": "4eacc756899a6b8795e086495609acc6eb8fb000",
+  "sourceCharacters": 101912,
+  "modules": [
+    {
+      "tag": "<script id=\"radial-core\">",
+      "start": 37,
+      "end": 59,
+      "functions": [
+        "validate",
+        "orbit",
+        "designToPixel",
+        "polygon",
+        "fold",
+        "points",
+        "instances",
+        "edit"
+      ]
+    },
+    {
+      "tag": "<script id=\"mandala-renderer\">",
+      "start": 60,
+      "end": 71,
+      "functions": [
+        "instancePath",
+        "layerMarkup",
+        "render",
+        "sketch"
+      ]
+    },
+    {
+      "tag": "<script id=\"rreverie-lens\">",
+      "start": 72,
+      "end": 102,
+      "functions": [
+        "extent",
+        "validate",
+        "pixelToDesign",
+        "map",
+        "cropCheck",
+        "nearest",
+        "chart",
+        "rgbaSource",
+        "sample",
+        "pngInfo",
+        "mockFrame",
+        "generation",
+        "color",
+        "over",
+        "mix"
+      ]
+    },
+    {
+      "tag": "<script id=\"lens-raster\">",
+      "start": 103,
+      "end": 124,
+      "functions": [
+        "rgba"
+      ]
+    },
+    {
+      "tag": "<script id=\"temporal-core\">",
+      "start": 125,
+      "end": 138,
+      "functions": [
+        "time",
+        "rate",
+        "create",
+        "evaluate",
+        "edit",
+        "wrap"
+      ]
+    },
+    {
+      "tag": "<script id=\"segment-core\">",
+      "start": 139,
+      "end": 155,
+      "functions": [
+        "build",
+        "locate"
+      ]
+    },
+    {
+      "tag": "<script id=\"timed-reader-core\">",
+      "start": 156,
+      "end": 164,
+      "functions": [
+        "dwell",
+        "start",
+        "tick"
+      ]
+    },
+    {
+      "tag": "<script id=\"composition-core\">",
+      "start": 165,
+      "end": 174,
+      "functions": [
+        "validate",
+        "put",
+        "resolve"
+      ]
+    },
+    {
+      "tag": "<script id=\"rreverie-core\">",
+      "start": 175,
+      "end": 206,
+      "functions": [
+        "transition"
+      ]
+    },
+    {
+      "tag": "<script id=\"project-core\">",
+      "start": 207,
+      "end": 228,
+      "functions": [
+        "track",
+        "validate",
+        "parse",
+        "encode"
+      ]
+    },
+    {
+      "tag": "<script id=\"preset-core\">",
+      "start": 229,
+      "end": 254,
+      "functions": [
+        "layer",
+        "motion",
+        "validate",
+        "parse",
+        "encode",
+        "candidate"
+      ]
+    },
+    {
+      "tag": "<script>",
+      "start": 255,
+      "end": 440,
+      "functions": [
+        "timingStatus",
+        "pauseReading",
+        "scheduleReading",
+        "playReading",
+        "readerSurfaceRender",
+        "segRender",
+        "segGo",
+        "loadLayer",
+        "geometryRender",
+        "loadLens",
+        "lensRender",
+        "cancelPending",
+        "installSource",
+        "importPNG",
+        "policyStatus",
+        "pauseVisual",
+        "pauseMedia",
+        "stopTransport",
+        "playVisual",
+        "playMedia",
+        "cancelVideoSeek",
+        "releaseVideo",
+        "waitMedia",
+        "sampleVideo",
+        "importVideo",
+        "compSync",
+        "targets",
+        "compRender",
+        "compGo",
+        "hideAuthor",
+        "authorPolicy",
+        "authorRefresh",
+        "clockLabel",
+        "seek",
+        "snapshot",
+        "restore",
+        "currentPreset",
+        "stage"
+      ]
+    },
+    {
+      "tag": "<script id=\"workspace-shell\">",
+      "start": 441,
+      "end": 443,
+      "functions": [
+        "focusMode"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "D01-01",
+      "domain": "Structure",
+      "source": "HTML 1–36, 255–443; 11 named core scripts plus unnamed controller and named shell",
+      "status": "Implemented standalone browser lab; browser APIs, inline scripts/CSS; CSP forbids external connections by design",
+      "evidence": "Recovery B09, C06; source inspection",
+      "limits": "No Windows launch proof; no dependency/package/API selection for production; controller not a pure core",
+      "debt": "AD04,15,16",
+      "reuse": "Reference shell"
+    },
+    {
+      "id": "D01-02",
+      "domain": "Document and serialization",
+      "source": "project-core 207–228; snapshot/restore 409–422",
+      "status": "Implemented strict project/2, limited /1 migration, geometry/lens/text/cues and clocks",
+      "evidence": "C03 packet; C05 T01",
+      "limits": "Source version/content mismatch accepted; phase ambiguity, ID exhaustion, duplicate JSON keys, missing preferences; runtime restore neutral",
+      "debt": "AD01–04,11",
+      "reuse": "Behavioral reference and migration fixtures"
+    },
+    {
+      "id": "D01-03",
+      "domain": "Geometry",
+      "source": "radial-core 37–59; mandala-renderer 60–71",
+      "status": "Implemented six primitive families, cyclic/reflected instances, numeric edits, static SVG and sketch",
+      "evidence": "C04 T01/T05; C05 T02 G01–04/G10",
+      "limits": "Annulus hole SVG-only; coincident instances; fixed curves/opaque ground; offscreen geometry; no general hierarchy",
+      "debt": "AD05,06,14",
+      "reuse": "Candidate reuse math after tests; redesign contours"
+    },
+    {
+      "id": "D01-04",
+      "domain": "Image transform",
+      "source": "rreverie-lens 72–102; lens-raster 103–124",
+      "status": "Implemented inverse none/cyclic/dihedral mapping, independent centers/rotation/zoom, nearest/crop, RGBA pipeline",
+      "evidence": "C04 T03; C05 T02 G05–10; T05-native",
+      "limits": "Nearest only; vector/raster caps differ; no general effects graph/GPU; color accuracy unverified beyond fixtures",
+      "debt": "AD06,07",
+      "reuse": "Candidate reuse math/reference evaluator"
+    },
+    {
+      "id": "D01-05",
+      "domain": "Media ingestion",
+      "source": "rreverie-lens pngInfo/generation; controller 286–309",
+      "status": "Implemented local PNG and MP4/WebM adapter with offscreen decode/sample; synthetic chart",
+      "evidence": "Recovery B06 and historical A03 browser reports; code present",
+      "limits": "Actual WebM reported; MP4 not verified; no full media timeline/export; cancellation and memory bounds not certified",
+      "debt": "AD07,11,13",
+      "reuse": "Reference adapter lifecycle"
+    },
+    {
+      "id": "D01-06",
+      "domain": "Temporal evaluation",
+      "source": "temporal-core 125–138; controller pause/play/seek",
+      "status": "Implemented per-layer/lens clock create/evaluate/edit/wrap; diagnostic transport",
+      "evidence": "C05 T03 T01–03/T10; C04 T02",
+      "limits": "Past edit truncates events; no master synchronization; no full artistic animation",
+      "debt": "AD01,08,09",
+      "reuse": "Reference clock semantics"
+    },
+    {
+      "id": "D01-07",
+      "domain": "Literary reader",
+      "source": "segment-core 139–155; timed-reader-core 156–164; controller reader functions",
+      "status": "Implemented original text, ASCII words/phrases/sentences, plain/manual/timed pathways",
+      "evidence": "C04 T04; C05 T03 T03–06",
+      "limits": "Non-ASCII plain only; abbreviation heuristic; late callback expands duration; comprehension/comfort untested",
+      "debt": "AD02,08,09",
+      "reuse": "Retain source semantics; redesign segmentation"
+    },
+    {
+      "id": "D01-08",
+      "domain": "Composition",
+      "source": "composition-core 165–174; compSync/targets/compRender around 327",
+      "status": "Partial source-revision association and neutral fallback; one target per offset; independent text/visual cards",
+      "evidence": "C04 T02/T04; C05 T03 T04/T07–10",
+      "limits": "No integrated multi-track canvas/terminal policy; no general audio or event graph",
+      "debt": "AD02,09",
+      "reuse": "Reference cue resolver"
+    },
+    {
+      "id": "D01-09",
+      "domain": "Human authoring",
+      "source": "markup 1–36; controller 255–440; workspace-shell 441–443; preset-core 229–254",
+      "status": "Partial four workspaces, layer edits/reorder, static snapshots, five staged preset families",
+      "evidence": "Recovery C02; C06 heuristic; C05 T04",
+      "limits": "No demonstrated direct manipulation, undo/redo, continuous canvas or measured human acceptance",
+      "debt": "AD04,10,16",
+      "reuse": "Reference workflows, redesign UI"
+    },
+    {
+      "id": "D01-10",
+      "domain": "Agent authoring",
+      "source": "project-core/preset-core; external C03 packet and scripts",
+      "status": "Partial raw JSON and detached candidate primitives; external smoke harness",
+      "evidence": "C03 packet; C05 AU01–06",
+      "limits": "No public bounded operation API, shared transaction, revision checks or independent agent acceptance",
+      "debt": "AD10,16",
+      "reuse": "Reference validation; new operation layer"
+    },
+    {
+      "id": "D01-11",
+      "domain": "Asset/export",
+      "source": "controller 383/389/409–422; MandalaSVG/LensRaster",
+      "status": "Partial SVG/static PNG export, metadata-only resource references",
+      "evidence": "C04 T05; C05 T05 native; separate package study",
+      "limits": "No native digest/resolver/archive; AP10 consumer fidelity open; package study not app functionality",
+      "debt": "AD05,07,11,12",
+      "reuse": "Retain export semantics; new asset contract"
+    },
+    {
+      "id": "D01-12",
+      "domain": "Restrictions and host",
+      "source": "controller 290–342/368; rreverie-core 175–206",
+      "status": "Implemented static/neutral policy, diagnostic clocks, stop and hidden-page handling; host only simulated",
+      "evidence": "Recovery B07; C04 T06 mock",
+      "limits": "No safety certification, real host, GPU isolation, measured timing, game authority proof; HB1/HB2 proposed",
+      "debt": "AD13,16",
+      "reuse": "Retain conservative defaults; HB0 candidate"
+    },
+    {
+      "id": "D01-13",
+      "domain": "Verification",
+      "source": "external prototype tests and evidence C01–C05",
+      "status": "Recorded selected regression and core characterization; not full CI",
+      "evidence": "Recovery; C05 results; C03 packet",
+      "limits": "Historical reports not fresh runs; original E01–E06 acceptance open; no independent rerun in D01",
+      "debt": "AD16",
+      "reuse": "Reproduction inputs, not release acceptance"
+    },
+    {
+      "id": "D01-14",
+      "domain": "Preservation",
+      "source": "recovery ledger; C03–C06 evidence and current status",
+      "status": "Partial text evidence preserved and remote verified; binary gaps documented",
+      "evidence": "Recovery and C05/C06 closure",
+      "limits": "Missing screenshots/media/test logs; CR01 and owner/agent gates open; previous status sections historical",
+      "debt": "AD16",
+      "reuse": "Evidence inventory with explicit gaps"
+    }
+  ],
+  "scope": "Static source extraction and documentary crosswalk; no new browser/core suite execution or independent acceptance."
+}
