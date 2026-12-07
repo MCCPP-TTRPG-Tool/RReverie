@@ -1,0 +1,9 @@
+# D06 — Handoff and exploratory campaign closure
+2026-12-06 | CONDITIONAL FINISH. [Codex design-review commission](../../../docs/CODEX_HANDOFF.md) is the dispatch entry point; [Pre-SPEC 0.1](../../../docs/PRE_SPEC.md) is the technical starting document. All eleven source blobs in [D05 manifest](../D05/source-manifest.json) were fetched again and matched; this verifies identity, not experimental results. Actual design review not executed, Codex not invoked, owner approval and implementation authority not implied. D06 is a prepared handoff, not independent acceptance.
+
+## Final inventory
+A 8/8 initial application, B 9/9 initial interface, C 6/6 conditional practical evaluation, D 6/6 documentary handoff = 29/29 preparation milestones (100%). Research T01–T32 conditionally closed, original E01–E06 0/6 full formal acceptance and S01–S14 0/14 full formal acceptance; selected partial executable and mock evidence retained. No production readiness percentage implied.
+D01 inventory (13 scripts/14 domains), D02 crosswalk (32 studies/6 experiments/14 scenarios), D03 capability register (20), D04 candidate requirements (20), D05 pre-SPEC and manifest, D06 commission. C05 debt register (16), C06 review, C03/C04 and recovery ledger are linked by pre-SPEC/commission.
+
+## Outstanding
+CR01; independent agent and owner acceptance; AP10 consumer fidelity; missing historical binary/log evidence; actual MP4 and Windows launch; final composite/accessibility review; real host isolation, physical timing/performance, rights/license and production decisions. No new experiment execution or external source audit. Application reference unchanged at blob b383564161d01bb4cc489e9e5649f86a0f45932b. Main and other projects not modified by D06. No automatic next milestone. Owner dispatches design review when desired; separate approval before implementation.
