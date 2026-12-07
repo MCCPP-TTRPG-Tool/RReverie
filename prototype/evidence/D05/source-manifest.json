@@ -1,0 +1,24 @@
+{
+  "schema": "study.pre-spec-source-manifest/1",
+  "status": "provisional",
+  "branch": "prototype/exploratory",
+  "applicationCommit": "4eacc756899a6b8795e086495609acc6eb8fb000",
+  "sourceBlobs": {
+    "prototype/index.html": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+    "prototype/evidence/D01/inventory.json": "50f18a61f6f8c68f4efb930d07522b07181d22c1",
+    "prototype/evidence/D02/crosswalk.json": "9ff2c4bf7558cee373adc040ead90317685e25da",
+    "prototype/evidence/D03/capabilities.json": "b568cdaf7d6bb9d8fa6171c8a361438e64b5ab37",
+    "prototype/evidence/D04/requirements.json": "65d2f5b64ca88afd13cf7b9641f38cf48fdc0188",
+    "prototype/evidence/C05/README.md": "c9c38ddd83fb2a37e0cda8c822b67c0f5bafea4c",
+    "prototype/evidence/C06/README.md": "7c9d2762c1f4830f5050b254b359b66928aea652",
+    "experiments/SPECIFICATION.md": "744426a975239a24bac697d96f3b10c9a464e933",
+    "experiments/TRACEABILITY.md": "45dfb5adcddb5aecc7421648f8927df8d9e08fa4",
+    "research/IMPLEMENTATION_HANDOFF.md": "07af43e230e8d60a3c83262cb1a373e17ab869be",
+    "research/FINAL_REVIEW.md": "32c37a2eb719f9bd5d9b5be38087f76f0ec2fab2"
+  },
+  "formalAcceptance": {
+    "experiments": "0/6",
+    "scenarios": "0/14"
+  },
+  "scope": "Documentary synthesis, no new execution or approval."
+}
