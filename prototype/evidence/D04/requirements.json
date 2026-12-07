@@ -1,0 +1,207 @@
+{
+  "schema": "study.architectural-requirements/1",
+  "status": "candidate",
+  "requirements": [
+    {
+      "id": "AR01",
+      "tier": "Core",
+      "capability": "CP05",
+      "debt": "AD01,AD03",
+      "original": "G02; AU01–08",
+      "contract": "Document identity, schema version and monotonically advancing authored revision distinct; canonical phase authority; stable IDs, explicit units/defaults and deterministic ordering; refuse ambiguous duplicate keys and invalid/exhausted allocations.",
+      "oracle": "Reorder A/B/C preserves phase/identity; G02 phase tuples; stale revision rejected, malformed or duplicate-key data refused without mutation.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR02",
+      "tier": "Core",
+      "capability": "CP05,CP03",
+      "debt": "AD02–04",
+      "original": "TF01–03,TF07–08",
+      "contract": "Preserve original source bytes or lossless documented representation, content version and explicit offset convention; source-changing edits require new version and explicit cue reanchor/mismatch.",
+      "oracle": "TF01 exact 697 bytes/120 words; TF02 malformed bytes/surrogate refusal, original source recoverable; same revision changed source refused.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR03",
+      "tier": "Core",
+      "capability": "CP05,CP19",
+      "debt": "AD04",
+      "original": "AU01–08; HF11",
+      "contract": "Separate authored document, workspace preferences, transient evaluator state and player/host policy; save/reopen cannot activate playback; explicit migration and unsupported-version refusal/read-only mode.",
+      "oracle": "Project/2 migration retains IDs/source; reopen neutral/paused; persisted player restrictions take precedence; no history or stale handles restored as authored data.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR04",
+      "tier": "Core",
+      "capability": "CP06",
+      "debt": "AD10,AD16",
+      "original": "G02; AU01–08",
+      "contract": "Expose bounded typed queries and operations with scope, base revision, structured diagnostics and atomic validate/preview/commit; human GUI and agent use equivalent semantics; no arbitrary scripts.",
+      "oracle": "AU reference B phase18/.6 preview at t2, A12, discard B22/.4; commit new r1, stale r0 rejected; invalid count + valid opacity changes neither; detached rendering.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR05",
+      "tier": "Core",
+      "capability": "CP06",
+      "debt": "AD10",
+      "original": "AU01–08; G02",
+      "contract": "Undo/redo restore authored content through new revision; group one gesture into one semantic edit; history bounded; external exports and runtime side effects not silently reversed.",
+      "oracle": "Undo creates new revision with prior authored content; redo/divergent history explicit; preview cancel unchanged; same GUI and agent result independently checked.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR06",
+      "tier": "Core",
+      "capability": "CP01",
+      "debt": "AD05–06",
+      "original": "G01–03",
+      "contract": "Geometry evaluator supports explicit motif definition/occurrence IDs, complete contours, layer order, coordinate mapping and C_n/D_n transforms; independent editable phases; output clipping and tessellation declared.",
+      "oracle": "G01 asymmetric triangle and 600/1200 wide/tall, rotation/reflection counts and determinant, inverse membership, boundary tolerance; G02 annulus .2 included/.4 excluded; rosette e=0 circle.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR07",
+      "tier": "Core",
+      "capability": "CP02,CP07",
+      "debt": "AD06–07",
+      "original": "L01,L03; G03",
+      "contract": "Inverse sampling separates output coordinates, source rotation/center/scale, crop and color/alpha contract. Supported operators have explicit order; capability and bounds checked before allocation; distinguish bypass from no-symmetry.",
+      "oracle": "L01 D6 UV .734923155,.328989928 and texel587,131; half-open crop; L03 red over blue (.5,0,.25,.75) vs reverse; exact alpha-zero behavior; declared filter footprint.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR08",
+      "tier": "Core/staged",
+      "capability": "CP02,CP07",
+      "debt": "AD07,AD11,AD13",
+      "original": "L02,M01",
+      "contract": "Source provider exposes source identity/version, dimensions, color/alpha, readiness, timestamp interval/timebase, generation and ownership; reject stale/invalid/unsupported results; still and actual local video remain distinct capability claims.",
+      "oracle": "L02 A/B/C [0,40)/[40,100)/[100,150) ms selection and end; late replacement/cancel release; M01 actual authorized 48-frame fixture or inspected VFR with declared seek precision.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR09",
+      "tier": "Core",
+      "capability": "CP04",
+      "debt": "AD01,AD08",
+      "original": "G02; TF03–04; AF05",
+      "contract": "Keep independent reader, procedural, media and host clocks. Explicit pause/resume/seek/rate semantics; edits preserve unrelated future events unless explicit truncate policy; no hidden global master clock.",
+      "oracle": "G02 t2 (12,22,19), t5 (30,22,25), t7 (42,14,29); rate edit B gives8 at t8; TF04 delayed callbacks preserve dwell; explicit discontinuity and no stale commits.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR10",
+      "tier": "Core",
+      "capability": "CP03",
+      "debt": "AD02,AD08,AD09",
+      "original": "TF01–04,TF06–09",
+      "contract": "Ordinary semantic full-text and manual reader independent of graphics; paced word/phrase derived from source, explicit segmentation profile/locale/version and coverage; unsupported segmentation falls back truthfully.",
+      "oracle": "TF01 word61 appears at15s at240 WPM; pause15.125, back to41 then42, preserve anchor; TF02 LF01–16 as applicable, 320px/200% layout; actual exposure distinct from logical coverage.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR11",
+      "tier": "Core",
+      "capability": "CP07",
+      "debt": "AD11–12",
+      "original": "M01; AU01–08; HF06",
+      "contract": "Logical asset ID distinct from content digest/version and storage hint; verified local resolution only; missing/mismatch explicit; no silent reassociation; approval independent of hash.",
+      "oracle": "Relocate directory, reject same-size changed bytes (new oracle), preserve missing cue neutral, authorized replacement explicit, actual decoder and consumer checks; AP10 remains open.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR12",
+      "tier": "Core",
+      "capability": "CP07",
+      "debt": "AD05,AD07,AD12",
+      "original": "G03,M01; AU01–08",
+      "contract": "Export scope, renderer revision, parameters, dimensions/viewBox, color/alpha, source/derivative hashes and completeness explicit; SVG supported subset only; native recipe distinct from derivative.",
+      "oracle": "G03 reopen supported SVG with correct topology/order/clip; export failure incomplete; M01 sequence only if selected; no arbitrary executable SVG or unverified consumer claim.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR13",
+      "tier": "Conditional",
+      "capability": "CP08,CP11",
+      "debt": "AD09,AD14",
+      "original": "TF05–06; CF01–04,CF07; L03",
+      "contract": "Optional small layered/cue compositor uses declared source-position, time or event trigger, independent text/visual controls, half-open intervals, state vs one-shot event semantics and terminal policy.",
+      "oracle": "TF05 source spans [0,17),[18,36),[37,53); CF04 A/B/rest/A at 0/2/5/6, seek6.5 no old knock, end8; stop3; compare plain/still/offline rival.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR14",
+      "tier": "Reference only",
+      "capability": "CP09",
+      "debt": "AD08–09",
+      "original": "AF01–06",
+      "contract": "One bounded typed scalar/event control evaluator, known/recorded controls first; explicit unit, availability time, range, interpolation/causal hold, stale/fallback and stop precedence. Actual audio analysis conditional.",
+      "oracle": "AF02 12000/48000=11025/44100=.25s, events .2/.5/.9; AF04 .75 interpolation vs .5 hold; AF05 schedules 10 steps terminal .6321205588; overload cap3 .2591817793 pending700ms.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR15",
+      "tier": "Reference only",
+      "capability": "CP10",
+      "debt": "AD08,AD14",
+      "original": "H01–03",
+      "contract": "One bounded history channel with distinct read/write state, atomic swap, fixed-step reset/replay, explicit unsupported seek and overload refusal; no in-place alias or unassessed live display.",
+      "oracle": "H01 decay .5,.25,.125 and 1/1024 at10; marker shift (3,5) to(5,5); injected failed write unchanged; H02 schedules/remainder/stop; H03 authored echo rival.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR16",
+      "tier": "Conditional",
+      "capability": "CP14,CP15",
+      "debt": "AD12,AD15",
+      "original": "M01; AU01–08",
+      "contract": "Offline export/portable directory first; archive optional staged admission with limits, safe paths and verified manifests; no central library dependency; actual format/license before encode.",
+      "oracle": "M01 exactly frame-0000..0047 at k/24 if commissioned; incomplete failures explicit; AP02/AP04–09 rerun, same-size tampering and staged extraction tests; AP10 actual import.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR17",
+      "tier": "Conditional",
+      "capability": "CP16",
+      "debt": "AD13",
+      "original": "CF05–06; HF01–12",
+      "contract": "HB0 file delivery first. HB1 only scoped authorized presentation requests, HB2 only separately approved scene lease/copy. Host owns world, status, loading, input, cancellation, final selection; no raw world access.",
+      "oracle": "HF10 exact ten-tick counter [1,1,3,2,3,3,3,6,4,5]; HF09 hidden pair same permitted output; HF01 load .4/2/7 stop wins; real host proof separate.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR18",
+      "tier": "Cross-cutting",
+      "capability": "CP19,CP20",
+      "debt": "AD13,AD16",
+      "original": "HF04–08,HF11–12; TF06–07; H02; L02",
+      "contract": "User off/static/neutral and host stop/revoke outrank authored effects. Enforce scoped generation, bounded work, ownership/lease lifecycle and neutral/plain fallback; review state invalidated by output changes.",
+      "oracle": "HF05 late g1/g2 rejected; HF07 cap3 retain3/4/5, consume5 drop2 skip2; HF08 borrowed never destroyed; stop while full; actual composite/accessibility and physical latency separate.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR19",
+      "tier": "Cross-cutting",
+      "capability": "CP19,CP20",
+      "debt": "AD16",
+      "original": "T29 common; G03; TF09; HF11",
+      "contract": "Evidence is per fixture and scope: pin inputs, implementation, commands/environment, expected/actual, result, trace and artifact hashes; report unsupported/not-run/inconclusive; rights and owner/independent acceptance separate.",
+      "oracle": "Reproduce selected exact criteria with independent runner; no full PASS from partial or mock; no clinical/efficacy claim; no import/distribution without relevant clearance.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    },
+    {
+      "id": "AR20",
+      "tier": "Deferred/excluded",
+      "capability": "CP12,CP13,CP17,CP18,CP20",
+      "debt": "AD14–15",
+      "original": "H03; AF06; G03; T30 rivals",
+      "contract": "Do not mandate general graph, expanded field/geometry suite, live audio capture, universal schema or GPU/native/Wasm. Reopen only with measured representation/cost bottleneck and authorized scope. Reject arbitrary executable presets, compulsory effects and unauthorized access.",
+      "oracle": "Compare same fixture with simpler rival and report setup, dependencies, repeated rules, resources and actual utility; preserve negative result and explicit defer.",
+      "acceptance": "NOT RUN AS REQUIREMENT"
+    }
+  ],
+  "scope": "Fixture-group traceability; original exact T29 criteria retained, not per-ID audit."
+}
