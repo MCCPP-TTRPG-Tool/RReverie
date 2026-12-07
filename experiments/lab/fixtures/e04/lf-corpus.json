@@ -1,0 +1,320 @@
+{
+  "corpusVersion": 1,
+  "commission": "E04 TF02",
+  "source": "research/studies/T15-text-segmentation-layout/README.md section 7, with T29 SPEC section 5 refinements",
+  "encoding": "UTF-8 unless a variant explicitly records utf16UnitsHex",
+  "construction": "experiments/lab/fixtures/e04/build-lf-corpus.mjs (explicit code points / byte arrays; no editor normalization)",
+  "entries": [
+    {
+      "id": "LF01",
+      "purpose": "UTF-8 byte / UTF-16 / scalar / EGC oracle; reject invalid slices",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 10,
+          "sha256": "28ef4038bc9dcbf1579e1078c854ddd18042b3421f2a3f01a5f6c323af9d5654",
+          "hex": "412065cc81f09f998221",
+          "utf16Units": 7,
+          "scalars": 6,
+          "egcs": 5,
+          "byteRanges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "note": "A | space | e+combining acute | emoji | !"
+        }
+      ]
+    },
+    {
+      "id": "LF02",
+      "purpose": "Precomposed vs decomposed source; preserve both exact encodings",
+      "variants": [
+        {
+          "name": "precomposed",
+          "bytes": 5,
+          "sha256": "850f7dc43910ff890f8879c0ed26fe697c93a067ad93a7d50f466a7028a9bf4e",
+          "hex": "636166c3a9",
+          "note": "cafe + U+00E9"
+        },
+        {
+          "name": "decomposed",
+          "bytes": 6,
+          "sha256": "81ef060bcd98adc7824eb5c1ada83c32491b16018e11e79f00ab9d09e04b015a",
+          "hex": "63616665cc81",
+          "note": "cafe + e + U+0301"
+        }
+      ]
+    },
+    {
+      "id": "LF03",
+      "purpose": "Abbreviation and decimal policy; authored sentence boundaries",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 41,
+          "sha256": "2db8423cf1e73f32c82db3fcf2e72f95db7e563420aa7cc1cb258fca0d8a115f",
+          "hex": "2244722e2053656e206172726976656420617420332e313420702e6d2e204865207761697465642e22",
+          "authoredSentences": 2
+        }
+      ]
+    },
+    {
+      "id": "LF04",
+      "purpose": "Contraction and hyphen remain recoverable; explicit count policy",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 37,
+          "sha256": "68cdddb43142798846ec2275e837aaff2940c0acf87f8deccba153e42400605b",
+          "hex": "22446f6e27742072652d656e74657220746865206e6f7274682d6561737420676174652e22",
+          "countedWords": 5
+        }
+      ]
+    },
+    {
+      "id": "LF05",
+      "purpose": "Exact CRLF preservation; dash join and zero-word break; 3 counted words",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 25,
+          "sha256": "87e5894902a7d2a4434208c7f6cba0934c04796f97d10de4b552cce09fc960e8",
+          "hex": "e2809420436f6d6520696e736964652e0d0a0d0a576169742e",
+          "countedWords": 3,
+          "crlf": true
+        }
+      ]
+    },
+    {
+      "id": "LF06",
+      "purpose": "Literal text safe in plain mode; no sentinel collision or markup interpretation",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 31,
+          "sha256": "280c6ff3062aab8e21d62a488f0e694915663524ade1d0e536d02ea8d2603ded",
+          "hex": "c2b6205f5f5f50425f5f5f203c623e7261696e3c2f623e2026207761746572",
+          "literalMarkup": true
+        }
+      ]
+    },
+    {
+      "id": "LF07",
+      "purpose": "Ellipsis, curly quotes, punctuation attachment; timing separated",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 46,
+          "sha256": "b45ae704e9df73a041c8e1a2e3b615172bce90d50f3390d3b2dcea9560dd5b0a",
+          "hex": "546865206c616e7465726e206275726e6564e280a620e280984e6f74207965742ce280992073686520736169642e"
+        }
+      ]
+    },
+    {
+      "id": "LF08",
+      "purpose": "Protected structured tokens; URL never automatically fetched",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 53,
+          "sha256": "c4e936ed994d0c922296709fea04bfdeb24d6566330774905ed4562fdefd73d3",
+          "hex": "323032362d31322d30342030383a333020312c3230302e35302068747470733a2f2f6578616d706c652e696e76616c69642f612d62",
+          "containsUrl": true
+        }
+      ]
+    },
+    {
+      "id": "LF09",
+      "purpose": "Japanese/Thai no-space segmentation; valid source, locale probe, plain fallback",
+      "variants": [
+        {
+          "name": "japanese",
+          "bytes": 36,
+          "sha256": "5e66180de24b4f88522a6fa418aeba14888b1640c16aaa4bb1222bdf3da6b497",
+          "hex": "e99ba8e3818ce9998de3828be38082e59f8ee99680e38292e99689e38281e3828be38082"
+        },
+        {
+          "name": "thai",
+          "bytes": 24,
+          "sha256": "4d431e62db961058faa52eccdce84a2f9b810f5fb775dc949214e69cf698d48f",
+          "hex": "e0b89de0b899e0b895e0b881e0b981e0b8a5e0b989e0b8a7"
+        }
+      ]
+    },
+    {
+      "id": "LF10",
+      "purpose": "Mixed script/direction; preserve logical sequence, no manual reversal",
+      "variants": [
+        {
+          "name": "mixed",
+          "bytes": 25,
+          "sha256": "91518e8badc928d49669b6b5d8f7ab4b167c36180bda6f521af3c1c37e9bd8ae",
+          "hex": "e99ba820e28094204761746520313220e2809420706c756965"
+        },
+        {
+          "name": "arabic",
+          "bytes": 14,
+          "sha256": "0572439767f871d449053e35e0b73c18220eca4ee0762ded70aec7ebf11b7dfa",
+          "hex": "d8a8d8a7d8a82047617465203132"
+        },
+        {
+          "name": "hebrew",
+          "bytes": 14,
+          "sha256": "2ad9b3573e2916d749c328129e7c44caf861a3e616b348df015b0b9f00cfd40d",
+          "hex": "d7a9d7a2d7a82047617465203132"
+        },
+        {
+          "name": "bidi",
+          "bytes": 36,
+          "sha256": "9db4c5d137b2b66f5a9a61f5db5f306123b3b6ae79df2b6a3e15e909635b3608",
+          "hex": "4761746520313220e2809420d8a8d8a7d8a820e2809420d7a9d79cd795d79d2028333429"
+        }
+      ]
+    },
+    {
+      "id": "LF11",
+      "purpose": "Ligatures, contextual joining, Indic conjunct; intact shaping or disable focal highlight",
+      "variants": [
+        {
+          "name": "office",
+          "bytes": 15,
+          "sha256": "b2d3bc5031bafe14996a0a8f8e7f43785bc74250f4f7cc524aa0f5cb35524c92",
+          "hex": "6f666669636520616666696e697479"
+        },
+        {
+          "name": "arabic",
+          "bytes": 8,
+          "sha256": "bda1fa48345336618741fd2c4bc02809eb099c49a9b02fb5056401ab6d4dc3e6",
+          "hex": "d8b3d984d8a7d985"
+        },
+        {
+          "name": "indic",
+          "bytes": 9,
+          "sha256": "41b768b5f80ca068450de6968fffe27002fd5c10851c78b8ea53e6b0f8f7a6d1",
+          "hex": "e0a495e0a58de0a4b7"
+        }
+      ]
+    },
+    {
+      "id": "LF12",
+      "purpose": "Emoji ZWJ, regional indicator and variation selector; EGCs intact",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 27,
+          "sha256": "c738250e19c85c89d4d2299e809830e00fbaf173ce0332865503cf16a79523fb",
+          "hex": "f09f91a9e2808df09f94a720f09f87aff09f87b520e29c8cefb88f",
+          "egcs": 5
+        }
+      ]
+    },
+    {
+      "id": "LF13",
+      "purpose": "Leading/trailing whitespace, tab, NBSP and empty lines preserved; no false count",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 10,
+          "sha256": "93011bac2adab08ba86c9f9d185030839ae01856aa406aee19c86b401f732b17",
+          "hex": "2020410942c2a0430a0a",
+          "countedWords": 3
+        }
+      ]
+    },
+    {
+      "id": "LF14",
+      "purpose": "Long word and long URL; no clipping/truncation, source unchanged",
+      "variants": [
+        {
+          "name": "longWord",
+          "bytes": 80,
+          "sha256": "0f45e858fbc4176cdf4e411f88281edefc390ae5afe7df0f44cd9297f0a64580",
+          "hex": "6161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161"
+        },
+        {
+          "name": "longUrl",
+          "bytes": 104,
+          "sha256": "d7df4900ebc1b165e1cc3e3a9cede5407a76168241d536c5e92b914052d24a7e",
+          "hex": "68747470733a2f2f6578616d706c652e696e76616c69642f6161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161"
+        }
+      ]
+    },
+    {
+      "id": "LF15",
+      "purpose": "Empty, whitespace-only, malformed UTF-8 and unpaired surrogate refusal",
+      "variants": [
+        {
+          "name": "empty",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "hex": ""
+        },
+        {
+          "name": "whitespace",
+          "bytes": 3,
+          "sha256": "7d7713ab8ff9ccbfe07f962d3a015e11231859724c83788c38341f4c216cd5c2",
+          "hex": "20090a"
+        },
+        {
+          "name": "malformed",
+          "bytes": 2,
+          "sha256": "eddf68639913a3cb8331cdfe7f87559e0beccf2c289c0d90ac4d89b3204004f8",
+          "hex": "c328",
+          "malformed": true
+        },
+        {
+          "name": "unpairedSurrogate",
+          "utf16UnitsHex": "d800",
+          "malformed": true,
+          "note": "unpaired UTF-16 high surrogate; rejected at the adapter boundary"
+        }
+      ]
+    },
+    {
+      "id": "LF16",
+      "purpose": "Structured derivative; plain mode shows literal; unsupported importer explicit",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 19,
+          "sha256": "cedf428c227e7b784d5c57fe2041392b43b0bcbbd43cd1e03c943b491ae6635f",
+          "hex": "41203c693e736d616c6c3c2f693e206375702e",
+          "literalMarkup": true,
+          "structuredImport": "DEFERRED"
+        }
+      ]
+    },
+    {
+      "id": "BOM01",
+      "purpose": "BOM preserved as source bytes, not counted as a word",
+      "variants": [
+        {
+          "name": "default",
+          "bytes": 4,
+          "sha256": "4d91bc408f19af2e9483a216ae71673e0ee456ece7a12998dd207e504f4f19a6",
+          "hex": "efbbbf41",
+          "countedWords": 1,
+          "hasBom": true
+        }
+      ]
+    }
+  ]
+}

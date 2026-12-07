@@ -62,6 +62,20 @@ export const MANDATORY_CASES = {
     'G03C-attribute-escaping', 'G03C-forbidden-marker-case',
     'G03C-restricted-vocabulary', 'G03C-presentation-policy',
   ],
+  e04: [
+    'E04-fixture-identity',
+    'TF01-source-fidelity', 'TF01-segmentation', 'TF01-timing-table',
+    'TF01-holds-and-throughput', 'TF01-weighted-timing',
+    'TF02-micro-corpus', 'TF02-boundary-refusal', 'TF02-bom-and-malformed', 'TF02-locale-fallback',
+    'TF03-pause-position', 'TF03-navigation-and-rate', 'TF03-mode-anchor',
+    'TF03-end-and-coverage', 'TF03-bookmark-revision',
+    'TF04-fake-clock', 'TF04-delayed-callback', 'TF04-jitter-and-render-step', 'TF04-stale-generation',
+    'TF05-cue-state', 'TF05-narrative',
+    'TF06-policy',
+    'TF07-input-validation', 'TF07-pending-callback', 'TF07-host-stop',
+    'TF08-save-reload', 'TF08-logical-equivalence',
+    'TF09-deferred-accounting',
+  ],
 };
 
 const SUITE_FILES = {
@@ -70,6 +84,7 @@ const SUITE_FILES = {
   mutations: 'tests/mutations.test.mjs',
   g03: 'tests/g03.test.mjs',
   g03c: 'tests/g03c.test.mjs',
+  e04: 'tests/e04.test.mjs',
 };
 
 function listFiles(dir, base = dir, acc = []) {
