@@ -14,6 +14,8 @@ function fail(field, message) { throw new TextSourceError(field, message); }
 
 const MODES = ['word', 'phrase3', 'sentence'];
 const MAX_EVENTS = 10000;
+const TERMINAL_RESERVE = 16;
+const TERMINAL_EVENTS = ['host-stop', 'cancel', 'complete', 'error', 'seek-end', 'explicit-end'];
 
 
 function validateRecord(record, source, state) {
@@ -69,6 +71,7 @@ export class TimedReader {
     this.events = [];
     this.eventSequence = 0;
     this.traceTruncation = null;
+    this.terminalTruncation = null;
     this.completedDwells = 0;
     this.interruptedDwells = 0;
     this.activeDwell = null;
@@ -89,11 +92,19 @@ export class TimedReader {
   _record(type, data = {}) {
     const seq = ++this.eventSequence;
     const event = { seq, type, at: this.clock.nowSeconds(), generation: this.generation, ...data };
-    const mandatory = ['host-stop', 'cancel', 'complete', 'error'].includes(type);
+    const mandatory = TERMINAL_EVENTS.includes(type);
     if (this.events.length < MAX_EVENTS || mandatory) {
-      if (mandatory && this.events.length >= MAX_EVENTS + 17) {
-        const oldestMandatory = this.events.findIndex((e, i) => i >= MAX_EVENTS && e.type !== 'trace-truncated');
-        if (oldestMandatory >= 0) this.events.splice(oldestMandatory, 1);
+      if (mandatory && this.events.length >= MAX_EVENTS) {
+        const reserved = this.events.slice(MAX_EVENTS).filter((e) => TERMINAL_EVENTS.includes(e.type));
+        if (reserved.length >= TERMINAL_RESERVE) {
+          const oldest = this.events.findIndex((e, i) => i >= MAX_EVENTS && TERMINAL_EVENTS.includes(e.type));
+          const [evicted] = this.events.splice(oldest, 1);
+          if (!this.terminalTruncation) {
+            this.terminalTruncation = { firstSeq: evicted.seq, lastSeq: evicted.seq, firstAt: evicted.at, lastAt: evicted.at, count: 0 };
+            this.events.push({ type: 'terminal-truncated', at: this.clock.nowSeconds(), interval: this.terminalTruncation });
+          }
+          Object.assign(this.terminalTruncation, { lastSeq: evicted.seq, lastAt: evicted.at, count: this.terminalTruncation.count + 1 });
+        }
       }
       this.events.push(event);
     } else {
@@ -339,8 +350,11 @@ export class TimedReader {
     const nextUnits = buildUnits(this.source, mode);
     this.mode = mode;
     this.units = nextUnits;
-    const nextIndex = findUnitForByte(this.units, anchor, this.source.byteLength);
-    const replay = nextIndex < this.units.length && this.units[nextIndex].displayStartByte < anchor;
+    // Natural completion denotes the end of the sequence, not the start of
+    // the last old unit; preserve that position across regrouping.
+    const nextIndex = previousStatus === 'completed' && !this.endedBySeek
+      ? this.units.length - 1 : findUnitForByte(this.units, anchor, this.source.byteLength);
+    const replay = previousStatus !== 'completed' && nextIndex < this.units.length && this.units[nextIndex].displayStartByte < anchor;
     this._record('mode-change', { from: oldMode, to: mode, anchorByte: anchor, oldIndex, newIndex: nextIndex, replayContaining: replay });
     if (previousStatus === 'cancelled' && nextIndex === this.units.length) {
       this.currentIndex = nextIndex;
@@ -448,8 +462,9 @@ export class TimedReader {
       coveredWords: this.covered.size,
       completedDwells: this.completedDwells,
       interruptedDwells: this.interruptedDwells,
-      traceComplete: this.traceTruncation === null,
+      traceComplete: this.traceTruncation === null && this.terminalTruncation === null,
       traceTruncation: this.traceTruncation ? { ...this.traceTruncation } : null,
+      terminalTruncation: this.terminalTruncation ? { ...this.terminalTruncation } : null,
       hostTerminated: this.hostTerminated,
       totalWords: this.totalWords,
       coverageComplete: this.covered.size === this.totalWords,

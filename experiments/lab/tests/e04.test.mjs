@@ -151,6 +151,68 @@ test('R1 primary logical observations', () => {
   }});
 });
 
+test('R1-C01 completed mode transitions round-trip', () => {
+  const source = abcSource();
+  const results = [];
+  for (const from of ['word', 'phrase3', 'sentence']) {
+    for (const to of ['word', 'phrase3', 'sentence']) {
+      if (from === to) continue;
+      const reader = new TimedReader({ source, mode: from });
+      reader.start(); reader.advanceTo(.75);
+      const before = reader.saveState();
+      const presented = reader.events.filter((e) => e.type === 'present' || e.type === 'explicit-present').length;
+      reader.setMode(to);
+      const saved = reader.saveState();
+      const restored = TimedReader.restoreState(saved, { source });
+      assert.equal(saved.status, 'completed'); assert.equal(saved.sequenceComplete, true); assert.equal(saved.endedBySeek, false);
+      assert.equal(saved.currentIndex, reader.units.length - 1);
+      assert.equal(saved.anchorByte, reader.units.at(-1).displayStartByte);
+      assert.deepEqual(saved.coveredWordIndices, before.coveredWordIndices);
+      assert.equal(saved.completedDwells, before.completedDwells);
+      assert.equal(saved.sourceId, before.sourceId); assert.equal(saved.sourceRevision, before.sourceRevision); assert.equal(saved.sourceSha256, before.sourceSha256);
+      assert.equal(reader.events.filter((e) => e.type === 'present' || e.type === 'explicit-present').length, presented);
+      assert.equal(reader.events.at(-1).replayContaining, false);
+      assert.equal(restored.snapshot().currentIndex, saved.currentIndex);
+      assert.equal(restored.snapshot().completedDwells, before.completedDwells);
+      assert.equal(restored.snapshot().endedBySeek, false);
+      const seek = new TimedReader({ source, mode: from }); seek.start(); seek.seekToEnd();
+      const seekBefore = seek.saveState(); seek.setMode(to);
+      const seekSaved = seek.saveState();
+      const seekRestored = TimedReader.restoreState(seekSaved, { source });
+      assert.equal(seekSaved.endedBySeek, true); assert.equal(seekSaved.currentIndex, seek.units.length);
+      assert.deepEqual(seekSaved.coveredWordIndices, seekBefore.coveredWordIndices);
+      assert.equal(seekSaved.completedDwells, seekBefore.completedDwells);
+      assert.equal(seekRestored.snapshot().endedBySeek, true);
+      results.push({from, to, natural:{index:saved.currentIndex, anchor:saved.anchorByte, coverage:saved.coveredWordIndices, dwells:saved.completedDwells}, seek:{index:seekSaved.currentIndex, anchor:seekSaved.anchorByte, coverage:seekSaved.coveredWordIndices}});
+    }
+  }
+  harness.record({caseId:'R1-C01', result:'PASS', actual:{sourceId:source.id, sourceRevision:source.revision, sourceSha256:source.sha256, transitions:results}});
+});
+
+test('R1-C02 terminal reserve and eviction accounting', () => {
+  const source = abcSource();
+  const reader = new TimedReader({ source });
+  for (let i = 0; i < 9999; i++) reader._record('ordinary');
+  for (let i = 0; i < 20; i++) reader.hostStop(`stop-${i}`);
+  const snapshot = reader.snapshot();
+  const retained = reader.events.filter((e) => e.type === 'host-stop');
+  assert.equal(retained.length, 16); assert.equal(retained[0].reason, 'stop-4');
+  assert.equal(snapshot.traceComplete, false); assert.equal(snapshot.traceTruncation, null);
+  assert.deepEqual(snapshot.terminalTruncation, {firstSeq:10001,lastSeq:10004,firstAt:0,lastAt:0,count:4});
+  assert.equal(reader.events.filter((e) => e.type === 'terminal-truncated').length, 1);
+  assert.ok(reader.events.length <= 10018);
+  const terminal = [];
+  for (const method of ['seek-end', 'explicit-end']) {
+    const r = new TimedReader({source, mode:'phrase3'}); r.start();
+    while (r.events.length < 10000) r._record('ordinary');
+    if (method === 'seek-end') r.seekToEnd(); else r.stepForward();
+    assert.ok(r.events.some((e) => e.type === method));
+    assert.equal(r.snapshot().endedBySeek, true);
+    terminal.push({method, event:r.events.find((e) => e.type === method), snapshot:r.snapshot()});
+  }
+  harness.record({caseId:'R1-C02', result:'PASS', actual:{evicted:snapshot.terminalTruncation, retained:retained.map((e) => e.reason), terminal}});
+});
+
 // ---------------------------------------------------------------- fixture identity
 test('E04 fixture identity', async (t) => {
   await t.test('E04-fixture-identity', () => {

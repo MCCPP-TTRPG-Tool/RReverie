@@ -91,3 +91,5 @@ Do not treat a working direction as a ratified architecture. Update this file af
 ## E04 R1 reference remediation
 
 The owner-authorized E04 independent-review remediation and its reference verification are recorded in [the R1 register](experiments/lab/REMEDIATION_E04_R1.md). Three six-suite wrapper runs pass with deterministic traces; independent acceptance remains pending. This does not close CR01 or establish actual UI/accessibility/usability, and does not promote S05–S07 to full scenario PASS.
+
+E04-R1-C: two independent-review residuals corrected and six-suite wrapper passed; see the [R1 register](experiments/lab/REMEDIATION_E04_R1.md#e04-r1-c-bounded-closeout). Scope and CR01 limitations remain open.
