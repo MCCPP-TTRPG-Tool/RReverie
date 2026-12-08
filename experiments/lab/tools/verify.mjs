@@ -63,7 +63,7 @@ export const MANDATORY_CASES = {
     'G03C-restricted-vocabulary', 'G03C-presentation-policy',
   ],
   e04: [
-    'E04-fixture-identity',
+    'E04-fixture-identity', 'R1-source-size', 'R1-adversarial', 'R1-primary-observations',
     'TF01-source-fidelity', 'TF01-segmentation', 'TF01-timing-table',
     'TF01-holds-and-throughput', 'TF01-weighted-timing',
     'TF02-micro-corpus', 'TF02-boundary-refusal', 'TF02-bom-and-malformed', 'TF02-locale-fallback',

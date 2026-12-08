@@ -1,0 +1,3918 @@
+{
+  "runId": "2026-12-08T04-40-55-e01-g01g02",
+  "suite": "e04",
+  "scope": "E04 independent timed-text reference instrument: source fidelity, segmentation, explicit reading rates, fake clock, pause/seek/rate/mode transport, delayed callback, cue mock, failure/refusal, save/reload; no UI, human trial, audio or visual integration",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 959,
+    "fail": 0,
+    "refused": 0,
+    "deferred": 3,
+    "totalChecks": 962
+  },
+  "deferred": [
+    {
+      "caseId": "TF07-missing-font-media",
+      "reason": "not applicable: the reference reader has no font, media, network or audio dependency; no fallback is exercised",
+      "result": "DEFERRED"
+    },
+    {
+      "caseId": "TF08-actual-ui-equivalence",
+      "reason": "no graphical reader or browser UI is implemented or authorized in this reference commission; only the logical semantic plan is compared",
+      "result": "DEFERRED"
+    },
+    {
+      "caseId": "TF09-voluntary-usability",
+      "reason": "requires technical and presentation review plus separate authorization and informed consent; no participant, no human trial, no efficacy claim in this commission",
+      "result": "DEFERRED"
+    }
+  ],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "R1-source-size",
+      "result": "PASS"
+    },
+    {
+      "caseId": "R1-source-size",
+      "result": "PASS"
+    },
+    {
+      "caseId": "R1-source-size",
+      "result": "PASS"
+    },
+    {
+      "caseId": "R1-adversarial",
+      "result": "PASS"
+    },
+    {
+      "caseId": "R1-primary-observations",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E04-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-source-fidelity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-segmentation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-timing-table",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-holds-and-throughput",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF01-weighted-timing",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-micro-corpus",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'span': byte span [6,9) does not start/end on a UTF-8 scalar boundary"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'span': byte offset 3 is not an extended grapheme cluster boundary"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'span': invalid half-open byte span [5,4) for source length 10"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS",
+      "diagnostic": "field 'span': invalid half-open byte span [0,11) for source length 10"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-boundary-refusal",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS",
+      "diagnostic": "field 'source': invalid UTF-8 bytes: The encoded data was not valid for encoding utf-8"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS",
+      "diagnostic": "field 'source': string contains an unpaired surrogate"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS",
+      "diagnostic": "field 'sentenceSpans': expected a non-empty array of [start,end] byte spans"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-bom-and-malformed",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF02-locale-fallback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-pause-position",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-navigation-and-rate",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-mode-anchor",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS",
+      "diagnostic": "field 'status': completed sequence requires an explicit restart"
+    },
+    {
+      "caseId": "TF03-end-and-coverage",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS",
+      "diagnostic": "field 'revision': source revision/hash does not match"
+    },
+    {
+      "caseId": "TF03-bookmark-revision",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-fake-clock",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-delayed-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-jitter-and-render-step",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF04-stale-generation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-cue-state",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS",
+      "diagnostic": "field 'cues': exclusive cues \"a\" and \"b\" overlap"
+    },
+    {
+      "caseId": "TF05-narrative",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF06-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'units': a schedule requires at least one unit"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'rate': reading rate must be positive, got 0"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'rate': reading rate must be positive, got -120"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'rate': reading rate must be finite, got NaN"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'rate': reading rate must be finite, got Infinity"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'mode': unsupported segmentation mode \"unknown\""
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'mode': unsupported reading mode \"unknown\""
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'weights': weights must match the unit count"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'position': word index -1 is outside 0..120"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'position': word index 121 is outside 0..120"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'position': unit index 999 is outside 0..120"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'position': cannot step backward from the first unit"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'rate': reading rate must be positive, got 0"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'mode': unsupported reading mode \"unknown\""
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS",
+      "diagnostic": "field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-missing-font-media",
+      "result": "DEFERRED",
+      "reason": "not applicable: the reference reader has no font, media, network or audio dependency; no fallback is exercised"
+    },
+    {
+      "caseId": "TF07-input-validation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-pending-callback",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF07-host-stop",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS",
+      "diagnostic": "field 'revision': source revision/hash does not match"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-save-reload",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF08-actual-ui-equivalence",
+      "result": "DEFERRED",
+      "reason": "no graphical reader or browser UI is implemented or authorized in this reference commission; only the logical semantic plan is compared"
+    },
+    {
+      "caseId": "TF08-logical-equivalence",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF09-voluntary-usability",
+      "result": "DEFERRED",
+      "reason": "requires technical and presentation review plus separate authorization and informed consent; no participant, no human trial, no efficacy claim in this commission"
+    },
+    {
+      "caseId": "TF09-deferred-accounting",
+      "result": "PASS"
+    },
+    {
+      "caseId": "TF09-deferred-accounting",
+      "result": "PASS"
+    }
+  ]
+}

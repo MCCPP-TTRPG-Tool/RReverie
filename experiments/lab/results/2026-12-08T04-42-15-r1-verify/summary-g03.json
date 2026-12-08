@@ -1,0 +1,659 @@
+{
+  "runId": "2026-12-08T04-42-21-e01-g01g02",
+  "suite": "g03",
+  "scope": "E01 G03 static visual delivery and utility (owner commission 2026-12-07); static SVG + local raster comparison only; no animation, feedback, media, text or integration",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 153,
+    "fail": 0,
+    "refused": 0,
+    "deferred": 0,
+    "totalChecks": 153
+  },
+  "deferred": [],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "G03-fixture-identity",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03A-eval-counts",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-svg-baseline",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-orientation-y-up",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03A-orientation-y-up",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-orientation-y-up",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-fill-neutral-gray",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-fill-neutral-gray",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03A-fill-neutral-gray",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-gallery",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 4.227066483508679e-7,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-nonzero-phase",
+      "result": "PASS",
+      "maxDeviation": 3.40423468969675e-7,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-instance-order",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03B-instance-order",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03B-instance-order",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-layering",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03C-layering",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-layering",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-layering",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-layering",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-isolated-change",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-isolated-change",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-isolated-change",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-revision-fork",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-revision-fork",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-revision-fork",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-revision-fork",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-viewports",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "G03D-center-placement",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-clipping-no-rescale",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03D-clipping-no-rescale",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-svg-contract",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03E-raster",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03F-collection",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-review-package",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03-manifest",
+      "result": "PASS"
+    }
+  ]
+}

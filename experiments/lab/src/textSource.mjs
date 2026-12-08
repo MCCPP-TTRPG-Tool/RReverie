@@ -74,33 +74,42 @@ function validateSpans(spans, byteLength, byteToChar) {
 }
 
 export class SourceDocument {
+  #bytes;
+  #byteToChar;
+  #egcBoundaries;
+  #provenance;
+  get provenance() { return this.#provenance === null ? null : structuredClone(this.#provenance); }
+  get bytes() { return Uint8Array.from(this.#bytes); }
+  get byteToChar() { return new Map(this.#byteToChar); }
   constructor({ id, revision, bytes, locale = 'en', direction = 'ltr', profile = 'preserve-only', sentenceSpans = null, provenance = null }) {
     if (typeof id !== 'string' || id.length === 0) fail('id', 'source id must be a non-empty string');
     if (typeof revision !== 'string' || revision.length === 0) fail('revision', 'source revision must be a non-empty string');
     if (!(bytes instanceof Uint8Array)) fail('bytes', `expected a Uint8Array, got ${typeof bytes}`);
+    if (bytes.byteLength > 1024 * 1024) fail('bytes', `source exceeds the 1048576-byte limit (got ${bytes.byteLength})`);
     this.id = id;
     this.revision = revision;
-    this.bytes = Uint8Array.from(bytes);
-    this.text = decodeUtf8Strict(this.bytes);
-    this.sha256 = createHash('sha256').update(this.bytes).digest('hex');
-    this.byteLength = this.bytes.length;
+    this.#bytes = Uint8Array.from(bytes);
+    this.text = decodeUtf8Strict(this.#bytes);
+    this.sha256 = createHash('sha256').update(this.#bytes).digest('hex');
+    this.byteLength = this.#bytes.length;
     this.locale = locale;
     this.direction = direction;
     this.profile = profile;
-    this.provenance = provenance;
+    this.#provenance = provenance === null ? null : structuredClone(provenance);
     const maps = buildMaps(this.text);
-    this.charToByte = maps.charToByte;
-    this.byteToChar = maps.byteToChar;
+    this.charToByte = Object.freeze(maps.charToByte);
+    this.#byteToChar = maps.byteToChar;
     if (maps.byteLength !== this.byteLength) fail('source', `decoded byte length ${maps.byteLength} does not match source bytes ${this.byteLength}`);
-    this.sentenceSpans = sentenceSpans ? validateSpans(sentenceSpans, this.byteLength, this.byteToChar) : null;
+    this.sentenceSpans = sentenceSpans ? Object.freeze(validateSpans(sentenceSpans, this.byteLength, this.#byteToChar).map(Object.freeze)) : null;
+    Object.freeze(this);
   }
 
-  isScalarBoundary(byteOffset) { return this.byteToChar.has(byteOffset); }
+  isScalarBoundary(byteOffset) { return this.#byteToChar.has(byteOffset); }
 
   isEgcBoundary(byteOffset) { return this.egcBoundaries().has(byteOffset); }
 
   egcBoundaries() {
-    if (this._egcBoundaries) return this._egcBoundaries;
+    if (this.#egcBoundaries) return new Set(this.#egcBoundaries);
     const segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
     const set = new Set([0, this.byteLength]);
     for (const part of segmenter.segment(this.text)) {
@@ -109,21 +118,21 @@ export class SourceDocument {
       if (startByte !== null && startByte !== undefined) set.add(startByte);
       if (endByte !== null && endByte !== undefined) set.add(endByte);
     }
-    this._egcBoundaries = set;
-    return set;
+    this.#egcBoundaries = set;
+    return new Set(set);
   }
 
   sliceBytes(start, end) {
     if (!Number.isInteger(start) || !Number.isInteger(end)) fail('span', 'byte offsets must be integers');
     if (start < 0 || end > this.byteLength || start > end) fail('span', `invalid half-open byte span [${start},${end}) for source length ${this.byteLength}`);
     if (!this.isScalarBoundary(start) || !this.isScalarBoundary(end)) fail('span', `byte span [${start},${end}) does not start/end on a UTF-8 scalar boundary`);
-    return Buffer.from(this.bytes.slice(start, end));
+    return Buffer.from(this.#bytes.slice(start, end));
   }
 
   sliceText(start, end) {
     if (!Number.isInteger(start) || !Number.isInteger(end)) fail('span', 'byte offsets must be integers');
     if (!this.isScalarBoundary(start) || !this.isScalarBoundary(end)) fail('span', `byte span [${start},${end}) does not start/end on a UTF-8 scalar boundary`);
-    return this.text.slice(this.byteToChar.get(start), this.byteToChar.get(end));
+    return this.text.slice(this.#byteToChar.get(start), this.#byteToChar.get(end));
   }
 
   assertEgcBoundary(byteOffset) {
@@ -174,6 +183,9 @@ export function countedWords(doc) {
 export function supportsTimedSegmentation(doc) {
   if (doc.profile !== 'ascii-whitespace-en') return false;
   if (!doc.sentenceSpans) return false;
+  // A single initial UTF-8 BOM is retained as source, but is not lexical.
+  const content = doc.text.startsWith('\uFEFF') ? doc.text.slice(1) : doc.text;
+  if (/[^\x09-\x0d\x20-\x7e]/u.test(content)) return false;
   return tokenizeWords(doc).every((t) => t.lexical);
 }
 

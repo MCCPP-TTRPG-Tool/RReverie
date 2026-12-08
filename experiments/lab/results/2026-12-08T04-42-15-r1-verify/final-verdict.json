@@ -1,0 +1,136 @@
+{
+  "runId": "2026-12-08T04-42-15-r1-verify",
+  "timestamp": "2026-12-08T04:42:23.557Z",
+  "verdict": "PASS",
+  "reasons": [],
+  "deferred": [
+    {
+      "caseId": "G02-keyed-variation",
+      "reason": "Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS.",
+      "result": "DEFERRED"
+    },
+    {
+      "caseId": "TF07-missing-font-media",
+      "reason": "not applicable: the reference reader has no font, media, network or audio dependency; no fallback is exercised",
+      "result": "DEFERRED"
+    },
+    {
+      "caseId": "TF08-actual-ui-equivalence",
+      "reason": "no graphical reader or browser UI is implemented or authorized in this reference commission; only the logical semantic plan is compared",
+      "result": "DEFERRED"
+    },
+    {
+      "caseId": "TF09-voluntary-usability",
+      "reason": "requires technical and presentation review plus separate authorization and informed consent; no participant, no human trial, no efficacy claim in this commission",
+      "result": "DEFERRED"
+    }
+  ],
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "commands": [
+    "node experiments/lab/tools/verify.mjs"
+  ],
+  "suites": [
+    {
+      "suite": "e01",
+      "file": "tests/e01.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 54,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 564,
+      "mandatoryCount": 50,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    },
+    {
+      "suite": "harness",
+      "file": "tests/harness.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 13,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 63,
+      "mandatoryCount": 7,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    },
+    {
+      "suite": "mutations",
+      "file": "tests/mutations.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 14,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 23,
+      "mandatoryCount": 11,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    },
+    {
+      "suite": "g03",
+      "file": "tests/g03.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 27,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 153,
+      "mandatoryCount": 19,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    },
+    {
+      "suite": "g03c",
+      "file": "tests/g03c.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 11,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 106,
+      "mandatoryCount": 6,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    },
+    {
+      "suite": "e04",
+      "file": "tests/e04.test.mjs",
+      "exitCode": 0,
+      "runnerPass": 41,
+      "runnerFail": 0,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 0,
+      "totalChecks": 962,
+      "mandatoryCount": 31,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": []
+    }
+  ],
+  "exitCodes": {
+    "PASS": 0,
+    "FAIL": 1,
+    "INCONCLUSIVE": 3,
+    "BLOCKED": 4
+  }
+}

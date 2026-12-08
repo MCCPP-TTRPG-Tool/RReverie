@@ -8,6 +8,7 @@
 // independently authored from the controlling specification, not generated
 // from the evaluator under test.
 import { test } from 'node:test';
+import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -72,6 +73,83 @@ function lfVariant(id, name = null) {
 function readLfDoc(id, name = null) {
   return makeSource(id, lfVariant(id, name), { revision: `${id}-r1` });
 }
+
+test('E04 source size boundary', () => {
+  const accepted = makeSource('boundary', Buffer.alloc(1048576, 65));
+  harness.assertExact(accepted.byteLength, 1048576, meta('R1-source-size', 'one MiB accepted'));
+  let diagnostic = null;
+  try { makeSource('oversized', Buffer.alloc(1048577, 65)); } catch (err) { diagnostic = { field: err.field, message: err.message }; }
+  harness.assertExact(diagnostic?.field, 'bytes', meta('R1-source-size', 'oversized source refused with field'));
+  harness.assertExact(diagnostic?.message.includes('1048577'), true, meta('R1-source-size', 'diagnostic records size'));
+});
+
+test('R1 adversarial source and transport regressions', () => {
+  const input = Buffer.from('A B C');
+  const spans = [[0, 5]];
+  const provenance = { nested: { origin: 'fixture' } };
+  const doc = new SourceDocument({ id: 'ABC', revision: 'abc-r1', bytes: input, profile: 'ascii-whitespace-en', sentenceSpans: spans, provenance });
+  const hash = doc.sha256;
+  input[0] = 90; doc.bytes[0] = 90; spans[0][0] = 2; provenance.nested.origin = 'changed';
+  doc.byteToChar.clear(); doc.egcBoundaries().clear(); doc.provenance.nested.origin = 'changed';
+  assert.throws(() => { doc.id = 'other'; });
+  assert.throws(() => { doc.revision = 'other'; });
+  assert.throws(() => { doc.charToByte[0] = 2; });
+  assert.throws(() => { doc.sentenceSpans[0][0] = 2; });
+  assert.equal(Buffer.from(doc.bytes).toString(), 'A B C');
+  assert.equal(doc.text, 'A B C'); assert.equal(doc.sha256, hash);
+  assert.equal(doc.byteToChar.get(2), 2); assert.equal(doc.isEgcBoundary(0), true);
+  assert.equal(doc.provenance.nested.origin, 'fixture');
+  assertLosslessPartition(doc, buildUnits(doc));
+  const nonascii = makeSource('nonascii', Buffer.from('é'), { profile: 'ascii-whitespace-en', sentenceSpans: [[0,2]] });
+  assert.equal(supportsTimedSegmentation(nonascii), false); assert.equal(nonascii.text, 'é');
+  assert.throws(() => buildUnits(nonascii), /segmentation/);
+  const bom = makeSource('bom', Buffer.from('efbbbf41', 'hex'), { profile: 'ascii-whitespace-en', sentenceSpans: [[0,4]] });
+  assert.equal(supportsTimedSegmentation(bom), true); assert.equal(countedWords(bom).length, 1); assertLosslessPartition(bom, buildUnits(bom));
+  const reader = new TimedReader({ source: doc });
+  reader.setMode('phrase3'); assert.equal(reader.snapshot().status, 'idle'); assert.equal(reader.snapshot().coveredWords, 0);
+  const r = new TimedReader({ source: doc }); r.start(); r.pause(); r.setMode('phrase3');
+  assert.equal(r.snapshot().coveredWords, 3); assert.equal(r.events.at(-1).replay, false);
+  const saved = r.saveState();
+  for (const [field, bad] of [['coveredWordIndices',[999,1000,1001]],['coveredWordIndices',[0,0]],['currentIndex',99],['anchorByte',1],['status','bogus'],['sequenceComplete',true],['mode','bogus'],['rate',0],['holds',-1],['policy','bogus'],['version',2]]) {
+    assert.throws(() => TimedReader.restoreState({ ...saved, [field]: bad }, { source: doc }), undefined, field);
+  }
+  const other = makeSource('OTHER', Buffer.from('A B C'), { revision: 'abc-r1', profile: 'ascii-whitespace-en', sentenceSpans: [[0,5]] });
+  assert.throws(() => TimedReader.restoreState(saved, { source: other }), /sourceId/);
+  assert.throws(() => TimedReader.restoreBookmark(r.bookmark(), { source: other }), /sourceId/);
+  assert.equal(TimedReader.restoreBookmark(r.bookmark(), { source: doc, mode: 'word', rate: 120 }).snapshot().rate, 120);
+  const stop = new TimedReader({ source: doc }); stop.start(); stop.hostStop(); const cover = stop.snapshot().coveredWords;
+  for (const operation of [() => stop.seekToUnit(1), () => stop.stepForward(), () => stop.stepBackward(), () => stop.setMode('phrase3'), () => stop.setRate(120), () => stop.resume(), () => stop.restart(), () => stop.replaceSource(doc)]) assert.throws(operation, /host-terminated/);
+  stop.advanceTo(10); assert.equal(stop.snapshot().coveredWords, cover); assert.equal(stop.fullText(), 'A B C'); assert.equal(stop.bookmark().sourceId, 'ABC');
+  assert.throws(() => TimedReader.restoreState(stop.saveState(), { source: doc }).restart(), /host-terminated/);
+  const cancelled = new TimedReader({ source: doc }); cancelled.start(); cancelled.cancel(); assert.throws(() => cancelled.seekToUnit(1), /explicit restart/); cancelled.restart(); assert.equal(cancelled.snapshot().status, 'playing');
+  const end = new TimedReader({source: doc}); end.start(); end.advanceTo(.75); end.setMode('phrase3'); assert.equal(end.snapshot().sequenceComplete, true); assert.equal(end.snapshot().status, 'completed');
+  const seekEnd = new TimedReader({source: doc}); seekEnd.start(); seekEnd.seekToEnd(); seekEnd.setMode('phrase3'); assert.equal(seekEnd.snapshot().endedBySeek, true); seekEnd.cancel(); seekEnd.setMode('word'); assert.equal(seekEnd.snapshot().status, 'cancelled'); assert.equal(seekEnd.snapshot().sequenceComplete, false);
+  const trace = new TimedReader({source: doc}); trace.start(); for (let i = 0; i < 10001; i++) trace.setRate(i % 2 ? 120 : 240); trace.hostStop();
+  assert.equal(trace.snapshot().traceComplete, false); assert.ok(trace.snapshot().traceTruncation.count > 0); assert.ok(trace.events.some(e => e.type === 'host-stop'));
+  harness.record({caseId:'R1-adversarial', result:'PASS', actual:{ identity:doc.sha256, nonasciiAccepted:false, bomWords:countedWords(bom).length, idleCoverage:reader.snapshot().coveredWords, phraseCoverage:r.snapshot().coveredWords, hostStop:stop.snapshot(), traceTruncation:trace.snapshot().traceTruncation }});
+});
+
+test('R1 primary logical observations', () => {
+  const source = tf01(); const baseline = new TimedReader({source}); const projection = baseline.logicalProjection(); baseline.start(); baseline.advanceTo(30);
+  const r = new TimedReader({ source });
+  r.start(); r.advanceTo(15.125); r.pause(); const paused = r.snapshot();
+  assert.equal(paused.currentIndex, 60); assert.equal(paused.coveredWords, 61); assert.equal(paused.completedDwells, 60); assert.equal(paused.interruptedDwells, 1);
+  r.seekToWord(40); r.stepForward(); r.setRate(120); r.setMode('phrase3'); r.stepBackward(); r.resume(); r.advanceTo(1000);
+  const delayed = new TimedReader({source:abcSource()}); delayed.start(); const stale=delayed.generation; delayed.advanceToLate(.6); delayed._onDwell(stale,0,delayed.clock.now); delayed.advanceTo(.85); delayed.advanceTo(1.1);
+  const cue = new CueMock(); const restoredCue=cue.seekTo(37); const first=cue.stateAt(37,{forwardEntry:true}); const second=cue.stateAt(37,{forwardEntry:true});
+  const replaced = new TimedReader({source:abcSource()}); replaced.start(); replaced.replaceSource(abcSource()); replaced.start(); replaced.cancel(); replaced.restart(); replaced.hostStop();
+  const saved = r.saveState(); const restored=TimedReader.restoreState(saved,{source});
+  let refusedHost; try { replaced.restart(); } catch (e) { refusedHost = { field:e.field, message:e.message }; }
+  let refusedState; try { TimedReader.restoreState({...saved,coveredWordIndices:[999]}, {source}); } catch(e) { refusedState = {field:e.field, message:e.message}; }
+  harness.record({caseId:'R1-primary-observations',result:'PASS',actual:{
+    TF01:{identity:{id:source.id,revision:source.revision,sha256:source.sha256},projection,events:baseline.events,completion:baseline.snapshot()},
+    TF03:{paused,events:r.events,completion:r.snapshot()},
+    TF04:{events:delayed.events,completion:delayed.snapshot()},
+    TF05:{anchor:37,restoredCue,first,second},
+    TF07:{events:replaced.events,state:replaced.snapshot(),refusedHost},
+    TF08:{saved,restored:restored.logicalProjection(),refusedState}
+  }});
+});
 
 // ---------------------------------------------------------------- fixture identity
 test('E04 fixture identity', async (t) => {

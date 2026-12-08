@@ -15,6 +15,42 @@ function fail(field, message) { throw new TextSourceError(field, message); }
 const MODES = ['word', 'phrase3', 'sentence'];
 const MAX_EVENTS = 10000;
 
+
+function validateRecord(record, source, state) {
+  if (!record || record.version !== 1) fail(state ? 'state' : 'bookmark', 'unsupported record version');
+  if (!source || record.sourceId !== source.id) fail('sourceId', 'source ID does not match');
+  if (record.sourceRevision !== source.revision || record.sourceSha256 !== source.sha256) fail('revision', 'source revision/hash does not match');
+  if (!MODES.includes(record.mode)) fail('mode', 'unsupported mode');
+  assertRate(record.rate);
+  if (state) { assertHold(record.holds); if (record.policy !== 'restart-dwell') fail('policy', 'unsupported resume policy'); }
+  const units = buildUnits(source, record.mode);
+  const total = countedWords(source).length;
+  if (!Array.isArray(record.coveredWordIndices)) fail('coveredWordIndices', 'expected an array');
+  const seen = new Set();
+  for (const n of record.coveredWordIndices) {
+    if (!Number.isInteger(n) || n < 0 || n >= total) fail('coveredWordIndices', 'index outside lexical range');
+    if (seen.has(n)) fail('coveredWordIndices', 'duplicate indices are refused');
+    seen.add(n);
+  }
+  const index = state ? record.currentIndex : record.unitIndex;
+  if (!Number.isInteger(index) || index < 0 || index > units.length) fail(state ? 'currentIndex' : 'unitIndex', 'index outside unit range');
+  if (!Number.isInteger(record.anchorByte) || !source.isScalarBoundary(record.anchorByte) || !source.isEgcBoundary(record.anchorByte)) fail('anchorByte', 'anchor must be a scalar and grapheme boundary');
+  const expected = index === units.length ? source.byteLength : units[index].displayStartByte;
+  if (record.anchorByte !== expected) fail('anchorByte', 'anchor does not match unit and before affinity');
+  if (!state && record.affinity !== 'before') fail('affinity', 'unsupported affinity');
+  if (state) {
+    if (!['idle','playing','paused','completed','cancelled'].includes(record.status)) fail('status', 'unsupported transport state');
+    if (record.hostTerminated !== undefined && (typeof record.hostTerminated !== 'boolean' || (record.hostTerminated && record.status !== 'cancelled'))) fail('hostTerminated', 'host termination requires cancelled status');
+    for (const field of ['completedDwells','interruptedDwells']) if (record[field] !== undefined && (!Number.isInteger(record[field]) || record[field] < 0)) fail(field, 'expected a nonnegative integer');
+    if (typeof record.sequenceComplete !== 'boolean' || typeof record.endedBySeek !== 'boolean') fail('sequenceComplete', 'completion flags must be boolean');
+    if ((record.status === 'completed') !== record.sequenceComplete) fail('sequenceComplete', 'completion disagrees with status');
+    if (record.status === 'idle' && (index !== 0 || seen.size !== 0)) fail('status', 'idle state must be at the beginning without coverage');
+    if (record.endedBySeek && (record.status !== 'completed' || index !== units.length)) fail('endedBySeek', 'seek completion requires end position');
+    if (record.status === 'completed' && !record.endedBySeek && index !== units.length - 1) fail('currentIndex', 'natural completion requires last unit');
+    if (index === units.length && !['completed','cancelled'].includes(record.status)) fail('currentIndex', 'end position requires completion');
+  }
+}
+
 export class TimedReader {
   constructor({ source, mode = 'word', rate = 240, holds = 0, clock = null, policy = 'restart-dwell' }) {
     if (!source || typeof source.sha256 !== 'string') fail('source', 'a SourceDocument is required');
@@ -31,6 +67,12 @@ export class TimedReader {
     this.totalWords = countedWords(source).length;
     this.covered = new Set();
     this.events = [];
+    this.eventSequence = 0;
+    this.traceTruncation = null;
+    this.completedDwells = 0;
+    this.interruptedDwells = 0;
+    this.activeDwell = null;
+    this.hostTerminated = false;
     this.status = 'idle';
     this.currentIndex = 0;
     this.anchorByte = this.units[0].displayStartByte;
@@ -45,11 +87,34 @@ export class TimedReader {
   }
 
   _record(type, data = {}) {
-    if (this.events.length >= MAX_EVENTS) return;
-    this.events.push({ seq: this.events.length + 1, type, at: this.clock.nowSeconds(), generation: this.generation, ...data });
+    const seq = ++this.eventSequence;
+    const event = { seq, type, at: this.clock.nowSeconds(), generation: this.generation, ...data };
+    const mandatory = ['host-stop', 'cancel', 'complete', 'error'].includes(type);
+    if (this.events.length < MAX_EVENTS || mandatory) {
+      if (mandatory && this.events.length >= MAX_EVENTS + 17) {
+        const oldestMandatory = this.events.findIndex((e, i) => i >= MAX_EVENTS && e.type !== 'trace-truncated');
+        if (oldestMandatory >= 0) this.events.splice(oldestMandatory, 1);
+      }
+      this.events.push(event);
+    } else {
+      if (!this.traceTruncation) {
+        this.traceTruncation = { firstSeq: seq, lastSeq: seq, firstAt: event.at, lastAt: event.at, count: 0 };
+        this.events.push({ type: 'trace-truncated', at: event.at, interval: this.traceTruncation });
+      }
+      Object.assign(this.traceTruncation, { lastSeq: seq, lastAt: event.at, count: this.traceTruncation.count + 1 });
+    }
+  }
+
+  _ensureHostActive() {
+    if (this.hostTerminated) fail('status', 'host-terminated instance cannot be reactivated; create a new reader');
   }
 
   _invalidate() {
+    if (this.activeDwell !== null) {
+      this.interruptedDwells++;
+      this._record('dwell-interrupted', { index: this.activeDwell.index, startedAt: this.activeDwell.startedAt });
+      this.activeDwell = null;
+    }
     if (this.pending !== null) this.clock.cancel(this.pending);
     this.pending = null;
     this.generation += 1;
@@ -71,6 +136,8 @@ export class TimedReader {
 
   _present(index, { explicit = false, replay = false, at = null } = {}) {
     const unit = this.units[index];
+    const newWordIndices = unit.wordIndices.filter((i) => !this.covered.has(i));
+    const replayedWordIndices = unit.wordIndices.filter((i) => this.covered.has(i));
     for (const wordIndex of unit.wordIndices) this.covered.add(wordIndex);
     this.currentIndex = index;
     this.anchorByte = unit.displayStartByte;
@@ -83,6 +150,7 @@ export class TimedReader {
       index,
       text: unit.text,
       lexicalCount: unit.lexicalCount,
+      newWordIndices, replayedWordIndices,
       intendedOnset: intended ? intended.toNumber() : null,
       actualOnset: now.toNumber(),
       lateness: intended ? now.sub(intended).toNumber() : null,
@@ -101,6 +169,7 @@ export class TimedReader {
     const index = this.currentIndex;
     const duration = durationForUnit(this.units[index], this.rate, this.holds);
     const deadline = this.clock.now.add(duration);
+    this.activeDwell = { index, startedAt: this.clock.now.toNumber(), deadline: deadline.toNumber() };
     this.pending = this.clock.scheduleAt(deadline, (now) => this._onDwell(generation, index, now), `dwell-${index}`);
     this._record('scheduled', { index, deadline: deadline.toNumber(), duration: duration.toNumber(), generation });
     return this.pending;
@@ -111,6 +180,10 @@ export class TimedReader {
     if (this.status !== 'playing') { this._record('callback-ignored', { index, status: this.status }); return; }
     if (index !== this.currentIndex) { this._record('stale-index', { index, currentIndex: this.currentIndex }); return; }
     this.pending = null;
+    const dwell = this.activeDwell;
+    this.activeDwell = null;
+    this.completedDwells++;
+    this._record('dwell-completed', { index, startedAt: dwell.startedAt, deadline: dwell.deadline, completedAt: now.toNumber() });
     const next = index + 1;
     if (next >= this.units.length) { this._complete(now); return; }
     this._present(next, { at: now });
@@ -130,6 +203,7 @@ export class TimedReader {
   }
 
   start() {
+    this._ensureHostActive();
     if (this.status === 'playing') return this.snapshot();
     if (this.status === 'completed') fail('status', 'completed sequence requires an explicit restart');
     if (this.status === 'cancelled') fail('status', 'cancelled sequence requires an explicit restart');
@@ -160,6 +234,7 @@ export class TimedReader {
   }
 
   stepForward() {
+    this._ensureHostActive();
     if (this.status === 'cancelled') fail('status', 'cancelled sequence cannot step; use explicit restart');
     if (this.status === 'completed') fail('status', 'sequence already completed; use restart or seek');
     if (this.status === 'idle') fail('status', 'reader is idle; start or seek before stepping');
@@ -183,6 +258,7 @@ export class TimedReader {
   }
 
   stepBackward() {
+    this._ensureHostActive();
     if (this.status === 'cancelled') fail('status', 'cancelled sequence cannot step; use explicit restart');
     if (this.currentIndex === 0) fail('position', 'cannot step backward from the first unit');
     this._invalidate();
@@ -196,6 +272,8 @@ export class TimedReader {
   }
 
   seekToUnit(index) {
+    this._ensureHostActive();
+    if (this.status === 'cancelled') fail('status', 'cancelled sequence requires an explicit restart');
     if (!Number.isInteger(index) || index < 0 || index > this.units.length) fail('position', `unit index ${JSON.stringify(index)} is outside 0..${this.units.length}`);
     const wasPlaying = this.status === 'playing';
     this._invalidate();
@@ -219,6 +297,7 @@ export class TimedReader {
   seekToEnd() { return this.seekToUnit(this.units.length); }
 
   seekToWord(wordIndex) {
+    this._ensureHostActive();
     if (!Number.isInteger(wordIndex) || wordIndex < 0 || wordIndex > this.totalWords) fail('position', `word index ${JSON.stringify(wordIndex)} is outside 0..${this.totalWords}`);
     if (wordIndex === this.totalWords) return this.seekToEnd();
     const unitIndex = this.units.findIndex((u) => wordIndex >= u.wordStart && wordIndex < u.wordEnd);
@@ -231,6 +310,7 @@ export class TimedReader {
   }
 
   setRate(rate) {
+    this._ensureHostActive();
     const next = assertRate(rate);
     if (next.eq(this.rate)) return this.snapshot();
     const wasPlaying = this.status === 'playing';
@@ -247,12 +327,14 @@ export class TimedReader {
   }
 
   setMode(mode) {
+    this._ensureHostActive();
     if (!MODES.includes(mode)) fail('mode', `unsupported reading mode ${JSON.stringify(mode)}`);
     if (mode === this.mode) return this.snapshot();
     const oldMode = this.mode;
     const anchor = this.anchorByte;
     const oldIndex = this.currentIndex;
     const wasPlaying = this.status === 'playing';
+    const previousStatus = this.status;
     this._invalidate();
     const nextUnits = buildUnits(this.source, mode);
     this.mode = mode;
@@ -260,6 +342,15 @@ export class TimedReader {
     const nextIndex = findUnitForByte(this.units, anchor, this.source.byteLength);
     const replay = nextIndex < this.units.length && this.units[nextIndex].displayStartByte < anchor;
     this._record('mode-change', { from: oldMode, to: mode, anchorByte: anchor, oldIndex, newIndex: nextIndex, replayContaining: replay });
+    if (previousStatus === 'cancelled' && nextIndex === this.units.length) {
+      this.currentIndex = nextIndex;
+      return this.snapshot();
+    }
+    if (previousStatus === 'completed' && !this.endedBySeek) {
+      this.currentIndex = nextIndex;
+      this.anchorByte = this.units[nextIndex].displayStartByte;
+      return this.snapshot();
+    }
     if (nextIndex === this.units.length) {
       this.currentIndex = nextIndex;
       this.anchorByte = this.source.byteLength;
@@ -269,6 +360,11 @@ export class TimedReader {
       return this.snapshot();
     }
     this._rebaseNominal(nextIndex, this.clock.now);
+    if (previousStatus === 'idle' || previousStatus === 'cancelled') {
+      this.currentIndex = nextIndex;
+      this.anchorByte = this.units[nextIndex].displayStartByte;
+      return this.snapshot();
+    }
     this._present(nextIndex, { replay });
     if (wasPlaying) { this.status = 'playing'; this._scheduleCurrent(); }
     else if (this.status === 'idle') this.status = 'paused';
@@ -276,8 +372,11 @@ export class TimedReader {
   }
 
   restart() {
+    this._ensureHostActive();
     this._invalidate();
     this.covered.clear();
+    this.completedDwells = 0;
+    this.interruptedDwells = 0;
     this.currentIndex = 0;
     this.anchorByte = this.units[0].displayStartByte;
     this.sequenceComplete = false;
@@ -292,19 +391,23 @@ export class TimedReader {
     this._invalidate();
     this.status = 'cancelled';
     this.sequenceComplete = false;
+    this.endedBySeek = false;
     this._record('cancel', { at: this.clock.now.toNumber(), reason, index: this.currentIndex, coveredWords: this.covered.size });
     return this.snapshot();
   }
 
   hostStop(reason = 'host-stop') {
     this._invalidate();
+    this.hostTerminated = true;
     this.status = 'cancelled';
     this.sequenceComplete = false;
+    this.endedBySeek = false;
     this._record('host-stop', { at: this.clock.now.toNumber(), reason, index: this.currentIndex, coveredWords: this.covered.size });
     return this.snapshot();
   }
 
   replaceSource(nextSource) {
+    this._ensureHostActive();
     if (!nextSource || typeof nextSource.sha256 !== 'string') fail('source', 'a SourceDocument is required');
     // Validate the replacement fully before mutating current state: an
     // unsupported replacement must be refused atomically, not leave the reader
@@ -318,6 +421,8 @@ export class TimedReader {
     this.units = nextUnits;
     this.totalWords = nextTotalWords;
     this.covered.clear();
+    this.completedDwells = 0;
+    this.interruptedDwells = 0;
     this.currentIndex = 0;
     this.anchorByte = this.units[0].displayStartByte;
     this.status = 'idle';
@@ -341,6 +446,11 @@ export class TimedReader {
       displayText: unit ? unit.text : null,
       displaySpan: unit ? [unit.displayStartByte, unit.displayEndByte] : null,
       coveredWords: this.covered.size,
+      completedDwells: this.completedDwells,
+      interruptedDwells: this.interruptedDwells,
+      traceComplete: this.traceTruncation === null,
+      traceTruncation: this.traceTruncation ? { ...this.traceTruncation } : null,
+      hostTerminated: this.hostTerminated,
       totalWords: this.totalWords,
       coverageComplete: this.covered.size === this.totalWords,
       sequenceComplete: this.sequenceComplete,
@@ -371,10 +481,7 @@ export class TimedReader {
   }
 
   static restoreBookmark(bookmark, { source, mode = null, rate = null, holds = 0, clock = null }) {
-    if (!bookmark || bookmark.version !== 1) fail('bookmark', 'unsupported bookmark record');
-    if (!source || bookmark.sourceRevision !== source.revision || bookmark.sourceSha256 !== source.sha256) {
-      fail('revision', `bookmark source revision/hash does not match the supplied source; explicit migration required`);
-    }
+    validateRecord(bookmark, source, false);
     const reader = new TimedReader({ source, mode: mode || bookmark.mode, rate: rate === null ? bookmark.rate : rate, holds, clock });
     for (const wordIndex of bookmark.coveredWordIndices || []) reader.covered.add(wordIndex);
     const index = findUnitForByte(reader.units, bookmark.anchorByte, source.byteLength);
@@ -408,6 +515,9 @@ export class TimedReader {
       holds: this.holds.toNumber(),
       policy: this.policy,
       status: this.status,
+      hostTerminated: this.hostTerminated,
+      completedDwells: this.completedDwells,
+      interruptedDwells: this.interruptedDwells,
       currentIndex: this.currentIndex,
       anchorByte: this.anchorByte,
       sequenceComplete: this.sequenceComplete,
@@ -418,15 +528,15 @@ export class TimedReader {
   }
 
   static restoreState(saved, { source, clock = null }) {
-    if (!saved || saved.version !== 1) fail('state', 'unsupported saved-state version');
-    if (!source || saved.sourceRevision !== source.revision || saved.sourceSha256 !== source.sha256) {
-      fail('revision', 'saved state source revision/hash does not match the supplied source; explicit migration required');
-    }
+    validateRecord(saved, source, true);
     const reader = new TimedReader({ source, mode: saved.mode, rate: saved.rate, holds: saved.holds, clock, policy: saved.policy });
     for (const wordIndex of saved.coveredWordIndices || []) reader.covered.add(wordIndex);
     reader.currentIndex = saved.currentIndex;
     reader.anchorByte = saved.anchorByte;
     reader.status = saved.status === 'playing' ? 'paused' : saved.status;
+    reader.hostTerminated = saved.hostTerminated === true;
+    reader.completedDwells = saved.completedDwells ?? 0;
+    reader.interruptedDwells = saved.interruptedDwells ?? 0;
     reader.sequenceComplete = saved.sequenceComplete;
     reader.endedBySeek = saved.endedBySeek;
     if (reader.currentIndex < reader.units.length) reader._rebaseNominal(reader.currentIndex, reader.clock.now);

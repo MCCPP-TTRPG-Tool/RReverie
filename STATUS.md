@@ -87,3 +87,7 @@ Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional 
 | D009 | Conditional recommendation | Begin with independent experimental instruments (A); test optional compositor (B), retain offline rival (D), defer full workshop (C). T30, not owner approval. |
 
 Do not treat a working direction as a ratified architecture. Update this file after substantive milestones with exact evidence references, decisions and blockers.
+
+## E04 R1 reference remediation
+
+The owner-authorized E04 independent-review remediation and its reference verification are recorded in [the R1 register](experiments/lab/REMEDIATION_E04_R1.md). Three six-suite wrapper runs pass with deterministic traces; independent acceptance remains pending. This does not close CR01 or establish actual UI/accessibility/usability, and does not promote S05–S07 to full scenario PASS.

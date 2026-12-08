@@ -1,0 +1,460 @@
+{
+  "runId": "2026-12-08T04-42-21-e01-g01g02",
+  "suite": "g03c",
+  "scope": "E01 G03-C bounded closeout: inventory reconciliation, SVG attribute/identifier integrity, restricted-output validation, presentation-policy correction",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 106,
+    "fail": 0,
+    "refused": 0,
+    "deferred": 0,
+    "totalChecks": 106
+  },
+  "deferred": [],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-inventory-reconciliation",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>alert(1)</script>\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"ring id=\\\"x\\\" onload=\\\"alert(1)\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a<b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\nb\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a'b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': occurrence id must be a non-empty string"
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'id': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a\\\"><script>\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"a&b\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"<motif>\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"<motif>\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': must reference a catalog motif"
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS",
+      "diagnostic": "field 'motifId': identifier must match /^[A-Za-z0-9._-]{1,64}$/ (1-64 chars of letters, digits, '.', '_' '-'), got \"\""
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-identifier-convention",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-attribute-escaping",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-forbidden-marker-case",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-restricted-vocabulary",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    },
+    {
+      "caseId": "G03C-presentation-policy",
+      "result": "PASS"
+    }
+  ]
+}
