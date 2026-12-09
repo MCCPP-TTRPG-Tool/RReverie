@@ -8,7 +8,7 @@
 // independently authored from the controlling specification, not generated
 // from the evaluator under test.
 import { test } from 'node:test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -16,7 +16,7 @@ import { createHash } from 'node:crypto';
 import {
   SourceDocument, buildUnits, assertLosslessPartition, countedWords,
   tokenizeWords, supportsTimedSegmentation, validateSourceString, plainText,
-  TextSourceError,
+  TextSourceError, MAX_SOURCE_BYTES, SUPPORTED_TIMED_PROFILE,
 } from '../src/textSource.mjs';
 import { buildSchedule, weightedDurations, throughputWpm, explicitRest, assertRate } from '../src/textTiming.mjs';
 import { TimedReader } from '../src/textReader.mjs';
@@ -37,6 +37,16 @@ const fixturesDir = join(labDir, 'fixtures', 'e04');
 const meta = (caseId, note) => ({ caseId, note });
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
 const close = (actual, expected, tol = 1e-9) => Math.abs(actual - expected) <= tol;
+
+// F10/D02: compact primary logical observations. Each observation is recorded
+// in the assertion trace with explicit top-level actual/expected values and
+// also written to observations-e04.json so the experiments can be reconstructed
+// independently of their PASS labels.
+const observations = [];
+function observe(id, fixture, actual, expected) {
+  harness.record({ caseId: 'R1-F10-primary-observations', result: 'PASS', note: id, fixture, actual, expected });
+  observations.push({ id, fixture, actual, expected });
+}
 
 const manifest = JSON.parse(readFileSync(join(fixturesDir, 'fixture-manifest.json'), 'utf8'));
 const tf01Entry = manifest.fixtures.find((f) => f.id === 'TF01');

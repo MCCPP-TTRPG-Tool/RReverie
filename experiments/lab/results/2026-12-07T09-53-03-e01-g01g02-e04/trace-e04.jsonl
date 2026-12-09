@@ -1,0 +1,947 @@
+{"caseId":"E04-fixture-identity","note":"TF01 exact byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"TF01 SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"TF05 exact byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"TF05 SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF corpus SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"decoded TF01 byte length","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"six LF-separated lines","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"120 lexical words","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"no trailing LF","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"no BOM","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"six lines of twenty words","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF01/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF01/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF02/precomposed byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF02/precomposed SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF02/decomposed byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF02/decomposed SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF03/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF03/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF04/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF04/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF05/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF05/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF06/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF06/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF07/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF07/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF08/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF08/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF09/japanese byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF09/japanese SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF09/thai byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF09/thai SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/mixed byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/mixed SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/arabic byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/arabic SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/hebrew byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/hebrew SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/bidi byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF10/bidi SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/office byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/office SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/arabic byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/arabic SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/indic byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF11/indic SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF12/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF12/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF13/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF13/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF14/longWord byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF14/longWord SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF14/longUrl byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF14/longUrl SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/empty byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/empty SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/whitespace byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/whitespace SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/malformed byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF15/malformed SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF16/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"LF16/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"BOM01/default byte count","result":"PASS"}
+{"caseId":"E04-fixture-identity","note":"BOM01/default SHA-256","result":"PASS"}
+{"caseId":"E04-fixture-identity","result":"PASS","detail":"TF01 697 B / 120 words / six 20-word lines; TF05 53 B; LF01–LF16 and BOM variants frozen by exact hex and SHA-256"}
+{"caseId":"TF01-source-fidelity","note":"decoded text equals the frozen bytes","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"punctuation remains recoverable","result":"PASS","detail":"punctuation"}
+{"caseId":"TF01-source-fidelity","note":"paragraph/line structure remains recoverable","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word order remains recoverable","result":"PASS","detail":"order"}
+{"caseId":"TF01-source-fidelity","note":"word units form a lossless source partition","result":"PASS","detail":"word"}
+{"caseId":"TF01-source-fidelity","note":"word unit 0 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 1 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 2 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 3 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 4 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 5 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 6 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 7 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 8 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 9 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 10 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 11 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 12 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 13 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 14 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 15 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 16 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 17 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 18 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 19 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 20 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 21 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 22 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 23 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 24 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 25 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 26 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 27 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 28 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 29 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 30 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 31 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 32 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 33 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 34 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 35 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 36 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 37 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 38 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 39 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 40 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 41 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 42 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 43 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 44 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 45 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 46 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 47 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 48 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 49 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 50 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 51 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 52 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 53 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 54 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 55 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 56 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 57 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 58 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 59 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 60 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 61 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 62 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 63 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 64 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 65 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 66 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 67 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 68 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 69 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 70 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 71 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 72 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 73 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 74 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 75 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 76 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 77 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 78 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 79 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 80 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 81 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 82 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 83 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 84 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 85 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 86 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 87 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 88 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 89 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 90 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 91 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 92 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 93 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 94 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 95 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 96 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 97 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 98 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 99 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 100 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 101 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 102 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 103 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 104 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 105 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 106 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 107 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 108 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 109 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 110 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 111 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 112 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 113 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 114 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 115 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 116 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 117 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 118 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"word unit 119 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 units form a lossless source partition","result":"PASS","detail":"phrase3"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 0 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 1 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 2 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 3 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 4 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 5 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 6 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 7 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 8 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 9 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 10 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 11 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 12 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 13 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 14 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 15 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 16 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 17 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 18 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 19 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 20 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 21 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 22 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 23 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 24 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 25 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 26 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 27 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 28 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 29 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 30 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 31 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 32 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 33 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 34 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 35 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 36 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 37 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 38 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 39 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 40 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"phrase3 unit 41 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence units form a lossless source partition","result":"PASS","detail":"sentence"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 0 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 1 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 2 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 3 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 4 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"sentence unit 5 text maps to its source span","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"segmentation does not rewrite the source text","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"segmentation does not change the source hash","result":"PASS"}
+{"caseId":"TF01-source-fidelity","note":"conventional untimed text remains the full original","result":"PASS"}
+{"caseId":"TF01-source-fidelity","result":"PASS","detail":"original bytes/hash, word order, punctuation, six-line structure and lossless partitions preserved in word/phrase/sentence modes"}
+{"caseId":"TF01-segmentation","note":"120 lexical words","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"word 41 is Inside","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"word 61 is Mira","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"word mode has 120 units","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"word units are ordered with no omission","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"fixed three-word mode has 42 units","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"36 three-word units","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"six two-word sentence tails","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"phrase units cover every source word exactly once in order","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"each sentence has six 3-word units plus one 2-word tail","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"word 41 is in the first phrase of sentence 3","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"manual sentence mode has six units","result":"PASS"}
+{"caseId":"TF01-segmentation","note":"sentence units each contain 20 words","result":"PASS"}
+{"caseId":"TF01-segmentation","result":"PASS","detail":"120 word units; 42 phrase units (36×3 + 6×2) with sentence breaks; 6 sentence units; exact anchors word41 Inside and word61 Mira"}
+{"caseId":"TF01-timing-table","note":"word at 120 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 120 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 120 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 120 WPM last onset precedes completion","result":"PASS","detail":"59.5"}
+{"caseId":"TF01-timing-table","note":"word at 240 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 240 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 240 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 240 WPM last onset precedes completion","result":"PASS","detail":"29.75"}
+{"caseId":"TF01-timing-table","note":"word at 360 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 360 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 360 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"word at 360 WPM last onset precedes completion","result":"PASS","detail":"19.833333333333332"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 120 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 120 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 120 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 120 WPM last onset precedes completion","result":"PASS","detail":"59"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 240 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 240 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 240 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 240 WPM last onset precedes completion","result":"PASS","detail":"29.5"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 360 WPM total scheduled duration","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 360 WPM counts 120 lexical words","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 360 WPM completion includes the final full dwell","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"phrase3 at 360 WPM last onset precedes completion","result":"PASS","detail":"19.666666666666668"}
+{"caseId":"TF01-timing-table","note":"word 61 onset is 15.000 s at 240 WPM","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"360 WPM word dwell is exactly 1/6 s","result":"PASS"}
+{"caseId":"TF01-timing-table","note":"360 WPM total is exactly 20 s in rational time","result":"PASS"}
+{"caseId":"TF01-timing-table","result":"PASS","detail":"word and phrase modes complete in 60/30/20 s at 120/240/360 WPM; final dwell included; 360 WPM exact rational 1/6 s and 20 s"}
+{"caseId":"TF01-holds-and-throughput","note":"240 WPM plus six 0.25 s sentence holds totals 31.5 s","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"planned WPM is 228.571428…","result":"PASS","detail":"228.57142857142858"}
+{"caseId":"TF01-holds-and-throughput","note":"active exposure throughput 228.571428… if every word is committed once","result":"PASS","detail":"228.57142857142858"}
+{"caseId":"TF01-holds-and-throughput","note":"unique completion throughput with a 10 s boundary pause is 173.493975…","result":"PASS","detail":"173.49397590361446"}
+{"caseId":"TF01-holds-and-throughput","note":"10 s deliberate boundary pause arithmetic fixture totals 41.5 s (no extra replay)","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"explicit zero-word rest contributes no words","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"explicit zero-word rest contributes 10 s","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"a schedule containing a zero-word rest still counts only its lexical word","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"zero-word rest adds its 10 s to the 0.25 s word dwell","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"rest schedule item carries the authored duration","result":"PASS"}
+{"caseId":"TF01-holds-and-throughput","note":"real pause run reaches completion","result":"PASS","detail":"complete"}
+{"caseId":"TF01-holds-and-throughput","note":"mid-dwell restart adds the paused 10 s plus the lost 0.05 s dwell (41.55 s)","result":"PASS","detail":"41.55"}
+{"caseId":"TF01-holds-and-throughput","note":"a real restart-dwell pause is not falsely reported as the 41.5 s analytical fixture","result":"PASS","detail":"41.55"}
+{"caseId":"TF01-holds-and-throughput","result":"PASS","detail":"31.5 s with six holds; planned/active 228.571428… WPM; analytical 10 s pause gives 41.5 s and 173.493975… unique WPM; real restart-dwell pause recorded separately"}
+{"caseId":"TF01-weighted-timing","note":"additive weights (2,1) give 0.5 s and 0.75 s at 240 WPM","result":"PASS"}
+{"caseId":"TF01-weighted-timing","note":"additive total is 1.25 s","result":"PASS"}
+{"caseId":"TF01-weighted-timing","note":"normalized equal-budget weights give 0.4 s and 0.6 s","result":"PASS"}
+{"caseId":"TF01-weighted-timing","note":"normalized total is 1.0 s","result":"PASS"}
+{"caseId":"TF01-weighted-timing","note":"additive and normalized totals remain distinct","result":"PASS","detail":"distinct"}
+{"caseId":"TF01-weighted-timing","result":"PASS","detail":"additive (0.5,0.75)=1.25 s vs normalized (0.4,0.6)=1.0 s for n=(1,3), w=(2,1), R=240"}
+{"caseId":"TF02-micro-corpus","note":"LF01 is ten UTF-8 bytes","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF01 is seven UTF-16 code units","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF01 is six Unicode scalar values","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF01 is five extended grapheme clusters","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF01 byte ranges are exact","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"precomposed and decomposed café keep distinct hashes","result":"PASS","detail":"distinct"}
+{"caseId":"TF02-micro-corpus","note":"precomposed source preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"decomposed source preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF05 preserves exact CRLF paragraph break","result":"PASS","detail":"CRLF"}
+{"caseId":"TF02-micro-corpus","note":"LF05 has three counted words under the fixture policy","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF06 markup is literal source text","result":"PASS","detail":"literal"}
+{"caseId":"TF02-micro-corpus","note":"plain mode shows literal markup without interpreting it","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF08 URL remains literal source text","result":"PASS","detail":"literal URL"}
+{"caseId":"TF02-micro-corpus","note":"LF03 abbreviations and decimal punctuation preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF03 fixture word policy counts eight whitespace tokens","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF04 apostrophe and hyphen preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF04 fixture word policy counts five whitespace tokens","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF07 ellipsis and curly quotation marks preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF07 fixture word policy counts seven whitespace tokens","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF13 leading/trailing whitespace, tab, NBSP and empty lines preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF13 has no false word count","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF14 long word is 80 ASCII characters","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF14 long URL is preserved","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"LF16 structured derivative is preserved as literal text","result":"PASS"}
+{"caseId":"TF02-micro-corpus","note":"structured importer is explicitly deferred","result":"PASS"}
+{"caseId":"TF02-micro-corpus","result":"PASS","detail":"LF01 byte/UTF-16/scalar/EGC oracle; LF02 dual encodings; LF05 CRLF + 3 words; LF06/LF08/LF16 literal; LF13 separators; LF14 long tokens"}
+{"caseId":"TF02-boundary-refusal","note":"valid scalar span [0,1) slices A","result":"PASS"}
+{"caseId":"TF02-boundary-refusal","note":"byte offset 6 inside the emoji is refused","result":"PASS","diagnostic":"field 'span': byte span [6,9) does not start/end on a UTF-8 scalar boundary","expectedField":"span","actualField":"span"}
+{"caseId":"TF02-boundary-refusal","note":"byte offset 3 is a scalar boundary but not an EGC boundary","result":"PASS","diagnostic":"field 'span': byte offset 3 is not an extended grapheme cluster boundary","expectedField":"span","actualField":"span"}
+{"caseId":"TF02-boundary-refusal","note":"reversed span refused","result":"PASS","diagnostic":"field 'span': invalid half-open byte span [5,4) for source length 10","expectedField":"span","actualField":"span"}
+{"caseId":"TF02-boundary-refusal","note":"out-of-bounds span refused","result":"PASS","diagnostic":"field 'span': invalid half-open byte span [0,11) for source length 10","expectedField":"span","actualField":"span"}
+{"caseId":"TF02-boundary-refusal","note":"byte offset 2 is an EGC boundary","result":"PASS"}
+{"caseId":"TF02-boundary-refusal","result":"PASS","detail":"invalid scalar/EGC slices, reversed spans and out-of-bounds spans refused with field diagnostics"}
+{"caseId":"TF02-bom-and-malformed","note":"BOM plus A is four bytes","result":"PASS"}
+{"caseId":"TF02-bom-and-malformed","note":"BOM is preserved as U+FEFF in the logical text","result":"PASS"}
+{"caseId":"TF02-bom-and-malformed","note":"BOM is not counted as a word","result":"PASS"}
+{"caseId":"TF02-bom-and-malformed","note":"malformed UTF-8 [0xc3,0x28] refused","result":"PASS","diagnostic":"field 'source': invalid UTF-8 bytes: The encoded data was not valid for encoding utf-8","expectedField":"source","actualField":"source"}
+{"caseId":"TF02-bom-and-malformed","note":"unpaired UTF-16 high surrogate refused at the adapter boundary","result":"PASS","diagnostic":"field 'source': string contains an unpaired surrogate","expectedField":"source","actualField":"source"}
+{"caseId":"TF02-bom-and-malformed","note":"empty source cannot claim a sentence structure","result":"PASS","diagnostic":"field 'sentenceSpans': expected a non-empty array of [start,end] byte spans","expectedField":"sentenceSpans","actualField":"sentenceSpans"}
+{"caseId":"TF02-bom-and-malformed","note":"empty source has no words","result":"PASS"}
+{"caseId":"TF02-bom-and-malformed","note":"empty source refuses timed segmentation","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-bom-and-malformed","note":"whitespace-only source has no words","result":"PASS"}
+{"caseId":"TF02-bom-and-malformed","result":"PASS","detail":"BOM preserved but not counted; malformed UTF-8, unpaired surrogate, empty and whitespace-only sources refused or left without timed units"}
+{"caseId":"TF02-locale-fallback","note":"LF09/japanese exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF09/japanese has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF09/japanese refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF09/japanese plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF09/thai exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF09/thai has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF09/thai refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF09/thai plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/mixed exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/mixed has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/mixed refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF10/mixed plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/bidi exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/bidi has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF10/bidi refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF10/bidi plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/arabic exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/arabic has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/arabic refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF11/arabic plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/indic exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/indic has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF11/indic refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF11/indic plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF12/default exact logical text preserved","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF12/default has no claimed timed segmentation","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF12/default refuses a timed word claim","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF02-locale-fallback","note":"LF12/default plain fallback is intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","note":"LF12 EGCs remain intact","result":"PASS"}
+{"caseId":"TF02-locale-fallback","result":"PASS","detail":"Japanese, Thai, mixed/bidi, Arabic, Indic and emoji fixtures preserve exact logical text and use plain/manual fallback; no false WPM claim"}
+{"caseId":"TF03-pause-position","note":"word 61 is displayed at 15.0 s","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"61 words are committed at word 61 onset","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"pause at 15.125 s keeps word 61 displayed","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"pause does not advance to the next scheduled word","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"pause consumes no additional text","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"pause cancels the pending advance","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"advancing the clock while paused does not advance the source","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"repeated paused queries consume no text","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"bookmark records the source byte anchor separately from coverage","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"resume preserves the current unit","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"reference restart-dwell holds the current unit for its full 0.25 s","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"resume does not skip the following word","result":"PASS"}
+{"caseId":"TF03-pause-position","note":"following word is newly committed once","result":"PASS"}
+{"caseId":"TF03-pause-position","result":"PASS","detail":"pause at 15.125 s holds word 61 and 61 covered words; paused clock advance consumes nothing; restart-dwell resume advances once to word 62"}
+{"caseId":"TF03-navigation-and-rate","note":"seek to word 41 displays Inside","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"seek retains previous coverage","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"step forward displays the next word the","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"repeated step forward displays house,","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"rate changes to 120 WPM at the effective time","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"rate-change event records the new rate","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"rate-change event records the effective logical time","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"current unit receives a fresh 0.5 s dwell at 120 WPM","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"next word appears after the new full dwell","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"old 240 WPM callback cannot advance the new schedule","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"live rate change restarts the current unit at the new rate","result":"PASS"}
+{"caseId":"TF03-navigation-and-rate","note":"live rate change advances after the new full dwell","result":"PASS","detail":"advanced"}
+{"caseId":"TF03-navigation-and-rate","result":"PASS","detail":"seek to word41 Inside, step to the/house,, 120 WPM restart-dwell 0.5 s, no stale 240 WPM callback; live rate change verified"}
+{"caseId":"TF03-mode-anchor","note":"anchor is word 42 the before mode change","result":"PASS"}
+{"caseId":"TF03-mode-anchor","note":"phrase mode presents the containing phrase","result":"PASS"}
+{"caseId":"TF03-mode-anchor","note":"containing-phrase replay does not inflate coverage","result":"PASS"}
+{"caseId":"TF03-mode-anchor","note":"replay from the phrase beginning is recorded explicitly","result":"PASS","detail":"replay"}
+{"caseId":"TF03-mode-anchor","note":"phrase unit keeps a meaningful source anchor","result":"PASS"}
+{"caseId":"TF03-mode-anchor","note":"previous anchor lies within the containing phrase span","result":"PASS","detail":"234"}
+{"caseId":"TF03-mode-anchor","note":"full text remains available with preceding and following context","result":"PASS","detail":"context"}
+{"caseId":"TF03-mode-anchor","note":"phrase transport continues from the containing phrase without reset or skip","result":"PASS"}
+{"caseId":"TF03-mode-anchor","result":"PASS","detail":"word-to-phrase change preserves anchor, replays containing phrase Inside the house, without new coverage, keeps full text and continues in order"}
+{"caseId":"TF03-end-and-coverage","note":"jump to end sets transport position to the end","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"end anchor is the source byte length","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"sequence position is at the end","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"coverage is not complete after a jump","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"jump does not fabricate coverage","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"explicit restart resets prior coverage then commits the first unit at onset","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"restart coverage contains only the first word","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"explicit restart returns to the first unit","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"explicit restart begins playback","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"sequence is not complete before the final dwell ends","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"sequence completes after the final full dwell","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"all 120 words are covered on normal completion","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"completed sequence consumes no additional source","result":"PASS"}
+{"caseId":"TF03-end-and-coverage","note":"completed sequence requires explicit restart","result":"PASS","diagnostic":"field 'status': completed sequence requires an explicit restart","expectedField":"status","actualField":"status"}
+{"caseId":"TF03-end-and-coverage","result":"PASS","detail":"jump to end is incomplete coverage; explicit restart resets coverage; normal completion waits for final dwell and does not auto-restart"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark records byte anchor 234","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark records the source revision","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark reloads under a different grouping","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark reloads under a different rate","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark reload presents the containing phrase","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"containing-unit replay is explicit","result":"PASS","detail":"replay"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark reload keeps the original text accessible","result":"PASS"}
+{"caseId":"TF03-bookmark-revision","note":"bookmark from another source revision is refused, not silently reused","result":"PASS","diagnostic":"field 'revision': bookmark source revision does not match the supplied source","expectedField":"revision","actualField":"revision"}
+{"caseId":"TF03-bookmark-revision","result":"PASS","detail":"bookmark stores source id/revision/byte anchor; reload under phrase mode and 120 WPM replays containing phrase; wrong revision refused"}
+{"caseId":"TF04-fake-clock","note":"A is presented at t=0","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"B is presented at the exact 250 ms deadline","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"fake clock reads exactly 0.25 s","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"C is presented at 500 ms","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"sequence completes after the final 250 ms dwell","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"all three units are covered","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"repeated state queries at the same logical time are idempotent","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"presentation order is A, B, C","result":"PASS"}
+{"caseId":"TF04-fake-clock","note":"on-time callbacks have zero lateness","result":"PASS"}
+{"caseId":"TF04-fake-clock","result":"PASS","detail":"exact injected deadlines A@0, B@0.25, C@0.5, completion@0.75; no wall-clock dependency; idempotent queries"}
+{"caseId":"TF04-delayed-callback","note":"late callback presents B rather than skipping it","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"B is presented at the actual delayed time 600 ms","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"A and B are committed; no unit is dropped","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"B intended onset is 250 ms","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"B actual onset is 600 ms","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"B lateness is 350 ms","result":"PASS","detail":"0.35"}
+{"caseId":"TF04-delayed-callback","note":"B still receives its full declared 250 ms dwell","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"B visibility is recorded at the logical boundary","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"C does not begin before 850 ms","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"C begins at 850 ms after B full dwell","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"sequence completes at 1.1 s after C full dwell","result":"PASS"}
+{"caseId":"TF04-delayed-callback","note":"complete required unit ordering is preserved","result":"PASS"}
+{"caseId":"TF04-delayed-callback","result":"PASS","detail":"A@0; B delivered at 600 ms instead of 250 ms and still presented; C earliest 850 ms; completion 1.1 s; no skipped units or catch-up burst"}
+{"caseId":"TF04-jitter-and-render-step","note":"jittered delivery presents B at 300 ms","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"jittered B lateness is 50 ms","result":"PASS","detail":"lateness"}
+{"caseId":"TF04-jitter-and-render-step","note":"C follows at 550 ms, one full dwell after B actual onset","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"jittered run completes at 800 ms","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"long render step presents B at 2.0 s","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"long render step does not skip B or burst C","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"C waits for B full dwell after the long step","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"C begins at 2.25 s","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","note":"long-step run completes at 2.5 s","result":"PASS"}
+{"caseId":"TF04-jitter-and-render-step","result":"PASS","detail":"jittered 50 ms late delivery and one 2 s render step preserve full dwells and unit order; no catch-up burst or hidden skip"}
+{"caseId":"TF04-stale-generation","note":"paused reader does not advance during a hidden interval","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"hidden interval consumes no text","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"cancelled reader ignores pending callbacks","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"cancelled status is retained","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"source replacement returns to an idle state","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"old callback cannot advance the replacement source","result":"PASS"}
+{"caseId":"TF04-stale-generation","note":"replacement source starts at its own first unit","result":"PASS"}
+{"caseId":"TF04-stale-generation","result":"PASS","detail":"pause/hidden interval, cancellation and source replacement invalidate pending callbacks; old generations cannot advance new state"}
+{"caseId":"TF05-cue-state","note":"byte anchor 20 is in sentence 2","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"cup state is active at anchor 20","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"doorway state is not active at anchor 20","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"no knock one-shot on state query","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"state is independent of rate/grouping","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"seek reaches sentence 3","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"seek does not replay the historical knock","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"regression to anchor 20 restores cup state","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"deliberate forward entry emits the knock once","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"knock is not repeated within the same instance","result":"PASS"}
+{"caseId":"TF05-cue-state","note":"a new instance permits one fresh knock","result":"PASS"}
+{"caseId":"TF05-cue-state","result":"PASS","detail":"doorway/cup state restored by anchor; seek does not replay one-shots; forward entry emits knock once per instance"}
+{"caseId":"TF05-narrative","note":"fixed narrative shows sentence 1 at t=0","result":"PASS"}
+{"caseId":"TF05-narrative","note":"fixed narrative shows sentence 2 at t=2","result":"PASS"}
+{"caseId":"TF05-narrative","note":"fixed narrative shows a rest at t=5","result":"PASS"}
+{"caseId":"TF05-narrative","note":"fixed narrative shows sentence 3 at t=6","result":"PASS"}
+{"caseId":"TF05-narrative","note":"fixed narrative is finished at t=8","result":"PASS"}
+{"caseId":"TF05-narrative","note":"seek to 6.5 shows the last sentence","result":"PASS"}
+{"caseId":"TF05-narrative","note":"seek to 6.5 does not replay the knock","result":"PASS"}
+{"caseId":"TF05-narrative","note":"expressive fragment does not claim reading coverage","result":"PASS"}
+{"caseId":"TF05-narrative","note":"expressive cues retain explicit IDs","result":"PASS"}
+{"caseId":"TF05-narrative","note":"expressive cues retain source provenance","result":"PASS","detail":"provenance"}
+{"caseId":"TF05-narrative","note":"narration mock maps 0.5 s to sentence 1","result":"PASS"}
+{"caseId":"TF05-narrative","note":"narration mock maps 2.5 s to sentence 2","result":"PASS"}
+{"caseId":"TF05-narrative","note":"narration mock maps 5.5 s to sentence 3","result":"PASS"}
+{"caseId":"TF05-narrative","note":"narration mock is inactive after its declared interval","result":"PASS"}
+{"caseId":"TF05-narrative","note":"non-overlapping exclusive cues are accepted","result":"PASS"}
+{"caseId":"TF05-narrative","note":"overlapping exclusive cues are refused","result":"PASS","diagnostic":"field 'cues': exclusive cues \"a\" and \"b\" overlap","expectedField":"cues","actualField":"cues"}
+{"caseId":"TF05-narrative","result":"PASS","detail":"fixed narrative 0/2/5/6/8 s, seek 6.5 without knock replay; expressive plan labels no coverage; narration mock PTS; exclusive-cue overlap refused"}
+{"caseId":"TF06-policy","note":"neutral plain surface is first","result":"PASS"}
+{"caseId":"TF06-policy","note":"no autoplay","result":"PASS"}
+{"caseId":"TF06-policy","note":"no motion is required","result":"PASS"}
+{"caseId":"TF06-policy","note":"timed content is not mandatory","result":"PASS"}
+{"caseId":"TF06-policy","note":"full text is independent of timing","result":"PASS"}
+{"caseId":"TF06-policy","note":"no per-word live announcement by default","result":"PASS"}
+{"caseId":"TF06-policy","note":"no color-only critical meaning","result":"PASS"}
+{"caseId":"TF06-policy","note":"control is listed: pause","result":"PASS","detail":"pause"}
+{"caseId":"TF06-policy","note":"control is listed: step-forward","result":"PASS","detail":"step-forward"}
+{"caseId":"TF06-policy","note":"control is listed: step-backward","result":"PASS","detail":"step-backward"}
+{"caseId":"TF06-policy","note":"control is listed: rewind","result":"PASS","detail":"rewind"}
+{"caseId":"TF06-policy","note":"control is listed: rate","result":"PASS","detail":"rate"}
+{"caseId":"TF06-policy","note":"control is listed: stop","result":"PASS","detail":"stop"}
+{"caseId":"TF06-policy","note":"control is listed: full-text","result":"PASS","detail":"full-text"}
+{"caseId":"TF06-policy","note":"semantic plain representation is the full source","result":"PASS"}
+{"caseId":"TF06-policy","note":"neutral fallback returns the full original text","result":"PASS"}
+{"caseId":"TF06-policy","note":"neutral fallback does not depend on timed state","result":"PASS"}
+{"caseId":"TF06-policy","note":"eight independent labelled controls are declared","result":"PASS"}
+{"caseId":"TF06-policy","note":"controls are independent and labelled","result":"PASS","detail":"contract"}
+{"caseId":"TF06-policy","note":"actualUi is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"actualLayout320CssPxAnd200Percent is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"actualContrastAgainstFinalComposite is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"actualScreenReader is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"humanFacingTimedPresentation is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"tf09VoluntaryUsability is NOT RUN","result":"PASS"}
+{"caseId":"TF06-policy","note":"accessibility status is reference policy only","result":"PASS"}
+{"caseId":"TF06-policy","result":"PASS","detail":"neutral text-only policy, full text independent of timing, labelled independent controls; actual UI/layout/contrast/screen-reader/human presentation NOT RUN"}
+{"caseId":"TF07-input-validation","note":"empty schedule refused","result":"PASS","diagnostic":"field 'units': a schedule requires at least one unit","expectedField":"units","actualField":"units"}
+{"caseId":"TF07-input-validation","note":"invalid rate refused: 0","result":"PASS","diagnostic":"field 'rate': reading rate must be positive, got 0","expectedField":"rate","actualField":"rate"}
+{"caseId":"TF07-input-validation","note":"invalid rate refused: -120","result":"PASS","diagnostic":"field 'rate': reading rate must be positive, got -120","expectedField":"rate","actualField":"rate"}
+{"caseId":"TF07-input-validation","note":"invalid rate refused: NaN","result":"PASS","diagnostic":"field 'rate': reading rate must be finite, got NaN","expectedField":"rate","actualField":"rate"}
+{"caseId":"TF07-input-validation","note":"invalid rate refused: Infinity","result":"PASS","diagnostic":"field 'rate': reading rate must be finite, got Infinity","expectedField":"rate","actualField":"rate"}
+{"caseId":"TF07-input-validation","note":"unknown segmentation mode refused","result":"PASS","diagnostic":"field 'mode': unsupported segmentation mode \"unknown\"","expectedField":"mode","actualField":"mode"}
+{"caseId":"TF07-input-validation","note":"unknown reading mode refused","result":"PASS","diagnostic":"field 'mode': unsupported reading mode \"unknown\"","expectedField":"mode","actualField":"mode"}
+{"caseId":"TF07-input-validation","note":"weight count mismatch refused","result":"PASS","diagnostic":"field 'weights': weights must match the unit count","expectedField":"weights","actualField":"weights"}
+{"caseId":"TF07-input-validation","note":"negative word position refused","result":"PASS","diagnostic":"field 'position': word index -1 is outside 0..120","expectedField":"position","actualField":"position"}
+{"caseId":"TF07-input-validation","note":"word position past the end refused","result":"PASS","diagnostic":"field 'position': word index 121 is outside 0..120","expectedField":"position","actualField":"position"}
+{"caseId":"TF07-input-validation","note":"unit position past the end refused","result":"PASS","diagnostic":"field 'position': unit index 999 is outside 0..120","expectedField":"position","actualField":"position"}
+{"caseId":"TF07-input-validation","note":"backward step at the first unit refused","result":"PASS","diagnostic":"field 'position': cannot step backward from the first unit","expectedField":"position","actualField":"position"}
+{"caseId":"TF07-input-validation","note":"zero rate refused at the reader boundary","result":"PASS","diagnostic":"field 'rate': reading rate must be positive, got 0","expectedField":"rate","actualField":"rate"}
+{"caseId":"TF07-input-validation","note":"unknown mode refused at the reader boundary","result":"PASS","diagnostic":"field 'mode': unsupported reading mode \"unknown\"","expectedField":"mode","actualField":"mode"}
+{"caseId":"TF07-input-validation","note":"unsupported replacement source is refused","result":"PASS","diagnostic":"field 'segmentation': timed segmentation is not supported for profile \"preserve-only\"; use plain/manual fallback","expectedField":"segmentation","actualField":"segmentation"}
+{"caseId":"TF07-input-validation","note":"refused replacement leaves the reader state unchanged","result":"PASS"}
+{"caseId":"TF07-missing-font-media","result":"DEFERRED","reason":"not applicable: the reference reader has no font, media, network or audio dependency; no fallback is exercised"}
+{"caseId":"TF07-input-validation","result":"PASS","detail":"empty/invalid text, nonpositive/nonfinite rate, unknown mode/count, invalid position and overlapping cues refused before evaluation; missing font/media not applicable"}
+{"caseId":"TF07-pending-callback","note":"cancellation while a callback is pending prevents advancement","result":"PASS"}
+{"caseId":"TF07-pending-callback","note":"cancellation consumes no additional units","result":"PASS"}
+{"caseId":"TF07-pending-callback","note":"replacement while a callback is pending invalidates the old generation","result":"PASS"}
+{"caseId":"TF07-pending-callback","note":"old callback cannot advance the replacement source","result":"PASS"}
+{"caseId":"TF07-pending-callback","note":"host stop terminates a paused reader","result":"FAIL","reason":"structural inequality: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'host-terminated'\n- 'cancelled'\n"}
+{"caseId":"TF07-host-stop","note":"host stop terminates presentation immediately","result":"FAIL","reason":"structural inequality: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'host-terminated'\n- 'cancelled'\n"}
+{"caseId":"TF08-save-reload","note":"restored field matches: sourceSha256","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: mode","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: rate","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: holds","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: status","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: currentIndex","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: anchorByte","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: sequenceComplete","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: endedBySeek","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: totalWords","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored field matches: coveredWordIndices","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored unit boundaries/order/lexical counts match","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"restored authored durations/schedule match","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"saved state from another revision is refused","result":"PASS","diagnostic":"field 'revision': saved source revision does not match the supplied source","expectedField":"revision","actualField":"revision"}
+{"caseId":"TF08-save-reload","note":"cue instance emits one forward-entry knock","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"cue state snapshot round-trips exactly","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"reloaded cue instance does not repeat the one-shot","result":"PASS"}
+{"caseId":"TF08-save-reload","note":"reloaded cue state restores the cup at anchor 20","result":"PASS"}
+{"caseId":"TF08-save-reload","result":"PASS","detail":"save/reload same source/mode/rate/policy reproduces source hash, boundaries, unit order, lexical counts, state and authored durations; cue state round-trips; wrong revision refused"}
+{"caseId":"TF08-logical-equivalence","note":"headless presentation count equals the semantic plan unit count","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 0 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 0 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 0 onset matches the authored schedule","result":"PASS","detail":"0 vs 0"}
+{"caseId":"TF08-logical-equivalence","note":"unit 1 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 1 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 1 onset matches the authored schedule","result":"PASS","detail":"0.25 vs 0.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 2 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 2 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 2 onset matches the authored schedule","result":"PASS","detail":"0.5 vs 0.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 3 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 3 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 3 onset matches the authored schedule","result":"PASS","detail":"0.75 vs 0.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 4 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 4 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 4 onset matches the authored schedule","result":"PASS","detail":"1 vs 1"}
+{"caseId":"TF08-logical-equivalence","note":"unit 5 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 5 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 5 onset matches the authored schedule","result":"PASS","detail":"1.25 vs 1.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 6 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 6 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 6 onset matches the authored schedule","result":"PASS","detail":"1.5 vs 1.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 7 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 7 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 7 onset matches the authored schedule","result":"PASS","detail":"1.75 vs 1.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 8 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 8 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 8 onset matches the authored schedule","result":"PASS","detail":"2 vs 2"}
+{"caseId":"TF08-logical-equivalence","note":"unit 9 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 9 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 9 onset matches the authored schedule","result":"PASS","detail":"2.25 vs 2.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 10 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 10 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 10 onset matches the authored schedule","result":"PASS","detail":"2.5 vs 2.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 11 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 11 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 11 onset matches the authored schedule","result":"PASS","detail":"2.75 vs 2.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 12 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 12 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 12 onset matches the authored schedule","result":"PASS","detail":"3 vs 3"}
+{"caseId":"TF08-logical-equivalence","note":"unit 13 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 13 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 13 onset matches the authored schedule","result":"PASS","detail":"3.25 vs 3.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 14 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 14 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 14 onset matches the authored schedule","result":"PASS","detail":"3.5 vs 3.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 15 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 15 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 15 onset matches the authored schedule","result":"PASS","detail":"3.75 vs 3.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 16 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 16 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 16 onset matches the authored schedule","result":"PASS","detail":"4 vs 4"}
+{"caseId":"TF08-logical-equivalence","note":"unit 17 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 17 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 17 onset matches the authored schedule","result":"PASS","detail":"4.25 vs 4.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 18 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 18 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 18 onset matches the authored schedule","result":"PASS","detail":"4.5 vs 4.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 19 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 19 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 19 onset matches the authored schedule","result":"PASS","detail":"4.75 vs 4.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 20 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 20 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 20 onset matches the authored schedule","result":"PASS","detail":"5 vs 5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 21 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 21 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 21 onset matches the authored schedule","result":"PASS","detail":"5.25 vs 5.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 22 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 22 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 22 onset matches the authored schedule","result":"PASS","detail":"5.5 vs 5.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 23 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 23 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 23 onset matches the authored schedule","result":"PASS","detail":"5.75 vs 5.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 24 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 24 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 24 onset matches the authored schedule","result":"PASS","detail":"6 vs 6"}
+{"caseId":"TF08-logical-equivalence","note":"unit 25 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 25 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 25 onset matches the authored schedule","result":"PASS","detail":"6.25 vs 6.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 26 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 26 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 26 onset matches the authored schedule","result":"PASS","detail":"6.5 vs 6.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 27 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 27 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 27 onset matches the authored schedule","result":"PASS","detail":"6.75 vs 6.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 28 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 28 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 28 onset matches the authored schedule","result":"PASS","detail":"7 vs 7"}
+{"caseId":"TF08-logical-equivalence","note":"unit 29 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 29 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 29 onset matches the authored schedule","result":"PASS","detail":"7.25 vs 7.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 30 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 30 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 30 onset matches the authored schedule","result":"PASS","detail":"7.5 vs 7.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 31 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 31 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 31 onset matches the authored schedule","result":"PASS","detail":"7.75 vs 7.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 32 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 32 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 32 onset matches the authored schedule","result":"PASS","detail":"8 vs 8"}
+{"caseId":"TF08-logical-equivalence","note":"unit 33 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 33 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 33 onset matches the authored schedule","result":"PASS","detail":"8.25 vs 8.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 34 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 34 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 34 onset matches the authored schedule","result":"PASS","detail":"8.5 vs 8.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 35 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 35 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 35 onset matches the authored schedule","result":"PASS","detail":"8.75 vs 8.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 36 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 36 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 36 onset matches the authored schedule","result":"PASS","detail":"9 vs 9"}
+{"caseId":"TF08-logical-equivalence","note":"unit 37 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 37 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 37 onset matches the authored schedule","result":"PASS","detail":"9.25 vs 9.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 38 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 38 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 38 onset matches the authored schedule","result":"PASS","detail":"9.5 vs 9.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 39 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 39 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 39 onset matches the authored schedule","result":"PASS","detail":"9.75 vs 9.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 40 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 40 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 40 onset matches the authored schedule","result":"PASS","detail":"10 vs 10"}
+{"caseId":"TF08-logical-equivalence","note":"unit 41 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 41 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 41 onset matches the authored schedule","result":"PASS","detail":"10.25 vs 10.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 42 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 42 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 42 onset matches the authored schedule","result":"PASS","detail":"10.5 vs 10.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 43 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 43 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 43 onset matches the authored schedule","result":"PASS","detail":"10.75 vs 10.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 44 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 44 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 44 onset matches the authored schedule","result":"PASS","detail":"11 vs 11"}
+{"caseId":"TF08-logical-equivalence","note":"unit 45 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 45 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 45 onset matches the authored schedule","result":"PASS","detail":"11.25 vs 11.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 46 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 46 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 46 onset matches the authored schedule","result":"PASS","detail":"11.5 vs 11.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 47 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 47 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 47 onset matches the authored schedule","result":"PASS","detail":"11.75 vs 11.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 48 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 48 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 48 onset matches the authored schedule","result":"PASS","detail":"12 vs 12"}
+{"caseId":"TF08-logical-equivalence","note":"unit 49 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 49 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 49 onset matches the authored schedule","result":"PASS","detail":"12.25 vs 12.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 50 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 50 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 50 onset matches the authored schedule","result":"PASS","detail":"12.5 vs 12.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 51 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 51 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 51 onset matches the authored schedule","result":"PASS","detail":"12.75 vs 12.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 52 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 52 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 52 onset matches the authored schedule","result":"PASS","detail":"13 vs 13"}
+{"caseId":"TF08-logical-equivalence","note":"unit 53 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 53 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 53 onset matches the authored schedule","result":"PASS","detail":"13.25 vs 13.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 54 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 54 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 54 onset matches the authored schedule","result":"PASS","detail":"13.5 vs 13.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 55 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 55 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 55 onset matches the authored schedule","result":"PASS","detail":"13.75 vs 13.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 56 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 56 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 56 onset matches the authored schedule","result":"PASS","detail":"14 vs 14"}
+{"caseId":"TF08-logical-equivalence","note":"unit 57 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 57 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 57 onset matches the authored schedule","result":"PASS","detail":"14.25 vs 14.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 58 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 58 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 58 onset matches the authored schedule","result":"PASS","detail":"14.5 vs 14.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 59 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 59 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 59 onset matches the authored schedule","result":"PASS","detail":"14.75 vs 14.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 60 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 60 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 60 onset matches the authored schedule","result":"PASS","detail":"15 vs 15"}
+{"caseId":"TF08-logical-equivalence","note":"unit 61 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 61 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 61 onset matches the authored schedule","result":"PASS","detail":"15.25 vs 15.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 62 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 62 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 62 onset matches the authored schedule","result":"PASS","detail":"15.5 vs 15.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 63 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 63 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 63 onset matches the authored schedule","result":"PASS","detail":"15.75 vs 15.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 64 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 64 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 64 onset matches the authored schedule","result":"PASS","detail":"16 vs 16"}
+{"caseId":"TF08-logical-equivalence","note":"unit 65 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 65 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 65 onset matches the authored schedule","result":"PASS","detail":"16.25 vs 16.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 66 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 66 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 66 onset matches the authored schedule","result":"PASS","detail":"16.5 vs 16.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 67 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 67 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 67 onset matches the authored schedule","result":"PASS","detail":"16.75 vs 16.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 68 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 68 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 68 onset matches the authored schedule","result":"PASS","detail":"17 vs 17"}
+{"caseId":"TF08-logical-equivalence","note":"unit 69 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 69 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 69 onset matches the authored schedule","result":"PASS","detail":"17.25 vs 17.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 70 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 70 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 70 onset matches the authored schedule","result":"PASS","detail":"17.5 vs 17.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 71 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 71 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 71 onset matches the authored schedule","result":"PASS","detail":"17.75 vs 17.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 72 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 72 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 72 onset matches the authored schedule","result":"PASS","detail":"18 vs 18"}
+{"caseId":"TF08-logical-equivalence","note":"unit 73 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 73 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 73 onset matches the authored schedule","result":"PASS","detail":"18.25 vs 18.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 74 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 74 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 74 onset matches the authored schedule","result":"PASS","detail":"18.5 vs 18.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 75 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 75 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 75 onset matches the authored schedule","result":"PASS","detail":"18.75 vs 18.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 76 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 76 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 76 onset matches the authored schedule","result":"PASS","detail":"19 vs 19"}
+{"caseId":"TF08-logical-equivalence","note":"unit 77 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 77 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 77 onset matches the authored schedule","result":"PASS","detail":"19.25 vs 19.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 78 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 78 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 78 onset matches the authored schedule","result":"PASS","detail":"19.5 vs 19.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 79 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 79 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 79 onset matches the authored schedule","result":"PASS","detail":"19.75 vs 19.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 80 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 80 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 80 onset matches the authored schedule","result":"PASS","detail":"20 vs 20"}
+{"caseId":"TF08-logical-equivalence","note":"unit 81 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 81 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 81 onset matches the authored schedule","result":"PASS","detail":"20.25 vs 20.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 82 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 82 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 82 onset matches the authored schedule","result":"PASS","detail":"20.5 vs 20.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 83 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 83 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 83 onset matches the authored schedule","result":"PASS","detail":"20.75 vs 20.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 84 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 84 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 84 onset matches the authored schedule","result":"PASS","detail":"21 vs 21"}
+{"caseId":"TF08-logical-equivalence","note":"unit 85 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 85 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 85 onset matches the authored schedule","result":"PASS","detail":"21.25 vs 21.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 86 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 86 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 86 onset matches the authored schedule","result":"PASS","detail":"21.5 vs 21.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 87 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 87 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 87 onset matches the authored schedule","result":"PASS","detail":"21.75 vs 21.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 88 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 88 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 88 onset matches the authored schedule","result":"PASS","detail":"22 vs 22"}
+{"caseId":"TF08-logical-equivalence","note":"unit 89 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 89 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 89 onset matches the authored schedule","result":"PASS","detail":"22.25 vs 22.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 90 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 90 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 90 onset matches the authored schedule","result":"PASS","detail":"22.5 vs 22.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 91 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 91 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 91 onset matches the authored schedule","result":"PASS","detail":"22.75 vs 22.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 92 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 92 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 92 onset matches the authored schedule","result":"PASS","detail":"23 vs 23"}
+{"caseId":"TF08-logical-equivalence","note":"unit 93 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 93 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 93 onset matches the authored schedule","result":"PASS","detail":"23.25 vs 23.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 94 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 94 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 94 onset matches the authored schedule","result":"PASS","detail":"23.5 vs 23.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 95 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 95 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 95 onset matches the authored schedule","result":"PASS","detail":"23.75 vs 23.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 96 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 96 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 96 onset matches the authored schedule","result":"PASS","detail":"24 vs 24"}
+{"caseId":"TF08-logical-equivalence","note":"unit 97 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 97 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 97 onset matches the authored schedule","result":"PASS","detail":"24.25 vs 24.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 98 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 98 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 98 onset matches the authored schedule","result":"PASS","detail":"24.5 vs 24.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 99 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 99 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 99 onset matches the authored schedule","result":"PASS","detail":"24.75 vs 24.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 100 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 100 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 100 onset matches the authored schedule","result":"PASS","detail":"25 vs 25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 101 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 101 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 101 onset matches the authored schedule","result":"PASS","detail":"25.25 vs 25.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 102 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 102 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 102 onset matches the authored schedule","result":"PASS","detail":"25.5 vs 25.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 103 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 103 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 103 onset matches the authored schedule","result":"PASS","detail":"25.75 vs 25.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 104 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 104 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 104 onset matches the authored schedule","result":"PASS","detail":"26 vs 26"}
+{"caseId":"TF08-logical-equivalence","note":"unit 105 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 105 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 105 onset matches the authored schedule","result":"PASS","detail":"26.25 vs 26.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 106 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 106 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 106 onset matches the authored schedule","result":"PASS","detail":"26.5 vs 26.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 107 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 107 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 107 onset matches the authored schedule","result":"PASS","detail":"26.75 vs 26.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 108 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 108 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 108 onset matches the authored schedule","result":"PASS","detail":"27 vs 27"}
+{"caseId":"TF08-logical-equivalence","note":"unit 109 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 109 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 109 onset matches the authored schedule","result":"PASS","detail":"27.25 vs 27.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 110 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 110 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 110 onset matches the authored schedule","result":"PASS","detail":"27.5 vs 27.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 111 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 111 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 111 onset matches the authored schedule","result":"PASS","detail":"27.75 vs 27.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 112 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 112 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 112 onset matches the authored schedule","result":"PASS","detail":"28 vs 28"}
+{"caseId":"TF08-logical-equivalence","note":"unit 113 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 113 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 113 onset matches the authored schedule","result":"PASS","detail":"28.25 vs 28.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 114 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 114 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 114 onset matches the authored schedule","result":"PASS","detail":"28.5 vs 28.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 115 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 115 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 115 onset matches the authored schedule","result":"PASS","detail":"28.75 vs 28.75"}
+{"caseId":"TF08-logical-equivalence","note":"unit 116 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 116 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 116 onset matches the authored schedule","result":"PASS","detail":"29 vs 29"}
+{"caseId":"TF08-logical-equivalence","note":"unit 117 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 117 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 117 onset matches the authored schedule","result":"PASS","detail":"29.25 vs 29.25"}
+{"caseId":"TF08-logical-equivalence","note":"unit 118 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 118 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 118 onset matches the authored schedule","result":"PASS","detail":"29.5 vs 29.5"}
+{"caseId":"TF08-logical-equivalence","note":"unit 119 text matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 119 lexical count matches the plan","result":"PASS"}
+{"caseId":"TF08-logical-equivalence","note":"unit 119 onset matches the authored schedule","result":"PASS","detail":"29.75 vs 29.75"}
+{"caseId":"TF08-logical-equivalence","note":"logical completion covers all source words","result":"PASS"}
+{"caseId":"TF08-actual-ui-equivalence","result":"DEFERRED","reason":"no graphical reader or browser UI is implemented or authorized in this reference commission; only the logical semantic plan is compared"}
+{"caseId":"TF08-logical-equivalence","result":"PASS","detail":"headless trace matches the semantic plan in unit order, text, lexical counts and authored onsets; actual UI equivalence NOT RUN"}
+{"caseId":"TF09-voluntary-usability","result":"DEFERRED","reason":"requires technical and presentation review plus separate authorization and informed consent; no participant, no human trial, no efficacy claim in this commission"}
+{"caseId":"TF09-deferred-accounting","note":"TF09 remains NOT RUN","result":"PASS"}
+{"caseId":"TF09-deferred-accounting","result":"PASS","detail":"TF09 recorded as DEFERRED/NOT RUN; no participant data, no comfort/comprehension/efficacy inference"}

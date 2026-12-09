@@ -73,57 +73,125 @@ function validateSpans(spans, byteLength, byteToChar) {
   });
 }
 
+export const MAX_SOURCE_BYTES = 1024 * 1024;
+export const SUPPORTED_TIMED_PROFILE = 'ascii-whitespace-en';
+
+// A02: the declared profile is an ASCII/English whitespace profile. A leading
+// BOM is tolerated because TF02 requires it to be preserved as source bytes and
+// not counted as a word; every other scalar must be printable ASCII or one of
+// the three authored separators. This is not a universal text-domain claim.
+function isAsciiProfileText(text) {
+  let start = 0;
+  if (text.startsWith('\ufeff')) start = 1;
+  for (let i = start; i < text.length; i++) {
+    const cp = text.codePointAt(i);
+    const ch = String.fromCodePoint(cp);
+    if (cp > 0x7f) return false;
+    if (cp === 0x7f) return false;
+    if (cp < 0x20 && ch !== '\t' && ch !== '\n' && ch !== '\r') return false;
+    i += ch.length - 1;
+  }
+  return true;
+}
+
+function deepFreeze(value) {
+  if (value !== null && typeof value === 'object' && !Object.isFrozen(value)) {
+    Object.freeze(value);
+    for (const child of Object.values(value)) deepFreeze(child);
+  }
+  return value;
+}
+
 export class SourceDocument {
+  #id;
+  #revision;
+  #bytes;
+  #text;
+  #sha256;
+  #byteLength;
+  #locale;
+  #direction;
+  #profile;
+  #provenance;
+  #charToByte;
+  #byteToChar;
+  #sentenceSpans;
+  #egcBoundaries = null;
+
   constructor({ id, revision, bytes, locale = 'en', direction = 'ltr', profile = 'preserve-only', sentenceSpans = null, provenance = null }) {
     if (typeof id !== 'string' || id.length === 0) fail('id', 'source id must be a non-empty string');
     if (typeof revision !== 'string' || revision.length === 0) fail('revision', 'source revision must be a non-empty string');
     if (!(bytes instanceof Uint8Array)) fail('bytes', `expected a Uint8Array, got ${typeof bytes}`);
-    this.id = id;
-    this.revision = revision;
-    this.bytes = Uint8Array.from(bytes);
-    this.text = decodeUtf8Strict(this.bytes);
-    this.sha256 = createHash('sha256').update(this.bytes).digest('hex');
-    this.byteLength = this.bytes.length;
-    this.locale = locale;
-    this.direction = direction;
-    this.profile = profile;
-    this.provenance = provenance;
-    const maps = buildMaps(this.text);
-    this.charToByte = maps.charToByte;
-    this.byteToChar = maps.byteToChar;
-    if (maps.byteLength !== this.byteLength) fail('source', `decoded byte length ${maps.byteLength} does not match source bytes ${this.byteLength}`);
-    this.sentenceSpans = sentenceSpans ? validateSpans(sentenceSpans, this.byteLength, this.byteToChar) : null;
+    // A03: refuse before copying, decoding or constructing offset maps.
+    if (bytes.length > MAX_SOURCE_BYTES) {
+      fail('bytes', `source length ${bytes.length} exceeds the ${MAX_SOURCE_BYTES}-byte reference limit`);
+    }
+    this.#id = id;
+    this.#revision = revision;
+    this.#bytes = Uint8Array.from(bytes);
+    this.#text = decodeUtf8Strict(this.#bytes);
+    this.#sha256 = createHash('sha256').update(this.#bytes).digest('hex');
+    this.#byteLength = this.#bytes.length;
+    this.#locale = locale;
+    this.#direction = direction;
+    this.#profile = profile;
+    this.#provenance = provenance === null ? null : deepFreeze(JSON.parse(JSON.stringify(provenance)));
+    const maps = buildMaps(this.#text);
+    this.#charToByte = Object.freeze(maps.charToByte);
+    this.#byteToChar = maps.byteToChar;
+    if (maps.byteLength !== this.#byteLength) fail('source', `decoded byte length ${maps.byteLength} does not match source bytes ${this.#byteLength}`);
+    this.#sentenceSpans = sentenceSpans
+      ? Object.freeze(validateSpans(sentenceSpans, this.#byteLength, this.#byteToChar).map((span) => Object.freeze(span)))
+      : null;
   }
 
-  isScalarBoundary(byteOffset) { return this.byteToChar.has(byteOffset); }
+  get id() { return this.#id; }
+  get revision() { return this.#revision; }
+  get text() { return this.#text; }
+  get sha256() { return this.#sha256; }
+  get byteLength() { return this.#byteLength; }
+  get locale() { return this.#locale; }
+  get direction() { return this.#direction; }
+  get profile() { return this.#profile; }
+  get provenance() { return this.#provenance; }
+  get sentenceSpans() { return this.#sentenceSpans; }
+  get charToByte() { return this.#charToByte; }
 
-  isEgcBoundary(byteOffset) { return this.egcBoundaries().has(byteOffset); }
+  // Defensive copy: callers may inspect bytes but cannot mutate authoritative source state.
+  get bytes() { return Uint8Array.from(this.#bytes); }
 
-  egcBoundaries() {
-    if (this._egcBoundaries) return this._egcBoundaries;
+  isScalarBoundary(byteOffset) { return this.#byteToChar.has(byteOffset); }
+
+  isEgcBoundary(byteOffset) { return this.#ensureEgcBoundaries().has(byteOffset); }
+
+  #ensureEgcBoundaries() {
+    if (this.#egcBoundaries) return this.#egcBoundaries;
     const segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
-    const set = new Set([0, this.byteLength]);
-    for (const part of segmenter.segment(this.text)) {
-      const startByte = this.charToByte[part.index];
-      const endByte = this.charToByte[part.index + part.segment.length];
+    const set = new Set([0, this.#byteLength]);
+    for (const part of segmenter.segment(this.#text)) {
+      const startByte = this.#charToByte[part.index];
+      const endByte = this.#charToByte[part.index + part.segment.length];
       if (startByte !== null && startByte !== undefined) set.add(startByte);
       if (endByte !== null && endByte !== undefined) set.add(endByte);
     }
-    this._egcBoundaries = set;
+    this.#egcBoundaries = set;
     return set;
   }
 
+  // Defensive copy: mutating the returned set cannot change source identity.
+  egcBoundaries() { return new Set(this.#ensureEgcBoundaries()); }
+
   sliceBytes(start, end) {
     if (!Number.isInteger(start) || !Number.isInteger(end)) fail('span', 'byte offsets must be integers');
-    if (start < 0 || end > this.byteLength || start > end) fail('span', `invalid half-open byte span [${start},${end}) for source length ${this.byteLength}`);
+    if (start < 0 || end > this.#byteLength || start > end) fail('span', `invalid half-open byte span [${start},${end}) for source length ${this.#byteLength}`);
     if (!this.isScalarBoundary(start) || !this.isScalarBoundary(end)) fail('span', `byte span [${start},${end}) does not start/end on a UTF-8 scalar boundary`);
-    return Buffer.from(this.bytes.slice(start, end));
+    return Buffer.from(this.#bytes.slice(start, end));
   }
 
   sliceText(start, end) {
     if (!Number.isInteger(start) || !Number.isInteger(end)) fail('span', 'byte offsets must be integers');
     if (!this.isScalarBoundary(start) || !this.isScalarBoundary(end)) fail('span', `byte span [${start},${end}) does not start/end on a UTF-8 scalar boundary`);
-    return this.text.slice(this.byteToChar.get(start), this.byteToChar.get(end));
+    return this.#text.slice(this.#byteToChar.get(start), this.#byteToChar.get(end));
   }
 
   assertEgcBoundary(byteOffset) {
@@ -140,6 +208,8 @@ export function tokenizeWords(doc) {
   const text = doc.text;
   const tokens = [];
   let i = 0;
+  // A02/TF02: a leading BOM is preserved in source bytes but is not a word.
+  if (text.startsWith('\ufeff')) i = 1;
   while (i < text.length) {
     const ch = String.fromCodePoint(text.codePointAt(i));
     if (/\s/u.test(ch)) { i += ch.length; continue; }
@@ -172,8 +242,9 @@ export function countedWords(doc) {
 }
 
 export function supportsTimedSegmentation(doc) {
-  if (doc.profile !== 'ascii-whitespace-en') return false;
+  if (doc.profile !== SUPPORTED_TIMED_PROFILE) return false;
   if (!doc.sentenceSpans) return false;
+  if (!isAsciiProfileText(doc.text)) return false;
   return tokenizeWords(doc).every((t) => t.lexical);
 }
 
