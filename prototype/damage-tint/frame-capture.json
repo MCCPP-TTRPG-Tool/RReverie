@@ -1,0 +1,139 @@
+{
+  "sourceSha256": "21b48c7238906aeaf81346192fec138aa2e7892189a5574309f90eef54f5ef0c",
+  "node": "v24.15.0",
+  "runs": [
+    {
+      "name": "800x560-60",
+      "width": 800,
+      "height": 560,
+      "interval": 16.666666666666668,
+      "expected": 650,
+      "captured": 650,
+      "manifestSha256": "eacda16817a686b212fe776755a714baeb35a0c91901dddaf6c8e8cd7089e9bd",
+      "verification": {
+        "decodedFrames": 650,
+        "allPngHashesMatch": true,
+        "sampleX": 80,
+        "sampleY": 210,
+        "rgb": {
+          "0": [
+            134,
+            157,
+            158
+          ],
+          "19": [
+            134,
+            157,
+            158
+          ],
+          "36": [
+            141,
+            131,
+            133
+          ],
+          "88": [
+            134,
+            157,
+            158
+          ],
+          "139": [
+            140,
+            134,
+            136
+          ],
+          "142": [
+            134,
+            157,
+            158
+          ],
+          "156": [
+            134,
+            157,
+            158
+          ],
+          "240": [
+            141,
+            130,
+            133
+          ],
+          "287": [
+            134,
+            157,
+            158
+          ]
+        }
+      }
+    },
+    {
+      "name": "390x660-60",
+      "width": 390,
+      "height": 660,
+      "interval": 16.666666666666668,
+      "expected": 430,
+      "captured": 430,
+      "manifestSha256": "9418adfbe0df5a4026d1a252408485b042c0818d731c2bb8481b3c4b3e747e5c",
+      "verification": {
+        "decodedFrames": 430,
+        "allPngHashesMatch": true,
+        "sampleX": 32,
+        "sampleY": 210,
+        "rgb": {
+          "0": [
+            134,
+            157,
+            158
+          ],
+          "19": [
+            134,
+            157,
+            158
+          ],
+          "36": [
+            141,
+            131,
+            133
+          ],
+          "88": [
+            134,
+            157,
+            158
+          ],
+          "139": [
+            140,
+            134,
+            136
+          ],
+          "142": [
+            134,
+            157,
+            158
+          ],
+          "156": [
+            134,
+            157,
+            158
+          ],
+          "240": [
+            141,
+            130,
+            133
+          ],
+          "287": [
+            134,
+            157,
+            158
+          ]
+        }
+      }
+    }
+  ],
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "HeadlessChrome/159.0.8154.59",
+    "revision": "@feb46ee808abee961e9321277b70b55697d3f8ad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.59 Safari/537.36",
+    "jsVersion": "15.9.128.52"
+  },
+  "diagnosticDecoder": "ffmpeg version n9.0.2-982-g836df4e858-20261126",
+  "screening": "PENDING — licensed temporal and spatial analyzer not run; live preview withheld"
+}
