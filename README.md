@@ -26,3 +26,9 @@ RReverie remains standalone until evidence justifies an integration or consolida
 
 The project must support static and conventional reading alternatives, pause/skip, reduced motion and independently controlled visual intensity. No prototype may claim medical fidelity or photosensitivity safety without appropriate evidence.
 
+## Branches
+
+`main` holds the closed T01–T32 research campaign described above. Later work sits on two branches that are not merged into `main`; which line continues is an open owner decision. Each branches from the current tip of `main`, and they share no commits beyond it.
+
+- `prototype/exploratory` (124 commits ahead of `main`, last commit 2026-12-06): the owner-authorized exploratory application campaign. `prototype/index.html` is a single offline HTML application built over milestones A01–A08 and B01–B09, with tests (`prototype/test-lens.cjs`, `prototype/test-browser.py`), per-milestone evidence in `prototype/evidence/` (B07–D06), `docs/PRE_SPEC.md` and `docs/CODEX_HANDOFF.md`. Its own status: conditional finish, 29/29 preparation milestones, not production readiness; formal acceptance 0/6 experiments and 0/14 scenarios.
+- `review/e04-reference-r1` (8 commits ahead of `main`, last commit 2026-12-08): the owner-commissioned reference test laboratory `experiments/lab/` (Node standard-library tests, no dependencies). It holds the M0 preflight, E01 G01–G03 visual reference evaluators with a restricted SVG adapter and generated artifacts (all UNASSESSED for pattern screening), and the E04 timed-text reference instrument with its R1 remediation. Its history includes the earlier review branches `review/e01-g01g02`, `review/e01-g01g02-r1`, `review/e01-g03`, `review/e01-g03-c` and `review/e04-reference`; `review/e04-reference-r1-draft` keeps a failed R1 draft outside it.
