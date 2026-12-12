@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "motif-A",
+  "kind": "polygon",
+  "vertices": [
+    [0.25, 0.02],
+    [0.45, 0.06],
+    [0.32, 0.14]
+  ],
+  "vertexOrder": "given",
+  "fill": { "colorSpace": "linear-srgb", "rgba": [0.5, 0.5, 0.5, 1.0] },
+  "note": "E01 G01 original closed triangle in y-up design units, within the C6/D6 base wedge. Numeric fixture only; never rendered for human viewing under this commission."
+}

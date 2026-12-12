@@ -1,0 +1,19 @@
+{
+  "runId": "2026-12-07T08-28-56-e01-g01g02",
+  "suite": "g03",
+  "baseline": "9f81a39417270fc185b156307d5b8a278c06ec1f",
+  "branch": "review/e01-g03",
+  "scope": "E01 G03 static visual delivery and utility (owner commission 2026-12-07); static SVG + local raster comparison only; no animation, feedback, media, text or integration",
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "runner": "node:test (built-in), no third-party dependencies",
+  "commands": [
+    "node --test experiments/lab/tests/e01.test.mjs experiments/lab/tests/harness.test.mjs experiments/lab/tests/mutations.test.mjs"
+  ],
+  "dependenciesInstalled": false
+}

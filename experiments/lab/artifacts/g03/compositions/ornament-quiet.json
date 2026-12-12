@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 2,
+  "layerOrder": [
+    "outer",
+    "mid",
+    "core"
+  ],
+  "occurrences": [
+    {
+      "id": "outer",
+      "motifId": "motif-hex",
+      "motifRevision": 1,
+      "operator": "orbit-C",
+      "symmetryN": 8,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 1.1,
+      "schedule": []
+    },
+    {
+      "id": "mid",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "orbit-C",
+      "symmetryN": 6,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 15,
+      "rate0DegPerSec": 0,
+      "scale": 0.6,
+      "schedule": []
+    },
+    {
+      "id": "core",
+      "motifId": "motif-hex",
+      "motifRevision": 1,
+      "operator": "none",
+      "symmetryN": null,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 0.24,
+      "schedule": []
+    }
+  ],
+  "motifs": [
+    [
+      "motif-A@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.25,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-B@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-K@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.42,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-hex@1",
+      {
+        "kind": "regular-polygon",
+        "n": 6,
+        "circumradius": 0.5
+      }
+    ]
+  ]
+}

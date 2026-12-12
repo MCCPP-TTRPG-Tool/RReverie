@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "layerOrder": [
+    "k",
+    "k-inner"
+  ],
+  "occurrences": [
+    {
+      "id": "k",
+      "motifId": "motif-K",
+      "motifRevision": 1,
+      "operator": "orbit-D",
+      "symmetryN": 12,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 1,
+      "schedule": []
+    },
+    {
+      "id": "k-inner",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "orbit-D",
+      "symmetryN": 12,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 7.5,
+      "rate0DegPerSec": 0,
+      "scale": 0.5,
+      "schedule": []
+    }
+  ],
+  "motifs": [
+    [
+      "motif-A@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.25,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-B@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-K@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.42,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-hex@1",
+      {
+        "kind": "regular-polygon",
+        "n": 6,
+        "circumradius": 0.5
+      }
+    ]
+  ]
+}

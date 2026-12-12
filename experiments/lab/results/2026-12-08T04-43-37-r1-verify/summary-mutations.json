@@ -1,0 +1,109 @@
+{
+  "runId": "2026-12-08T04-43-40-e01-g01g02",
+  "suite": "mutations",
+  "scope": "D05 bounded mutation experiments MT01-MT11 (isolated temp copies; committed sources unmodified)",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 23,
+    "fail": 0,
+    "refused": 0,
+    "deferred": 0,
+    "totalChecks": 23
+  },
+  "deferred": [],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "D05-mutation-inventory",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT01",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT01",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT02",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT02",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT03",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT03",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT04",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT04",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT05",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT05",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT06",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT06",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT07",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT07",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT08",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT08",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT09",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT09",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT10",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT10",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT11",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT11",
+      "result": "PASS"
+    }
+  ]
+}

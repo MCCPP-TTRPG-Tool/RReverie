@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "layerOrder": [
+    "ring1",
+    "ring2",
+    "ring3",
+    "ring4"
+  ],
+  "occurrences": [
+    {
+      "id": "ring1",
+      "motifId": "motif-hex",
+      "motifRevision": 1,
+      "operator": "orbit-D",
+      "symmetryN": 8,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 1.05,
+      "schedule": []
+    },
+    {
+      "id": "ring2",
+      "motifId": "motif-hex",
+      "motifRevision": 1,
+      "operator": "orbit-C",
+      "symmetryN": 8,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 22.5,
+      "rate0DegPerSec": 0,
+      "scale": 0.72,
+      "schedule": []
+    },
+    {
+      "id": "ring3",
+      "motifId": "motif-A",
+      "motifRevision": 1,
+      "operator": "orbit-C",
+      "symmetryN": 6,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 0.42,
+      "schedule": []
+    },
+    {
+      "id": "ring4",
+      "motifId": "motif-hex",
+      "motifRevision": 1,
+      "operator": "none",
+      "symmetryN": null,
+      "instanceOrder": "rotations-then-reflections",
+      "phase0Deg": 0,
+      "rate0DegPerSec": 0,
+      "scale": 0.18,
+      "schedule": []
+    }
+  ],
+  "motifs": [
+    [
+      "motif-A@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.25,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-B@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-K@1",
+      {
+        "kind": "polygon",
+        "vertices": [
+          [
+            0.42,
+            0.02
+          ],
+          [
+            0.45,
+            0.06
+          ],
+          [
+            0.32,
+            0.14
+          ]
+        ]
+      }
+    ],
+    [
+      "motif-hex@1",
+      {
+        "kind": "regular-polygon",
+        "n": 6,
+        "circumradius": 0.5
+      }
+    ]
+  ]
+}

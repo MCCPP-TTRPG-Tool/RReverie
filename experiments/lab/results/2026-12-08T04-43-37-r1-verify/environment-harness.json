@@ -1,0 +1,19 @@
+{
+  "runId": "2026-12-08T04-43-38-e01-g01g02",
+  "suite": "harness",
+  "baseline": "1b0bd840dcc5e37961e903f2c7dd0e23b357b67c",
+  "branch": "review/e01-g01g02-r1",
+  "scope": "R1 harness self-tests C01-C05 + MT12 equivalent + E03 reproduction attempt",
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "runner": "node:test (built-in), no third-party dependencies",
+  "commands": [
+    "node --test experiments/lab/tests/e01.test.mjs experiments/lab/tests/harness.test.mjs experiments/lab/tests/mutations.test.mjs"
+  ],
+  "dependenciesInstalled": false
+}

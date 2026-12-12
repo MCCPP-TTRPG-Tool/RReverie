@@ -1,0 +1,30 @@
+{
+  "runId": "2026-12-08T04-43-46-e01-g01g02",
+  "suite": "e04",
+  "baseline": "ffec76669d3ed0585d8aa5335dc8832f1a762105",
+  "branch": "review/e04-reference",
+  "scope": "E04 independent timed-text reference instrument: source fidelity, segmentation, explicit reading rates, fake clock, pause/seek/rate/mode transport, delayed callback, cue mock, failure/refusal, save/reload; no UI, human trial, audio or visual integration",
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "runner": "node:test (built-in), no third-party dependencies",
+  "commands": [
+    "node --test experiments/lab/tests/e04.test.mjs"
+  ],
+  "dependenciesInstalled": false,
+  "fixtures": "fixtures/e04/fixture-manifest.json",
+  "fixtureSha256": {
+    "tf01": "4951581e48389e949adf20a8e9b8579ea2619d79dd79f09844867057fc9450ae",
+    "tf05": "ab1ec0e02623c2722e8496d06a43070a1f1b7eafb991fc9a02b9df4332a12195",
+    "lfCorpus": "20892e767c53ab7781576f3dcad9a57b70ac9457b87a29fe1bfee9bffa6da540"
+  },
+  "deferredScope": [
+    "TF07-missing-font-media",
+    "TF08-actual-ui-equivalence",
+    "TF09-voluntary-usability"
+  ]
+}

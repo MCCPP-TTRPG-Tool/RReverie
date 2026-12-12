@@ -1,0 +1,63 @@
+{"caseId":"C01-adversarial-length","note":"actual longer than expected","result":"REFUSED","reason":"incompatible vector lengths: actual 4 vs expected 3","noPassPossible":true}
+{"caseId":"C01-adversarial-nan-expected","note":"NaN expected","result":"REFUSED","reason":"field 'expected': all components must be finite numbers, got null in [null]","noPassPossible":true}
+{"caseId":"C01-adversarial-nan-actual","note":"NaN actual","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got null in [null]","noPassPossible":true}
+{"caseId":"C01-adversarial-inf-actual","note":"Infinite actual","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got null in [null]","noPassPossible":true}
+{"caseId":"C01-adversarial-inf-expected","note":"Infinite expected","result":"REFUSED","reason":"field 'expected': all components must be finite numbers, got null in [null]","noPassPossible":true}
+{"caseId":"C01-adversarial-neg-tol","note":"negative tolerance","result":"REFUSED","reason":"field 'tolerance': must be a finite nonnegative number, got -1","noPassPossible":true}
+{"caseId":"C01-adversarial-nan-tol","note":"NaN tolerance","result":"REFUSED","reason":"field 'tolerance': must be a finite nonnegative number, got null","noPassPossible":true}
+{"caseId":"C01-adversarial-inf-tol","note":"Infinite tolerance","result":"REFUSED","reason":"field 'tolerance': must be a finite nonnegative number, got null","noPassPossible":true}
+{"caseId":"C01-adversarial-missing-tol","note":"missing tolerance","result":"REFUSED","reason":"field 'tolerance': must be a finite nonnegative number, got undefined","noPassPossible":true}
+{"caseId":"C01-adversarial-shape","note":"scalar vs array","result":"REFUSED","reason":"incompatible shapes: actual scalar vs expected array","noPassPossible":true}
+{"caseId":"C01-adversarial-shape2","note":"array vs scalar","result":"REFUSED","reason":"incompatible shapes: actual array vs expected scalar","noPassPossible":true}
+{"caseId":"C01-adversarial-matrix","note":"ragged matrix","result":"REFUSED","reason":"malformed matrix: expected exact 2x2 numeric arrays, got actual=[[1,2],[3]] expected=[[1,0],[0,1]]","noPassPossible":true}
+{"caseId":"C01-adversarial-matrix2","note":"flat array where matrix required","result":"REFUSED","reason":"malformed matrix: expected exact 2x2 numeric arrays, got actual=[1,2,3,4] expected=[[1,0],[0,1]]","noPassPossible":true}
+{"caseId":"C01-adversarial-matrix3","note":"NaN matrix cell [2x2 matrix, row-major]","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got null in [null,0,0,1]","noPassPossible":true}
+{"caseId":"C01-adversarial-string","note":"string actual","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got \"x\" in [\"x\"]","noPassPossible":true}
+{"caseId":"C01-adversarial-probes","note":"every malformed comparison input is refused","result":"PASS","detail":"[{\"label\":\"length-mismatch\",\"outcome\":\"refused\"},{\"label\":\"nan-expected\",\"outcome\":\"refused\"},{\"label\":\"nan-actual\",\"outcome\":\"refused\"},{\"label\":\"inf-actual\",\"outcome\":\"refused\"},{\"label\":\"inf-expected\",\"outcome\":\"refused\"},{\"label\":\"neg-tolerance\",\"outcome\":\"refused\"},{\"label\":\"nan-tolerance\",\"outcome\":\"refused\"},{\"label\":\"inf-tolerance\",\"outcome\":\"refused\"},{\"label\":\"missing-tolerance\",\"outcome\":\"refused\"},{\"label\":\"scalar-vs-array\",\"outcome\":\"refused\"},{\"label\":\"array-vs-scalar\",\"outcome\":\"refused\"},{\"label\":\"ragged-matrix\",\"outcome\":\"refused\"},{\"label\":\"wrong-order-matrix\",\"outcome\":\"refused\"},{\"label\":\"matrix-nan\",\"outcome\":\"refused\"},{\"label\":\"missing-caseId\",\"outcome\":\"refused\"},{\"label\":\"string-actual\",\"outcome\":\"refused\"}]"}
+{"caseId":"C01-refusals-no-pass","note":"adversarial probes all recorded","result":"PASS","detail":"recorded=15"}
+{"caseId":"C01-refusals-no-pass","note":"no invalid comparison produced PASS (all REFUSED)","result":"PASS","detail":"results=REFUSED"}
+{"caseId":"C01-refusals-no-pass","note":"valid comparison still PASSes","result":"PASS","actual":[12,22,19],"expected":[12,22,19],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"C01-refusals-no-pass","note":"valid matrix comparison still PASSes [2x2 matrix, row-major]","result":"PASS","actual":[1,0,0,1],"expected":[1,0,0,1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"C02-structural-equality","note":"NaN vs null cannot PASS","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"Infinity vs null cannot PASS","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"missing field vs explicit undefined cannot PASS","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"explicit undefined vs missing key cannot PASS","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"+0 and -0 are distinct (documented SameValue semantics)","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"NaN structurally equals NaN (documented intentional equivalence)","result":"PASS","detail":"same nonfinite value"}
+{"caseId":"C02-structural-equality","note":"number vs boolean cannot PASS","result":"PASS","detail":"refused"}
+{"caseId":"C02-structural-equality","note":"demonstrated: old JSON approach equated NaN with null (defect now closed)","result":"PASS","detail":"JSON.stringify(NaN)=\"null\""}
+{"caseId":"C02-structural-equality","note":"demonstrated: old JSON approach equated missing and undefined fields (defect now closed)","result":"PASS","detail":"undefined key dropped"}
+{"caseId":"C02-structural-equality","note":"harness exact equality of NaN payload (intentional)","result":"PASS"}
+{"caseId":"C02-structural-equality","note":"harness exact equality of nested structures","result":"PASS"}
+{"caseId":"C02-structural-equality","note":"harness exact-equality path refuses +0 vs -0 (deepStrictEqual semantics verified)","result":"PASS","detail":"signed zero distinct"}
+{"caseId":"C03-reconcile-semantics","note":"complete successful run yields PASS","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"recorded assertion failure yields FAIL","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"failed execution (nonzero exit) yields FAIL","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"runner-reported failures yield FAIL (unexpected exception path)","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"cancelled test yields FAIL","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"missing mandatory case yields INCONCLUSIVE","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"skipped required case execution yields INCONCLUSIVE","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"empty record collection never PASSes","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"missing mandatory evidence yields INCONCLUSIVE","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"no suite observations yield INCONCLUSIVE","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"prerequisite blocker yields BLOCKED","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"DEFERRED capability does not block PASS","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"deferred items reported alongside PASS","result":"PASS"}
+{"caseId":"C03-reconcile-semantics","note":"FAIL takes precedence when failure and missing coverage coexist","result":"PASS"}
+{"caseId":"C03-selftest-runner","note":"selftest-pass.mjs reconciles to PASS","result":"PASS","detail":"actual=PASS exit=0"}
+{"caseId":"C03-selftest-runner","note":"selftest-fail.mjs reconciles to FAIL","result":"PASS","detail":"actual=FAIL exit=0"}
+{"caseId":"C03-selftest-runner","note":"selftest-missing.mjs reconciles to INCONCLUSIVE","result":"PASS","detail":"actual=INCONCLUSIVE exit=0"}
+{"caseId":"C03-selftest-runner","note":"selftest-empty.mjs reconciles to INCONCLUSIVE","result":"PASS","detail":"actual=INCONCLUSIVE exit=0"}
+{"caseId":"C03-selftest-runner","note":"selftest-blocked.mjs reconciles to BLOCKED","result":"PASS","detail":"actual=BLOCKED exit=0"}
+{"caseId":"MT12-equivalent-adversarial","note":"unexpected exception outside the harness produces a failing runner outcome (equivalent adversarial demonstration, not a source mutation)","result":"PASS","detail":"exit=1"}
+{"caseId":"MT12-equivalent-adversarial","note":"exception diagnostic surfaced on stderr","result":"PASS","detail":"message preserved"}
+{"caseId":"C03-selftest-runner","note":"TAP fixture run fails as designed","result":"PASS","detail":"exit=1"}
+{"caseId":"C03-selftest-runner","note":"TAP parser reports runner failures","result":"PASS","detail":"counts={\"tests\":1,\"suites\":0,\"pass\":0,\"fail\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0}"}
+{"caseId":"C04-fixture-mutation-isolated","note":"original fixture unchanged and verified","result":"PASS","detail":"verification passes"}
+{"caseId":"C04-fixture-mutation-isolated","note":"fixture mutation detected via sha256 mismatch refusal (isolated copy)","result":"PASS","detail":"mismatch causes explicit refusal"}
+{"caseId":"C04-fixture-mutation-isolated","note":"byte-count mismatch detected (isolated copy)","result":"PASS","detail":"bytes refusal"}
+{"caseId":"C04-fixture-mutation-isolated","note":"missing manifest entry detected (isolated copy)","result":"PASS","detail":"entry refusal"}
+{"caseId":"C04-fixture-mutation-isolated","note":"original committed fixture unchanged after isolated mutation tests","result":"PASS","detail":"original intact"}
+{"caseId":"E03-reproduction-attempt","note":"reproduced: unwrapped fold(-eps) returned the raw angle (original defect behavior)","result":"PASS","detail":"buggy=-0.00001"}
+{"caseId":"E03-reproduction-attempt","note":"corrected invocation (wrap before fold) returns ~P as specified","result":"PASS","detail":"correct=1.0471875511965976"}
+{"caseId":"E03-reproduction-attempt","result":"PASS","label":"REPRODUCTION ATTEMPT (2026-12-07), not a historical source snapshot","limitation":"original failed-trial source state not independently recoverable from the combined implementation commit; recorded in the remediation report"}

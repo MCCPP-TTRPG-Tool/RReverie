@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <title>G03-F dream-sparse: Static dreamlike imagery: wide sparse cyclic stamps with large phase offsets</title>
+  <g id="d1" data-motif="motif-A" data-revision="1" data-operator="orbit-C" data-phase="30" data-scale="1.25" data-layer="0">
+    <polygon points="377.439882,246.629809 434.891787,196.139428 377.673048,194.533666" fill="rgb(188,188,188)"/>
+    <polygon points="215.060118,259.620191 142.608213,235.110572 169.826952,285.466334" fill="rgb(188,188,188)"/>
+    <polygon points="307.5,393.75 322.5,468.75 352.5,420" fill="rgb(188,188,188)"/>
+  </g>
+  <g id="d2" data-motif="motif-B" data-revision="1" data-operator="orbit-C" data-phase="90" data-scale="0.7" data-layer="1">
+    <polygon points="295.8,237 287.4,205.5 270.6,232.8" fill="rgb(137,137,137)"/>
+    <polygon points="247.5404,335.137307 224.460599,358.16192 256.503093,359.061147" fill="rgb(137,137,137)"/>
+    <polygon points="356.6596,327.862693 388.139401,336.33808 372.896907,308.138853" fill="rgb(137,137,137)"/>
+  </g>
+</svg>

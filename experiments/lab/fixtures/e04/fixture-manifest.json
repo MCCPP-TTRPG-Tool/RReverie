@@ -1,0 +1,69 @@
+{
+  "manifestVersion": 1,
+  "commission": "E04 independent timed-text reference instrument",
+  "baseline": "ffec76669d3ed0585d8aa5335dc8832f1a762105",
+  "branch": "review/e04-reference",
+  "note": "Frozen fixture identities and independently authored expected oracles. Expected counts/timing are transcribed from E04_TEXT_SEQUENCER_DRAFT.md and SPECIFICATION.md section 5, not generated from the evaluator under test.",
+  "fixtures": [
+    {
+      "id": "TF01",
+      "path": "fixtures/e04/tf01-passage.txt",
+      "encoding": "UTF-8",
+      "sha256": "4951581e48389e949adf20a8e9b8579ea2619d79dd79f09844867057fc9450ae",
+      "bytes": 697,
+      "trailingLF": false,
+      "bom": false,
+      "lines": 6,
+      "lexicalWords": 120,
+      "wordsPerLine": [20, 20, 20, 20, 20, 20],
+      "sentences": 6,
+      "authoredSentenceSpans": [[0, 107], [108, 226], [227, 347], [348, 463], [464, 572], [573, 697]],
+      "anchors": {
+        "word41": "Inside",
+        "word61": "Mira",
+        "word41ZeroBased": 40,
+        "word61ZeroBased": 60
+      },
+      "expected": {
+        "wordUnits": 120,
+        "phrase3Units": 42,
+        "sentenceUnits": 6,
+        "phrase3WordCounts": { "3": 36, "2": 6 },
+        "wordModeTotalSeconds": { "120": 60, "240": 30, "360": 20 },
+        "phraseModeTotalSeconds": { "120": 60, "240": 30, "360": 20 },
+        "holds240TotalSeconds": 31.5,
+        "holds240PlannedWpm": 228.57142857142858,
+        "pauseFixtureElapsedSeconds": 41.5,
+        "pauseFixtureUniqueThroughputWpm": 173.49397590361446,
+        "weightedAdditiveDurations": [0.5, 0.75],
+        "weightedNormalizedDurations": [0.4, 0.6]
+      },
+      "provenance": "experiments/E04_TEXT_SEQUENCER_DRAFT.md section 2; experiments/SPECIFICATION.md section 5"
+    },
+    {
+      "id": "TF05",
+      "path": "fixtures/e04/tf05-cues.txt",
+      "encoding": "UTF-8",
+      "sha256": "ab1ec0e02623c2722e8496d06a43070a1f1b7eafb991fc9a02b9df4332a12195",
+      "bytes": 53,
+      "trailingLF": false,
+      "bom": false,
+      "lines": 1,
+      "lexicalWords": 9,
+      "authoredSentenceSpans": [[0, 17], [18, 36], [37, 53]],
+      "anchorByte20": 20,
+      "provenance": "experiments/E04_TEXT_SEQUENCER_DRAFT.md section 6; experiments/SPECIFICATION.md section 5"
+    },
+    {
+      "id": "LF-CORPUS",
+      "path": "fixtures/e04/lf-corpus.json",
+      "encoding": "UTF-8",
+      "sha256": "20892e767c53ab7781576f3dcad9a57b70ac9457b87a29fe1bfee9bffa6da540",
+      "bytes": 10346,
+      "entries": 17,
+      "variants": 28,
+      "construction": "fixtures/e04/build-lf-corpus.mjs",
+      "provenance": "research/studies/T15-text-segmentation-layout/README.md section 7; experiments/SPECIFICATION.md section 5"
+    }
+  ]
+}

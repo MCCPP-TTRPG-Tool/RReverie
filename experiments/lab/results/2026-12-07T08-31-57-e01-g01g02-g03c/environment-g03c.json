@@ -1,0 +1,20 @@
+{
+  "runId": "2026-12-07T08-31-57-e01-g01g02",
+  "suite": "g03c",
+  "baseline": "9f81a39417270fc185b156307d5b8a278c06ec1f",
+  "branch": "review/e01-g03-c",
+  "scope": "E01 G03-C bounded closeout: inventory reconciliation, SVG attribute/identifier integrity, restricted-output validation, presentation-policy correction",
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "runner": "node:test (built-in), no third-party dependencies",
+  "commands": [
+    "node --test experiments/lab/tests/e01.test.mjs experiments/lab/tests/harness.test.mjs experiments/lab/tests/mutations.test.mjs"
+  ],
+  "dependenciesInstalled": false,
+  "reviewedImplementation": "bba2dcb9036298cbc8eed8e4c9319a402d939939"
+}

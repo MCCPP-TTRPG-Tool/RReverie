@@ -1,0 +1,288 @@
+{
+  "runId": "2026-12-07T09-04-53-e01-g01g02",
+  "suite": "harness",
+  "scope": "R1 harness self-tests C01-C05 + MT12 equivalent + E03 reproduction attempt",
+  "assertionVerdict": "PASS",
+  "counts": {
+    "pass": 48,
+    "fail": 0,
+    "refused": 15,
+    "deferred": 0,
+    "totalChecks": 63
+  },
+  "deferred": [],
+  "note": "assertionVerdict is the assertion-level outcome only. The final experimental verdict is computed by tools/verify.mjs reconciling runner outcome, exit status, mandatory case coverage and required evidence (C03).",
+  "cases": [
+    {
+      "caseId": "C01-adversarial-length",
+      "result": "REFUSED",
+      "reason": "incompatible vector lengths: actual 4 vs expected 3"
+    },
+    {
+      "caseId": "C01-adversarial-nan-expected",
+      "result": "REFUSED",
+      "reason": "field 'expected': all components must be finite numbers, got null in [null]"
+    },
+    {
+      "caseId": "C01-adversarial-nan-actual",
+      "result": "REFUSED",
+      "reason": "field 'actual': all components must be finite numbers, got null in [null]"
+    },
+    {
+      "caseId": "C01-adversarial-inf-actual",
+      "result": "REFUSED",
+      "reason": "field 'actual': all components must be finite numbers, got null in [null]"
+    },
+    {
+      "caseId": "C01-adversarial-inf-expected",
+      "result": "REFUSED",
+      "reason": "field 'expected': all components must be finite numbers, got null in [null]"
+    },
+    {
+      "caseId": "C01-adversarial-neg-tol",
+      "result": "REFUSED",
+      "reason": "field 'tolerance': must be a finite nonnegative number, got -1"
+    },
+    {
+      "caseId": "C01-adversarial-nan-tol",
+      "result": "REFUSED",
+      "reason": "field 'tolerance': must be a finite nonnegative number, got null"
+    },
+    {
+      "caseId": "C01-adversarial-inf-tol",
+      "result": "REFUSED",
+      "reason": "field 'tolerance': must be a finite nonnegative number, got null"
+    },
+    {
+      "caseId": "C01-adversarial-missing-tol",
+      "result": "REFUSED",
+      "reason": "field 'tolerance': must be a finite nonnegative number, got undefined"
+    },
+    {
+      "caseId": "C01-adversarial-shape",
+      "result": "REFUSED",
+      "reason": "incompatible shapes: actual scalar vs expected array"
+    },
+    {
+      "caseId": "C01-adversarial-shape2",
+      "result": "REFUSED",
+      "reason": "incompatible shapes: actual array vs expected scalar"
+    },
+    {
+      "caseId": "C01-adversarial-matrix",
+      "result": "REFUSED",
+      "reason": "malformed matrix: expected exact 2x2 numeric arrays, got actual=[[1,2],[3]] expected=[[1,0],[0,1]]"
+    },
+    {
+      "caseId": "C01-adversarial-matrix2",
+      "result": "REFUSED",
+      "reason": "malformed matrix: expected exact 2x2 numeric arrays, got actual=[1,2,3,4] expected=[[1,0],[0,1]]"
+    },
+    {
+      "caseId": "C01-adversarial-matrix3",
+      "result": "REFUSED",
+      "reason": "field 'actual': all components must be finite numbers, got null in [null,0,0,1]"
+    },
+    {
+      "caseId": "C01-adversarial-string",
+      "result": "REFUSED",
+      "reason": "field 'actual': all components must be finite numbers, got \"x\" in [\"x\"]"
+    },
+    {
+      "caseId": "C01-adversarial-probes",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C01-refusals-no-pass",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C01-refusals-no-pass",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C01-refusals-no-pass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "C01-refusals-no-pass",
+      "result": "PASS",
+      "maxDeviation": 0,
+      "tolerance": 0.000001
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C02-structural-equality",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-reconcile-semantics",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT12-equivalent-adversarial",
+      "result": "PASS"
+    },
+    {
+      "caseId": "MT12-equivalent-adversarial",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C03-selftest-runner",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C04-fixture-mutation-isolated",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C04-fixture-mutation-isolated",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C04-fixture-mutation-isolated",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C04-fixture-mutation-isolated",
+      "result": "PASS"
+    },
+    {
+      "caseId": "C04-fixture-mutation-isolated",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E03-reproduction-attempt",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E03-reproduction-attempt",
+      "result": "PASS"
+    },
+    {
+      "caseId": "E03-reproduction-attempt",
+      "result": "PASS"
+    }
+  ]
+}

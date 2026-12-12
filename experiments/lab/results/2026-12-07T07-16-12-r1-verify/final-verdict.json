@@ -1,0 +1,102 @@
+{
+  "runId": "2026-12-07T07-16-12-r1-verify",
+  "timestamp": "2026-12-07T07:16:19.498Z",
+  "verdict": "FAIL",
+  "reasons": [
+    "suite 'e01': runner exit status 1 (failed execution)",
+    "suite 'e01': 10 runner-reported failure(s)",
+    "suite 'e01': 5 recorded assertion failure(s)",
+    "suite 'harness': runner exit status 1 (failed execution)",
+    "suite 'harness': 5 runner-reported failure(s)",
+    "suite 'harness': 4 recorded assertion failure(s)",
+    "suite 'mutations': runner exit status 1 (failed execution)",
+    "suite 'mutations': 3 runner-reported failure(s)",
+    "suite 'mutations': 2 recorded assertion failure(s)"
+  ],
+  "deferred": [
+    {
+      "caseId": "G02-keyed-variation",
+      "reason": "Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS.",
+      "result": "DEFERRED"
+    }
+  ],
+  "runtime": {
+    "nodeVersion": "v24.15.0",
+    "nodeMajor": 24,
+    "nodeSatisfies22Plus": true,
+    "platform": "win32 x64",
+    "osRelease": "10.0.26300"
+  },
+  "commands": [
+    "node experiments/lab/tools/verify.mjs"
+  ],
+  "suites": [
+    {
+      "suite": "e01",
+      "file": "tests/e01.test.mjs",
+      "exitCode": 1,
+      "runnerPass": 41,
+      "runnerFail": 10,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 5,
+      "totalChecks": 518,
+      "mandatoryCount": 48,
+      "missingMandatory": [
+        "B01-motif-immutability",
+        "B03-schema-version-refusal",
+        "B06-reorder-and-unrelated-edit",
+        "C05-deferred-accounting"
+      ],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": [
+        "G01 coordinates, symmetry and exact original motif",
+        "G02 primitives and independent authoring"
+      ]
+    },
+    {
+      "suite": "harness",
+      "file": "tests/harness.test.mjs",
+      "exitCode": 1,
+      "runnerPass": 8,
+      "runnerFail": 5,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 4,
+      "totalChecks": 60,
+      "mandatoryCount": 7,
+      "missingMandatory": [],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": [
+        "C01 numerical assertion integrity",
+        "C03 runner and evidence verdict reconciliation"
+      ]
+    },
+    {
+      "suite": "mutations",
+      "file": "tests/mutations.test.mjs",
+      "exitCode": 1,
+      "runnerPass": 11,
+      "runnerFail": 3,
+      "runnerSkipped": 0,
+      "runnerCancelled": 0,
+      "assertionFails": 2,
+      "totalChecks": 21,
+      "mandatoryCount": 11,
+      "missingMandatory": [
+        "MT01",
+        "MT11"
+      ],
+      "evidenceFilesPresent": true,
+      "runnerFailedTests": [
+        "D05 bounded mutation experiments"
+      ]
+    }
+  ],
+  "exitCodes": {
+    "PASS": 0,
+    "FAIL": 1,
+    "INCONCLUSIVE": 3,
+    "BLOCKED": 4
+  }
+}

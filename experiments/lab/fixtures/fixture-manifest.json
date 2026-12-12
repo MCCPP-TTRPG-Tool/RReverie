@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "created": "2026-12-07",
+  "commission": "M0 + E01 G01-G02 reference-only, owner-authorized 2026-12-07",
+  "files": [
+    {
+      "path": "fixtures/motif-A.json",
+      "sha256": "8b981f29c143cafecc63119f92fb05bc7017f7f8f71467a6ed556e51a94ccf5c",
+      "bytes": 419,
+      "role": "original closed triangle fixture (G01): vertices M=((0.25,0.02),(0.45,0.06),(0.32,0.14)) in y-up design units, vertex order and source ID motif-A retained, constant opaque neutral gray fill recorded as authored intent (never rendered for humans in this commission)"
+    }
+  ],
+  "oracleProvenance": "Expected values are frozen from the spec text (experiments/E01_E03_VISUAL_SPEC.md G01/G02) and independent analytic derivation (closed-form trigonometric expressions), NOT from any implementation output. Exact discrete values (counts, IDs, determinants, classifications) are exact; float comparisons use absolute tolerance 1e-6 per SPEC section 3.",
+  "carriedGap": "T31 CR01 review-depth gap remains open: exhaustive independent re-review of the specification was not achieved in T31; this implementation treats the spec text as controlling and records any contradiction for owner ruling rather than silently resolving it."
+}

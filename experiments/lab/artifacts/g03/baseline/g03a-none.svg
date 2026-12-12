@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <title>G03-A baseline: none arrangement of motif-A</title>
+  <desc>Static delivery of the accepted G01 reference fixture. UNASSESSED presentation status.</desc>
+  <g id="R" data-motif="motif-A" data-revision="1" data-operator="none" data-phase="0" data-scale="1" data-layer="0">
+    <polygon points="375,294 435,282 396,258" fill="rgb(188,188,188)"/>
+  </g>
+</svg>

@@ -1,0 +1,518 @@
+{"caseId":"G00-fixture-identity","note":"actual SHA-256 equals frozen manifest digest","result":"PASS"}
+{"caseId":"G00-fixture-identity","note":"actual byte count equals manifest","result":"PASS"}
+{"caseId":"G01-coord-aspect-map","note":"q=(.5,.5) -> pixel, 600x600 center (0.5,0.5)","result":"PASS","actual":[450,150],"expected":[450,150],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(1,0) is 300 backing px from center, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(0,1) is 300 backing px from center, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"S=min(W,H)/2, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"round trip pixel->design, 600x600","result":"PASS","actual":[0.5,0.5],"expected":[0.5,0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(.5,.5) -> pixel, 1200x600 center (0.5,0.5)","result":"PASS","actual":[750,150],"expected":[750,150],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(1,0) is 300 backing px from center, 1200x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(0,1) is 300 backing px from center, 1200x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"S=min(W,H)/2, 1200x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"round trip pixel->design, 1200x600","result":"PASS","actual":[0.5,0.5],"expected":[0.5,0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(.5,.5) -> pixel, 600x1200 center (0.5,0.5)","result":"PASS","actual":[450,450],"expected":[450,450],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(1,0) is 300 backing px from center, 600x1200","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(0,1) is 300 backing px from center, 600x1200","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"S=min(W,H)/2, 600x1200","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"round trip pixel->design, 600x1200","result":"PASS","actual":[0.5,0.5],"expected":[0.5,0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(.5,.5) -> pixel, 600x600 center (0.25,0.75)","result":"PASS","actual":[300,300],"expected":[300,300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(1,0) is 300 backing px from center, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"q=(0,1) is 300 backing px from center, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"S=min(W,H)/2, 600x600","result":"PASS","actual":[300],"expected":[300],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-aspect-map","note":"round trip pixel->design, 600x600","result":"PASS","actual":[0.5,0.5],"expected":[0.5,0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-odd-center-probe","note":"601x601 pixel (300,300) is the exact center","result":"PASS","actual":[0,0],"expected":[0,0],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-invalid-dimensions","note":"zero width rejected","result":"PASS","diagnostic":"field 'W': backing dimension must be an integer in 1..2048, got 0","expectedField":"W","actualField":"W"}
+{"caseId":"G01-coord-invalid-dimensions","note":"negative height rejected","result":"PASS","diagnostic":"field 'H': backing dimension must be an integer in 1..2048, got -1","expectedField":"H","actualField":"H"}
+{"caseId":"G01-coord-invalid-dimensions","note":"noninteger width rejected","result":"PASS","diagnostic":"field 'W': backing dimension must be an integer in 1..2048, got 600.5","expectedField":"W","actualField":"W"}
+{"caseId":"G01-coord-no-auto-rescale","note":"out-of-backing coordinate stays unmapped (no clamp/rescale)","result":"PASS","actual":[-150,450],"expected":[-150,450],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-coord-center-validation","note":"NaN center cx rejected","result":"PASS","diagnostic":"field 'cx': center must be a finite number, got null","expectedField":"cx","actualField":"cx"}
+{"caseId":"G01-coord-center-validation","note":"Infinite center cy rejected","result":"PASS","diagnostic":"field 'cy': center must be a finite number, got null","expectedField":"cy","actualField":"cy"}
+{"caseId":"G01-coord-center-validation","note":"non-numeric center rejected","result":"PASS","diagnostic":"field 'cx': center must be a finite number, got \"0.5\"","expectedField":"cx","actualField":"cx"}
+{"caseId":"G01-coord-center-validation","note":"finite centers accepted (covered by aspect map)","result":"PASS","detail":"valid centers pass through"}
+{"caseId":"G01-coord-dimension-bounds","note":"dimension above the 2048px laboratory bound rejected","result":"PASS","diagnostic":"field 'W': backing dimension must be an integer in 1..2048, got 2049","expectedField":"W","actualField":"W"}
+{"caseId":"G01-coord-dimension-bounds","note":"height above the 2048px bound rejected","result":"PASS","diagnostic":"field 'H': backing dimension must be an integer in 1..2048, got 3000","expectedField":"H","actualField":"H"}
+{"caseId":"G01-coord-dimension-bounds","note":"boundary 2048x2048 accepted","result":"PASS","actual":[2048,2048],"expected":[2048,2048],"tolerance":0,"maxDeviation":0}
+{"caseId":"G01-coord-dimension-bounds","note":"center validator refuses NaN","result":"PASS","diagnostic":"field 'cx': center must be a finite number, got null","expectedField":"cx","actualField":"cx"}
+{"caseId":"G01-coord-dimension-bounds","note":"center validator passes finite value","result":"PASS","actual":[0.25],"expected":[0.25],"tolerance":0,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C1 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D1 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C1 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D1 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C1 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D1 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D1 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D1 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C2 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C2 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C2 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D2 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C3 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C3 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C3 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant rotation","result":"PASS","actual":[0.9999999999999999],"expected":[1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant reflection","result":"PASS","actual":[-0.9999999999999999],"expected":[-1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D3 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C4 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C4 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C4 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D4 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C6 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C6 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C6 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[0.9999999999999999],"expected":[1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-0.9999999999999999],"expected":[-1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D6 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C8 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C8 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C8 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D8 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C12 has exactly n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 has exactly 2n instances","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C12 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 unique occurrence IDs","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"C12 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 distinct matrices","result":"PASS"}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[0.9999999999999999],"expected":[1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant rotation","result":"PASS","actual":[1],"expected":[1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-0.9999999999999999],"expected":[-1],"tolerance":0.000001,"maxDeviation":1.1102230246251565e-16}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-counts-ids-dets","note":"D12 determinant reflection","result":"PASS","actual":[-1],"expected":[-1],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-first-vertices","note":"C6 j=0 first vertex","result":"PASS","actual":[0.25,0.02],"expected":[0.25,0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-first-vertices","note":"D6 reflected j=0 first vertex (R(0)F)","result":"PASS","actual":[0.25,-0.02],"expected":[0.25,-0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-first-vertices","note":"C6 j=1 analytic","result":"PASS","actual":[0.10767949192431125,0.22650635094610966],"expected":[0.10767949192431123,0.22650635094610966],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-first-vertices","note":"C6 j=1 spec decimal","result":"PASS","actual":[0.10767949192431125,0.22650635094610966],"expected":[0.107679492,0.226506351],"tolerance":0.000001,"maxDeviation":7.568874693664185e-11}
+{"caseId":"G01-orbit-isometry","note":"C6-r0 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r0 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r0 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r0 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r1 preserves vertex radius","result":"PASS","actual":[0.250798724079689],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r1 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r1 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r1 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r2 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r2 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r2 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r2 preserves pairwise distance","result":"PASS","actual":[0.2039607805437114],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r3 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r3 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r3 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r3 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r4 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r4 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r4 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r4 preserves pairwise distance","result":"PASS","actual":[0.20396078054371145],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r5 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"C6-r5 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r5 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"C6-r5 preserves pairwise distance","result":"PASS","actual":[0.2039607805437114],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r0 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r0 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r0 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r0 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r1 preserves vertex radius","result":"PASS","actual":[0.250798724079689],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r1 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r1 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r1 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r2 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r2 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r2 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r2 preserves pairwise distance","result":"PASS","actual":[0.2039607805437114],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r3 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r3 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r3 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r3 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r4 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r4 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r4 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r4 preserves pairwise distance","result":"PASS","actual":[0.20396078054371145],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r5 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-r5 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r5 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-r5 preserves pairwise distance","result":"PASS","actual":[0.2039607805437114],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f0 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f0 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f0 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f0 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f1 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f1 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f1 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f1 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f2 preserves vertex radius","result":"PASS","actual":[0.250798724079689],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f2 preserves vertex radius","result":"PASS","actual":[0.4539823785126466],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f2 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f2 preserves pairwise distance","result":"PASS","actual":[0.2039607805437114],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":2.7755575615628914e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f3 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f3 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f3 preserves vertex radius","result":"PASS","actual":[0.34928498393145957],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f3 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f4 preserves vertex radius","result":"PASS","actual":[0.25079872407968906],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f4 preserves vertex radius","result":"PASS","actual":[0.45398237851264667],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f4 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f4 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-isometry","note":"D6-f5 preserves vertex radius","result":"PASS","actual":[0.250798724079689],"expected":[0.25079872407968906],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f5 preserves vertex radius","result":"PASS","actual":[0.4539823785126467],"expected":[0.45398237851264667],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f5 preserves vertex radius","result":"PASS","actual":[0.3492849839314596],"expected":[0.34928498393145957],"tolerance":0.000001,"maxDeviation":5.551115123125783e-17}
+{"caseId":"G01-orbit-isometry","note":"D6-f5 preserves pairwise distance","result":"PASS","actual":[0.20396078054371142],"expected":[0.20396078054371142],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r0 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r1 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r2 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r3 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r4 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"C6: R(P)*C6-r5 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r0 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r1 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r2 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r3 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r4 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-r5 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f0 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f1 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f2 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f3 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f4 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: R(P)*D6-f5 stays in orbit","result":"PASS","detail":"orbit closed under R(P)"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r0 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r1 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r2 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r3 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r4 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-r5 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f0 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f1 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f2 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f3 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f4 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"D6: reflection about phi maps D6-f5 into orbit","result":"PASS","detail":"D6 closed under axis reflection"}
+{"caseId":"G01-orbit-invariance","note":"C6 not closed under axis reflection (documented: C_n has no mirror requirement)","result":"PASS","detail":"C6 lacks reflected member"}
+{"caseId":"G01-inverse-angle-table","note":"theta=40deg C6","result":"PASS","actual":[40],"expected":[40],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-angle-table","note":"theta=40deg D6","result":"PASS","actual":[19.999999999999996],"expected":[20],"tolerance":0.000001,"maxDeviation":3.552713678800501e-15}
+{"caseId":"G01-inverse-angle-table","note":"theta=-10deg C6","result":"PASS","actual":[49.99999999999999],"expected":[50],"tolerance":0.000001,"maxDeviation":7.105427357601002e-15}
+{"caseId":"G01-inverse-angle-table","note":"theta=-10deg D6","result":"PASS","actual":[10.000000000000002],"expected":[10],"tolerance":0.000001,"maxDeviation":1.7763568394002505e-15}
+{"caseId":"G01-inverse-angle-table","note":"theta=60deg C6","result":"PASS","actual":[0],"expected":[0],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-angle-table","note":"theta=60deg D6","result":"PASS","actual":[0],"expected":[0],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-angle-table","note":"theta=100deg C6","result":"PASS","actual":[40.00000000000001],"expected":[40],"tolerance":0.000001,"maxDeviation":7.105427357601002e-15}
+{"caseId":"G01-inverse-angle-table","note":"theta=100deg D6","result":"PASS","actual":[19.99999999999999],"expected":[20],"tolerance":0.000001,"maxDeviation":1.0658141036401503e-14}
+{"caseId":"G01-inverse-angle-table","note":"theta=-40deg C6","result":"PASS","actual":[19.999999999999996],"expected":[20],"tolerance":0.000001,"maxDeviation":3.552713678800501e-15}
+{"caseId":"G01-inverse-angle-table","note":"theta=-40deg D6","result":"PASS","actual":[19.999999999999996],"expected":[20],"tolerance":0.000001,"maxDeviation":3.552713678800501e-15}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"C6 at +eps","result":"PASS","actual":[0.0005729577951308233],"expected":[0.0005729577951308233],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"D6 at +eps","result":"PASS","actual":[0.0005729577951308233],"expected":[0.0005729577951308233],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"C6 at -eps jumps to ~P (documented boundary jump)","result":"PASS","actual":[59.99942704220486],"expected":[59.99942704220486],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"D6 at -eps folds continuously","result":"PASS","actual":[0.0005729577951345768],"expected":[0.0005729577951308233],"tolerance":0.000001,"maxDeviation":3.753507921144816e-15}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"D6 folds continuously at P/2+","result":"PASS","actual":[29.999427042204868],"expected":[29.999427042204868],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"D6 continuous at P/2-","result":"PASS","actual":[29.999427042204868],"expected":[29.999427042204868],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-epsilon-boundaries","note":"C6 identity fold at P/2+","result":"PASS","actual":[30.000572957795125],"expected":[30.000572957795125],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G01-inverse-r0-deterministic","note":"C1 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C1 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C2 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C2 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C3 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C3 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C6 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C6 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C12 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"C12 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D1 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D1 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D2 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D2 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D3 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D3 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D6 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D6 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D12 at r=0 returns center policy","result":"PASS"}
+{"caseId":"G01-inverse-r0-deterministic","note":"D12 r=0 deterministic (no direction dependence)","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"grid axis has 25 samples","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"C6: inverse membership agrees with forward polygon union on 625-point grid","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"C6: grid contains interior points","result":"PASS","detail":"insideCount=24"}
+{"caseId":"G01-membership-inverse-vs-forward","result":"PASS","detail":"C6 boundary-classified grid points (reported separately per spec): 2"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"C6 generic interior point (.32,.07) inside","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 generic interior point (.32,.07) inside","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 mirrored probe (.32,-.07) inside via fold","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 far probe (.5,.5) outside","result":"PASS"}
+{"caseId":"D04-membership-grid-evidence","result":"PASS","detail":"C6 classification grid, 25x25, chars I=inside O=outside B=boundary (D04); fixture motif-A sha256=8b981f29c143cafecc63119f92fb05bc7017f7f8f71467a6ed556e51a94ccf5c","gridRows":["OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOBOOOOOOOOOOOOO","OOOOOOOOOOIIOOOOOOOOOOOOO","OOOOOOOOOOIIOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOIIOOOOOO","OOOOOOOOOOOOOOOOOIOOOOOOO","OOOOIOOOOOOOOOOOOOOOOOOOO","OOOOOIIIOOOOOOOOOOOOOOOOO","OOOOOIOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOIOOOOO","OOOOOOOOOOOOOOOOOIIIOOOOO","OOOOOOOOOOOOOOOOOOOOIOOOO","OOOOOOOIOOOOOOOOOOOOOOOOO","OOOOOOIIOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOIIOOOOOOOOOO","OOOOOOOOOOOOOIIOOOOOOOOOO","OOOOOOOOOOOOOBOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO"]}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6: inverse membership agrees with forward polygon union on 625-point grid","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6: grid contains interior points","result":"PASS","detail":"insideCount=48"}
+{"caseId":"G01-membership-inverse-vs-forward","result":"PASS","detail":"D6 boundary-classified grid points (reported separately per spec): 4"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"C6 generic interior point (.32,.07) inside","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 generic interior point (.32,.07) inside","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 mirrored probe (.32,-.07) inside via fold","result":"PASS"}
+{"caseId":"G01-membership-inverse-vs-forward","note":"D6 far probe (.5,.5) outside","result":"PASS"}
+{"caseId":"D04-membership-grid-evidence","result":"PASS","detail":"D6 classification grid, 25x25, chars I=inside O=outside B=boundary (D04); fixture motif-A sha256=8b981f29c143cafecc63119f92fb05bc7017f7f8f71467a6ed556e51a94ccf5c","gridRows":["OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOBOBOOOOOOOOOOO","OOOOOOOOOOIIOIIOOOOOOOOOO","OOOOOOOOOOIIOIIOOOOOOOOOO","OOOOOOIIOOOOOOOOOIIOOOOOO","OOOOOOOIOOOOOOOOOIOOOOOOO","OOOOIOOOOOOOOOOOOOOOIOOOO","OOOOOIIIOOOOOOOOOIIIOOOOO","OOOOOIOOOOOOOOOOOOOIOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOIOOOOOOOOOOOOOIOOOOO","OOOOOIIIOOOOOOOOOIIIOOOOO","OOOOIOOOOOOOOOOOOOOOIOOOO","OOOOOOOIOOOOOOOOOIOOOOOOO","OOOOOOIIOOOOOOOOOIIOOOOOO","OOOOOOOOOOIIOIIOOOOOOOOOO","OOOOOOOOOOIIOIIOOOOOOOOOO","OOOOOOOOOOOBOBOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO","OOOOOOOOOOOOOOOOOOOOOOOOO"]}
+{"caseId":"G01-symmetry-count-validation","note":"count 0 rejected","result":"PASS","diagnostic":"field 'n': symmetry count must be an integer in 1..12, got 0","expectedField":"n","actualField":"n"}
+{"caseId":"G01-symmetry-count-validation","note":"count 13 rejected (cap 1..12)","result":"PASS","diagnostic":"field 'n': symmetry count must be an integer in 1..12, got 13","expectedField":"n","actualField":"n"}
+{"caseId":"G01-symmetry-count-validation","note":"noninteger count rejected","result":"PASS","diagnostic":"field 'n': symmetry count must be an integer in 1..12, got 1.5","expectedField":"n","actualField":"n"}
+{"caseId":"A02-symmetry-validation","note":"NaN phase rejected","result":"PASS","diagnostic":"field 'phi': expected a finite number, got null","expectedField":"phi","actualField":"phi"}
+{"caseId":"A02-symmetry-validation","note":"Infinite phase rejected","result":"PASS","diagnostic":"field 'phi': expected a finite number, got null","expectedField":"phi","actualField":"phi"}
+{"caseId":"A02-symmetry-validation","note":"unknown group 'Q' rejected (no silent cyclic fallback)","result":"PASS","diagnostic":"field 'group': unsupported symmetry group \"Q\"","expectedField":"group","actualField":"group"}
+{"caseId":"A02-symmetry-validation","note":"unknown group 'Z' in fold rejected","result":"PASS","diagnostic":"field 'group': unsupported symmetry group \"Z\"","expectedField":"group","actualField":"group"}
+{"caseId":"A02-symmetry-validation","note":"unknown group 'R' in inverse membership rejected","result":"PASS","diagnostic":"field 'group': unsupported symmetry group \"R\" (must not silently fall back to cyclic symmetry)","expectedField":"group","actualField":"group"}
+{"caseId":"A02-symmetry-validation","note":"nonfinite probe coordinate rejected","result":"PASS","diagnostic":"field 'p[0]': expected a finite number, got null","expectedField":"p[0]","actualField":"p[0]"}
+{"caseId":"A02-symmetry-validation","note":"nonfinite phase in inverse membership rejected","result":"PASS","diagnostic":"field 'phi': expected a finite number, got null","expectedField":"phi","actualField":"phi"}
+{"caseId":"A02-membership-domain","note":"motif-A within C6 fundamental wedge [0,60deg)","result":"PASS"}
+{"caseId":"A02-membership-domain","note":"motif-A within D6 fundamental half-wedge [0,30deg)","result":"PASS"}
+{"caseId":"A02-membership-domain","note":"45deg motif within C6 wedge: inverse folding supported","result":"PASS"}
+{"caseId":"A02-membership-domain","note":"45deg motif outside D6 half-wedge: inverse folding refused, not silently folded","result":"PASS","diagnostic":"field 'motif-domain': vertex 1 at angle 45.0000deg lies outside the D6 fundamental domain [0, 30.0000deg); inverse folding is unsupported for this motif (forward stamping remains available)","expectedField":"motif-domain","actualField":"motif-domain"}
+{"caseId":"A02-membership-domain","note":"forward stamping unaffected by inverse-domain refusal","result":"PASS"}
+{"caseId":"A02-membership-domain","note":"supported motif still classifies via fold after checks","result":"FAIL","reason":"structural inequality: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'outside'\n- 'inside'\n"}
+{"caseId":"G02-disk-boundary","note":"disk r=.25: r=.25 inside","result":"PASS"}
+{"caseId":"G02-disk-boundary","note":"disk r=.25: r=.2501 outside","result":"PASS"}
+{"caseId":"G02-disk-boundary","note":"disk r=.25: r=.2499 inside","result":"PASS"}
+{"caseId":"G02-annulus-boundary","note":"annulus: r=.2 inside (inner inclusive)","result":"PASS"}
+{"caseId":"G02-annulus-boundary","note":"annulus: r=.1999 outside","result":"PASS"}
+{"caseId":"G02-annulus-boundary","note":"annulus: r=.3999 inside","result":"PASS"}
+{"caseId":"G02-annulus-boundary","note":"annulus: r=.4 outside (outer exclusive)","result":"PASS"}
+{"caseId":"G02-annulus-boundary","note":"annulus: center outside","result":"PASS"}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"triangle first vertex (.5,0)","result":"PASS","actual":[0.5,0],"expected":[0.5,0],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"hex first vertex (.5,0)","result":"PASS","actual":[0.5,0],"expected":[0.5,0],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"hex opposite vertex (-.5,0)","result":"PASS","actual":[-0.5,6.123233995736766e-17],"expected":[-0.5,0],"tolerance":0.000001,"maxDeviation":6.123233995736766e-17}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"all circumradii .5","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"triangle centroid inside","result":"PASS"}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"triangle beyond inradius (.25) outside","result":"PASS"}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"hex near-center probe inside","result":"PASS"}
+{"caseId":"G02-regular-polygon-vertices-probes","note":"hex beyond edge outside","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0 boundary radius at theta=0","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 boundary radius at pi/6","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 just inside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0 just outside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0 just inside along pi/6","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0 just outside along pi/6","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0 constant radius at theta=0.000","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 constant radius at theta=0.449","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 constant radius at theta=1.047","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 constant radius at theta=1.571","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0 constant radius at theta=3.142","result":"PASS","actual":[0.5],"expected":[0.5],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0.2 boundary radius at theta=0","result":"PASS","actual":[0.6],"expected":[0.6],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0.2 boundary radius at pi/6","result":"PASS","actual":[0.4],"expected":[0.4],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0.2 just inside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.2 just outside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.2 just inside along pi/6","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.2 just outside along pi/6","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.4 boundary radius at theta=0","result":"PASS","actual":[0.7],"expected":[0.7],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0.4 boundary radius at pi/6","result":"PASS","actual":[0.3],"expected":[0.3],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rosette-radius","note":"e=0.4 just inside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.4 just outside along theta=0","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.4 just inside along pi/6","result":"PASS"}
+{"caseId":"G02-rosette-radius","note":"e=0.4 just outside along pi/6","result":"PASS"}
+{"caseId":"G02-invalid-definition-rejections","note":"regular polygon n=0 rejected","result":"PASS","diagnostic":"field 'n': count must be an integer in 1..12, got 0","expectedField":"n","actualField":"n"}
+{"caseId":"G02-invalid-definition-rejections","note":"rosette lobes=0 rejected","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got 0","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"G02-invalid-definition-rejections","note":"regular polygon n=-1 rejected","result":"PASS","diagnostic":"field 'n': count must be an integer in 1..12, got -1","expectedField":"n","actualField":"n"}
+{"caseId":"G02-invalid-definition-rejections","note":"rosette lobes=-1 rejected","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got -1","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"G02-invalid-definition-rejections","note":"regular polygon n=1.5 rejected","result":"PASS","diagnostic":"field 'n': count must be an integer in 1..12, got 1.5","expectedField":"n","actualField":"n"}
+{"caseId":"G02-invalid-definition-rejections","note":"rosette lobes=1.5 rejected","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got 1.5","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"G02-invalid-definition-rejections","note":"regular polygon n=13 rejected","result":"PASS","diagnostic":"field 'n': count must be an integer in 1..12, got 13","expectedField":"n","actualField":"n"}
+{"caseId":"G02-invalid-definition-rejections","note":"rosette lobes=13 rejected","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got 13","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"G02-invalid-definition-rejections","note":"NaN radius rejected","result":"PASS","diagnostic":"field 'r': expected a finite number, got null","expectedField":"r","actualField":"r"}
+{"caseId":"G02-invalid-definition-rejections","note":"Infinite radius rejected","result":"PASS","diagnostic":"field 'r': expected a finite number, got null","expectedField":"r","actualField":"r"}
+{"caseId":"G02-invalid-definition-rejections","note":"e=1 rejected (e must be < 1)","result":"PASS","diagnostic":"field 'e': eccentricity must be in [0, 1), got 1","expectedField":"e","actualField":"e"}
+{"caseId":"G02-invalid-definition-rejections","note":"negative radius rejected","result":"PASS","diagnostic":"field 'r': radius must be >= 0, got -0.1","expectedField":"r","actualField":"r"}
+{"caseId":"G02-invalid-definition-rejections","note":"inverted inner/outer rejected","result":"PASS","diagnostic":"field 'inner': inverted inner/outer radii (inner 0.4 must be < outer 0.2)","expectedField":"inner","actualField":"inner"}
+{"caseId":"G02-invalid-definition-rejections","note":"excessive motif payload (257 vertices > 256 cap) rejected","result":"PASS","diagnostic":"field 'vertices': motif payload exceeds 256 vertices (got 257)","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"G02-rejection-is-atomic","note":"invalid edit rejected","result":"PASS","diagnostic":"field 'r': radius must be >= 0, got -5","expectedField":"r","actualField":"r"}
+{"caseId":"G02-rejection-is-atomic","note":"no partial authored edit: catalog size unchanged","result":"PASS"}
+{"caseId":"G02-rejection-is-atomic","note":"existing definition unchanged","result":"PASS"}
+{"caseId":"A03-polygon-domain","note":"original asymmetric triangle accepted","result":"PASS"}
+{"caseId":"A03-polygon-domain","note":"concave counterexample not silently accepted into the convex classifier domain","result":"PASS","diagnostic":"field 'vertices': polygon is not convex (concave or self-intersecting) at vertex index 2; supported domain is strictly convex simple polygons","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"A03-polygon-domain","note":"self-intersecting bowtie rejected","result":"PASS","diagnostic":"field 'vertices': polygon is not convex (concave or self-intersecting) at vertex index 1; supported domain is strictly convex simple polygons","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"A03-polygon-domain","note":"degenerate collinear polygon rejected","result":"PASS","diagnostic":"field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 0; supported domain is strictly convex simple polygons","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"A03-polygon-domain","note":"repeated-vertex configuration rejected","result":"PASS","diagnostic":"field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 0; supported domain is strictly convex simple polygons","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"A03-polygon-domain","note":"first==last closed-ring input rejected","result":"PASS","diagnostic":"field 'vertices': polygon is degenerate (collinear triple or repeated vertex) at vertex index 2; supported domain is strictly convex simple polygons","expectedField":"vertices","actualField":"vertices"}
+{"caseId":"A03-polygon-domain","note":"nonfinite coordinate rejected","result":"PASS","diagnostic":"field 'vertices[1].x': expected a finite number, got null","expectedField":"vertices[1].x","actualField":"vertices[1].x"}
+{"caseId":"A04-rosette-range","note":"lobe count 1 rejected (T05 controlling range 3-12)","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got 1","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"A04-rosette-range","note":"lobe count 2 rejected (T05 controlling range 3-12)","result":"PASS","diagnostic":"field 'lobes': count must be an integer in 3..12, got 2","expectedField":"lobes","actualField":"lobes"}
+{"caseId":"A04-rosette-range","note":"boundary lobe count 3 accepted","result":"PASS"}
+{"caseId":"A04-rosette-range","note":"boundary lobe count 12 accepted","result":"PASS"}
+{"caseId":"A04-rosette-range","note":"six-lobed analytic fixture preserved","result":"PASS","actual":[0.6],"expected":[0.6],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-shared-motif-clocks","note":"phases at t=2 are (12,22,19)","result":"PASS","actual":[12,22,19],"expected":[12,22,19],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-shared-motif-clocks","note":"phases at t=5 are (30,22,25); B held while paused","result":"PASS","actual":[30,22,25],"expected":[30,22,25],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-shared-motif-clocks","note":"phases at t=7 are (42,14,29)","result":"PASS","actual":[42,14,29],"expected":[42,14,29],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-shared-motif-clocks","note":"double query at t=2 does not advance state","result":"PASS"}
+{"caseId":"G02-shared-motif-clocks","note":"rebased evaluation from t=2 equals direct t=5","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-shared-motif-clocks","note":"rebased evaluation from t=5 equals direct t=7","result":"PASS","actual":[14],"expected":[14],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rate-edit-live","note":"B at t=8 after live rate edit is 8deg (not 30-6*8)","result":"PASS","actual":[8],"expected":[8],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-rate-edit-live","note":"explicitly not the naive absolute-time form","result":"PASS","detail":"naive form would give -18"}
+{"caseId":"G02-isolated-preview","note":"isolated B preview at t=2 is 18deg","result":"PASS","actual":[18],"expected":[18],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-isolated-preview","note":"base composition B at t=2 stays 22deg","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-isolated-preview","note":"base composition A at t=2 stays 12deg","result":"PASS","actual":[12],"expected":[12],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-fork-definition","note":"A still uses original first vertex (.25,.02)","result":"PASS","actual":[0.25,0.02],"expected":[0.25,0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-fork-definition","note":"forked B has edited first vertex","result":"PASS","actual":[0.3,0.02],"expected":[0.3,0.02],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"G02-fork-definition","note":"A/C phases unaffected by fork","result":"PASS","actual":[12,19],"expected":[12,19],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"B07-fork-all-rings","note":"A still references motif-A","result":"PASS"}
+{"caseId":"B07-fork-all-rings","note":"A resolved geometry unchanged by B fork","result":"PASS"}
+{"caseId":"B07-fork-all-rings","note":"C still references motif-A","result":"PASS"}
+{"caseId":"B07-fork-all-rings","note":"C resolved geometry unchanged by B fork","result":"PASS"}
+{"caseId":"B07-fork-all-rings","note":"B retains occurrence identity","result":"PASS"}
+{"caseId":"B07-fork-all-rings","note":"B retains authored clock (same phase at t=3)","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"B07-fork-all-rings","note":"B resolved geometry reflects the forked first vertex","result":"PASS","detail":"geometries differ"}
+{"caseId":"B07-fork-all-rings","note":"B's first stamped vertex is the forked (.3,.02)","result":"FAIL","expected":[0.3,0.02],"actual":[0.270663024501718,0.13092565511610935],"tolerance":0.000001,"reason":"component 0 |actual-expected|=0.029336975498282014 > 0.000001"}
+{"caseId":"G02-save-reload-logical","note":"reload preserves logical projection (order + matrices inputs), not JSON key order","result":"PASS"}
+{"caseId":"G02-save-reload-logical","note":"permuted key order yields identical logical projection","result":"PASS"}
+{"caseId":"B08-evaluated-save-reload","note":"full evaluated state identical after reload at t=2 (matrices, geometry, order, phases, source refs)","result":"PASS"}
+{"caseId":"B08-evaluated-save-reload","note":"full evaluated state identical after reload at t=7 (matrices, geometry, order, phases, source refs)","result":"PASS"}
+{"caseId":"B08-evaluated-save-reload","note":"serialized schema revision is 2","result":"PASS"}
+{"caseId":"B08-evaluated-save-reload","note":"rotation order survives serialization","result":"PASS"}
+{"caseId":"B08-evaluated-save-reload","note":"symmetry order survives serialization","result":"PASS"}
+{"caseId":"G02-reject-wrong-revision-and-unknown-operator","note":"wrong motif revision rejected","result":"PASS","diagnostic":"field 'motifRevision': unknown motif reference motif-A@2","expectedField":"motifRevision","actualField":"motifRevision"}
+{"caseId":"G02-reject-wrong-revision-and-unknown-operator","note":"unknown operator rejected","result":"PASS","diagnostic":"field 'operator': unknown operator \"zoom\"","expectedField":"operator","actualField":"operator"}
+{"caseId":"G02-reject-wrong-revision-and-unknown-operator","note":"earlier incomplete schema revision refused (explicit, no silent reinterpretation)","result":"PASS","diagnostic":"field 'schemaVersion': wrong revision: expected 2, got 1; schema 2 adds symmetryN/instanceOrder — earlier documents are refused (explicit migration required, no silent reinterpretation)","expectedField":"schemaVersion","actualField":"schemaVersion"}
+{"caseId":"B01-motif-immutability","note":"nested vertex mutation attempt (outcome: no-throw) leaves saved geometry unchanged","result":"FAIL","detail":"vertices[0][0]=99"}
+{"caseId":"B02-unique-occurrence-ids","note":"duplicate occurrence identifier rejected before commit","result":"PASS","diagnostic":"field 'id': duplicate occurrence id 'A'","expectedField":"id","actualField":"id"}
+{"caseId":"B02-unique-occurrence-ids","note":"rejected operation leaves the composition unchanged","result":"PASS"}
+{"caseId":"B02-unique-occurrence-ids","note":"malformed motif reference rejected","result":"PASS","diagnostic":"field 'motifRevision': unknown motif reference motif-nope@1","expectedField":"motifRevision","actualField":"motifRevision"}
+{"caseId":"B02-unique-occurrence-ids","note":"composition still unchanged after malformed reference","result":"PASS"}
+{"caseId":"B02-occurrence-count-bound","note":"boundary: 16 occurrences accepted","result":"PASS"}
+{"caseId":"B02-occurrence-count-bound","note":"occurrence beyond the controlling bound rejected with field diagnostic","result":"PASS","diagnostic":"field 'occurrences': composition already holds 16 occurrences (controlling bound); refuse rather than partially commit","expectedField":"occurrences","actualField":"occurrences"}
+{"caseId":"B02-occurrence-count-bound","note":"no partial commit on bound violation","result":"PASS"}
+{"caseId":"B03-authored-symmetry-state","note":"orbit operator without symmetry count rejected (incomplete authored state)","result":"PASS","diagnostic":"field 'symmetryN': orbit operators require an integer symmetry count, got undefined","expectedField":"symmetryN","actualField":"symmetryN"}
+{"caseId":"B03-authored-symmetry-state","note":"'none' operator rejects a symmetry count","result":"PASS","diagnostic":"field 'symmetryN': operator 'none' takes no symmetry count (got 6)","expectedField":"symmetryN","actualField":"symmetryN"}
+{"caseId":"B03-authored-symmetry-state","note":"unknown instance order rejected","result":"PASS","diagnostic":"field 'instanceOrder': unknown instance order \"rotations-only\"","expectedField":"instanceOrder","actualField":"instanceOrder"}
+{"caseId":"B03-authored-symmetry-state","note":"two supported instance orders documented","result":"PASS"}
+{"caseId":"B03-authored-symmetry-state","note":"default order stamps rotations first","result":"PASS"}
+{"caseId":"B03-authored-symmetry-state","note":"explicit 'reflections-then-rotations' order is respected in resolved geometry","result":"PASS"}
+{"caseId":"B03-authored-symmetry-state","note":"both orders produce the same instance set","result":"PASS"}
+{"caseId":"B04-evaluate-composition","note":"ordered occurrences by layer order","result":"PASS"}
+{"caseId":"B04-evaluate-composition","note":"phases resolved from authored clocks","result":"PASS","actual":[12,22,19],"expected":[12,22,19],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"B04-evaluate-composition","note":"orbit-C6 yields six resolved matrices","result":"PASS"}
+{"caseId":"B04-evaluate-composition","note":"resolved geometry derives from authored motif","result":"FAIL","expected":[0.25,0.02],"actual":[0.24037866636709623,0.07154087471911595],"tolerance":0.000001,"reason":"component 0 |actual-expected|=0.009621333632903767 > 0.000001"}
+{"caseId":"B05-none-operator-bypass","note":"'none' yields a single untransformed instance","result":"PASS"}
+{"caseId":"B05-none-operator-bypass","note":"identity matrix under none (bypass convention)","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got [1,0] in [[1,0],[0,1]]","noPassPossible":true}
+{"caseId":"D03-nonzero-phase","note":"R(pi/2)v = (-0.02, 0.25)","result":"PASS","actual":[-0.019999999999999987,0.25],"expected":[-0.02,0.25],"tolerance":0.000001,"maxDeviation":1.3877787807814457e-17}
+{"caseId":"D03-nonzero-phase","note":"R(pi/2)Fv = (0.02, 0.25)","result":"PASS","actual":[0.020000000000000014,0.25],"expected":[0.02,0.25],"tolerance":0.000001,"maxDeviation":1.3877787807814457e-17}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r0 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r1 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r2 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r3 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r4 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-r5 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f0 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f1 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f2 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f3 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f4 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"nonzero-phase D6: R(P)*D6-f5 stays in orbit","result":"PASS","detail":"invariance at 90deg"}
+{"caseId":"D03-nonzero-phase","note":"phase -270deg equivalent to +90deg (angles modulo full turn)","result":"REFUSED","reason":"field 'actual': all components must be finite numbers, got [-1.8369701987210297e-16,-1] in [[-1.8369701987210297e-16,-1],[1,-1.8369701987210297e-16]]","noPassPossible":true}
+{"caseId":"A05-snapshot-interval","note":"snapshot at t=2 is 22deg","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"A05-snapshot-interval","note":"advancement within the uninterrupted interval is valid","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"A05-snapshot-interval","note":"advancement across a scheduled event boundary refused","result":"PASS","diagnostic":"field 'snapshot-interval': advancing 3.1s from localT=2 crosses the next scheduled event at t=5; snapshot advancement is restricted to its uninterrupted interval — use phaseAt(5.1) for full-schedule evaluation","expectedField":"snapshot-interval","actualField":"snapshot-interval"}
+{"caseId":"A05-snapshot-interval","note":"stale snapshot cannot silently represent t=8","result":"PASS","diagnostic":"field 'snapshot-interval': advancing 6s from localT=2 crosses the next scheduled event at t=5; snapshot advancement is restricted to its uninterrupted interval — use phaseAt(8) for full-schedule evaluation","expectedField":"snapshot-interval","actualField":"snapshot-interval"}
+{"caseId":"A05-snapshot-interval","note":"full-schedule evaluation at t=8 is 8deg (via phaseAt)","result":"PASS","actual":[8],"expected":[8],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"A05-snapshot-interval","note":"malformed snapshot rejected","result":"PASS","diagnostic":"field 'snapshot': expected a snapshot produced by snapshotAt (phaseDeg, rateDegPerSec, paused, localT)","expectedField":"snapshot","actualField":"snapshot"}
+{"caseId":"A05-snapshot-interval","note":"negative elapsed rejected","result":"PASS","diagnostic":"field 'dt': expected a finite elapsed >= 0, got -1","expectedField":"dt","actualField":"dt"}
+{"caseId":"A05-snapshot-interval","note":"negative snapshot time rejected","result":"PASS","diagnostic":"field 't': expected a finite time >= 0, got -1","expectedField":"t","actualField":"t"}
+{"caseId":"A05-snapshot-interval","note":"advancement ending exactly at the event time equals phaseAt (continuous state)","result":"PASS","actual":[22],"expected":[22],"tolerance":0.000001,"maxDeviation":0}
+{"caseId":"C05-deferred-accounting","note":"explicit DEFERRED record retained for keyed variation","result":"FAIL","detail":"deferred record present"}
+{"caseId":"G02-keyed-variation","result":"DEFERRED","reason":"Optional deterministic keyed variation (spec G02): not required for this reference scope; recorded as DEFERRED with stable-orbit requirement noted for a future commission. R1 C05: retained as bookkeeping only, no assertion-level PASS."}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6: forward stamped membership equals independent barycentric oracle (625-point grid)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6: inverse-folded membership equals independent barycentric oracle (625-point grid)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 independent oracle at (0.32,0.07) = inside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 forward route matches independent oracle at (0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 inverse route matches independent oracle at (0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 independent oracle at (0.32,-0.07) = outside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 forward route matches independent oracle at (0.32,-0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 inverse route matches independent oracle at (0.32,-0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 independent oracle at (-0.32,0.07) = outside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 forward route matches independent oracle at (-0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 inverse route matches independent oracle at (-0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 independent oracle at (0.5,0.5) = outside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 forward route matches independent oracle at (0.5,0.5)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"C6 inverse route matches independent oracle at (0.5,0.5)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","result":"PASS","detail":"C6 boundary points (all three routes, reported separately per spec): 2"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6: forward stamped membership equals independent barycentric oracle (625-point grid)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6: inverse-folded membership equals independent barycentric oracle (625-point grid)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 independent oracle at (0.32,0.07) = inside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 forward route matches independent oracle at (0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 inverse route matches independent oracle at (0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 independent oracle at (0.32,-0.07) = inside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 forward route matches independent oracle at (0.32,-0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 inverse route matches independent oracle at (0.32,-0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 independent oracle at (-0.32,0.07) = inside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 forward route matches independent oracle at (-0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 inverse route matches independent oracle at (-0.32,0.07)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 independent oracle at (0.5,0.5) = outside","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 forward route matches independent oracle at (0.5,0.5)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","note":"D6 inverse route matches independent oracle at (0.5,0.5)","result":"PASS"}
+{"caseId":"D01-independent-barycentric-oracle","result":"PASS","detail":"D6 boundary points (all three routes, reported separately per spec): 4"}
+{"caseId":"D02-independent-boundary-exclusions","note":"C6: no implementation boundary claim outside the independently determined set","result":"PASS"}
+{"caseId":"D02-independent-boundary-exclusions","note":"C6: no independently determined boundary point missed by the implementation","result":"PASS"}
+{"caseId":"D02-independent-boundary-exclusions","result":"PASS","detail":"C6 independent boundary set size=2; implementation-reported boundary set size=2; sets agree","independentBoundarySet":["-0.400,-0.050","0.400,0.050"],"boundaryConvention":"within 1e-8 design units of any stamped edge (controlling spec G01)"}
+{"caseId":"D02-independent-boundary-exclusions","note":"D6: no implementation boundary claim outside the independently determined set","result":"PASS"}
+{"caseId":"D02-independent-boundary-exclusions","note":"D6: no independently determined boundary point missed by the implementation","result":"PASS"}
+{"caseId":"D02-independent-boundary-exclusions","result":"PASS","detail":"D6 independent boundary set size=4; implementation-reported boundary set size=4; sets agree","independentBoundarySet":["-0.400,-0.050","-0.400,0.050","0.400,-0.050","0.400,0.050"],"boundaryConvention":"within 1e-8 design units of any stamped edge (controlling spec G01)"}
