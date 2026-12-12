@@ -76,7 +76,7 @@ Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional 
 
 ## Branches
 
-Work after research closure is on two branches not merged into `main`; see [README, Branches](README.md#branches). `prototype/exploratory` (to 2026-12-06) holds the exploratory application campaign (`prototype/`, conditional finish). `review/e04-reference-r1` (to 2026-12-08) holds the reference test laboratory `experiments/lab/` (M0, E01 G01–G03, E04 with R1 remediation). Which line continues is an open owner decision.
+Work after research closure was merged into `main` on 2026-12-12 at the owner's request ("merge the other unmerged branches too"); see [README, Branches](README.md#branches). `prototype/exploratory` (to 2026-12-06) brought the exploratory application campaign (`prototype/`, conditional finish). `review/e04-reference-r1` (to 2026-12-08) brought the reference test laboratory `experiments/lab/` (M0, E01 G01–G03, E04 with R1 remediation). `review/e04-reference-r1-draft` (failed R1 draft, marked not for merge) was not merged. Branches are kept. Earlier entries above that say "not merged" record the state at the time. Which line continues is still an open owner decision.
 
 ## Decision register
 
