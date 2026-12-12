@@ -1,0 +1,33 @@
+# C03-T06 — Repository-only authoring packet (provisional)
+Target application: prototype/index.html at commit 4eacc756899a6b8795e086495609acc6eb8fb000, blob b383564161d01bb4cc489e9e5649f86a0f45932b. No production API or independent agent acceptance is implied. Read ../../README.md, ../../../AGENTS.md and ../RECOVERY_2026-12-06.md. Use a scratch copy; never merge main or overwrite existing authored work.
+
+## Start and finish
+Start from agent-project.json in this directory. Copy it to a new output file, modify only the requested fields, validate using the exact application core, round-trip the JSON, and render a static SVG for review. Return the candidate, a field-level change summary, validation output, SVG, and limitations. Keep original text, IDs, clocks and cues unless the task expressly changes them. Never enable automatic unassessed visual animation. Do not claim human usability or independent agent acceptance from core tests.
+
+## Actual project contract
+All objects have exact keys; unknown fields are rejected. Project.parse(text) returns {p,d}; Project.encode(p) validates and emits JSON; Project.validate(p) returns {p,d}. These are inline lexical JS modules, not exported public package APIs. 16 MiB UTF-8 project cap. Use schema rreverie.project/2. Existing /1 migration is limited to appearance defaults. Use complete example files, not a fragment, for GUI import.
+
+| Section | Fields and constraints |
+|---|---|
+| state | workspace mandala/kaleidoscope/reader/composition; draft/source well-formed strings max 1 MiB each; revision safe integer 0..MAX_SAFE_INTEGER-1; textSize integer 16..36 |
+| reader | mode words/phrases/sentences; anchor {revision,offset}; rate 60..600 WPM; hold 0..1000 ms |
+| geometry | layers and clocks paired by index and ID, 1..16; selected existing ID; nextId integer 2..999999999 greater than every active numeric ID; cursor 0..3600 s |
+| lens | params, probe, clock, asset, identity (0..999999999; nonzero if asset) |
+| composition | anchor, cues (0..128), visual/text booleans |
+
+Anchors are UTF-16 string offsets at word starts, or zero for reader/composition cursor, with current source revision. ASCII whitespace segmentation only; non-ASCII retains plain text. Cue anchors must be actual word starts on current revision. Cue keys revision/offset/target; increasing offsets, one revision per cue list, revision cannot exceed source revision. Target neutral, layer-N, or lens:N (positive integer up to nine digits). Missing and obsolete cues remain discoverable and resolve neutral. Do not invent anchors; use Segments.build(source,revision).words. Source revision changes require anchor review and cue reauthoring.
+
+Layer keys: id (layer-N, positive 1..9 digits), shape (triangle/petal/polygon/disk/annulus/rosette), count integer 1..12, mirror boolean, radius 0..1, scale .01..1, phase -360..360 degrees, sides integer 3..12, inner 0..0.95, e 0..0.99, cx/cy 0..1, fill/stroke #RRGGBB, filled boolean, width 0..0.05, opacity 0..1. Use ID lookup rather than array index for edits. Reorder clocks along with layers. Allocate new IDs from nextId and increment; do not intentionally reuse IDs. Deletion must leave one layer and valid selected ID. Preserve dangling cues and report them. A clock object in geometry is {id,events}. Each event {at,phase,rate,paused}; 1..128 events, strictly increasing time 0..3600 s, first at 0 with phase within ±360; subsequent phase within ±1296360; rate ±360 deg/s; paused boolean. Temporal.edit replaces events at/after cursor; use explicit phase edit for phase changes rather than changing only layer.phase. Temporal.evaluate and wrap produce effective phase for rendering.
+
+Lens params: mode none/cyclic/dihedral; count integer 1..12; phase/rotation ±360 deg; zoom .1..10; cx/cy/su/sv 0..1. Probe {w,h,x,y,crop}: integer dimensions 1..2048, x/y continuous within inclusive viewport; crop null or half-open integer bounds within asset dimensions, nonempty. Lens clock is event array, not {id,events}. Asset null or exact {kind,label,width,height}; kind png/video/synthetic, label string <=1024 chars, dimensions integer 1..2048. Synthetic only Original reference chart A, 800x400. Actual media bytes not included; missing external media restored neutral, replacement requires reassociation. No hash, location, duration or media frame cursor persisted. Never claim metadata proves file equality.
+
+Presets: rreverie.preset/1 exact {schema,kind,data}, 256 KiB. Families layer (layer fields except id), mandala (1..16 {layer,motion} entries), lens (params), reader ({mode,rate,hold,size,font,line,align}; font serif/sans, line strings 1.4/1.65/2, align start/center), temporal ({rate,paused}). motion rate ±360, paused boolean. Preset.candidate validates copy; mandala appends with new IDs. Reader typography and presentation mode are session preferences in project/2. Do not assume preset or project captures every UI setting.
+
+## Procedure and acceptance
+1. Pin the application blob above. Read the source modules project-core, radial-core, temporal-core, segment-core, composition-core, rreverie-lens, preset-core, mandala-renderer; this packet is a convenience, source wins.
+2. Run `node handoff-smoke.cjs` from this directory (Node 22+). Optional argument is a trusted local index.html. It executes extracted core scripts, never untrusted HTML. Outputs smoke results and static SVG to a separate output directory. No dependencies beyond Node for core test. Browser test trial.py uses Python Playwright/Chromium with adjacent index.html; stage separately.
+3. For the commission: change layer-2 opacity to .55, preserve all other data; generate effective-phase SVG, reject invalid count 99, demonstrate exact JSON data roundtrip. Report if baseline differs or validator rejects. No hidden mutation or auto repair.
+4. GUI verification remains separate: open project using Open project, confirm replacement, choose Show motif sketch and diagnostics, then Render static snapshot; Escape hides it. Static artwork is unassessed. No autoplay.
+
+## Known limitations / next acceptance
+This is a self-authored packet with repository-only smoke execution, not blind verification by Codex or another agent. Independent agent must execute commission without chat context and return artifacts before claiming independent acceptance. No structured errors, operation API, formal JSON Schema, undo transaction service, content-addressed asset resolver or cross-platform renderer guarantee. T04/T05 core evidence is adjacent. CR01 and full research experimental acceptance remain open. Do not treat the proposed architecture as approved.

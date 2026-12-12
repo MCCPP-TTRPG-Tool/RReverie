@@ -1,0 +1,91 @@
+{
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "results": [
+    {
+      "id": "G01",
+      "observation": "Annulus hole exists only in SVG path construction; Radial.points/instances exposes outer contour only",
+      "outerVertices": 96,
+      "svgContours": 2
+    },
+    {
+      "id": "G02",
+      "observation": "Centered circular motif expands to 12 coincident geometric disks (up to floating-point tolerance); no stabilizer-aware deduplication",
+      "instances": 12
+    },
+    {
+      "id": "G03",
+      "observation": "Valid design extends beyond viewport; no explicit clipping/fit warning in core",
+      "extent": [
+        750,
+        150,
+        1050,
+        450
+      ]
+    },
+    {
+      "id": "G04",
+      "observation": "Fixed 96-vertex curved motif at both resolutions; mandatory opaque ground; no adaptive tessellation/export alpha option",
+      "vertices": 96
+    },
+    {
+      "id": "G05",
+      "observation": "Lens phase has no effect in none mode; source rotation is separate parameter"
+    },
+    {
+      "id": "G06",
+      "observation": "Nearest sampling produces abrupt texel transition; no interpolation/filter choice",
+      "low": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "high": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "G07",
+      "observation": "Premultiplied linear pipeline discards RGB of fully transparent texels; partial-alpha sample preserved in this fixture",
+      "output": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        200,
+        128
+      ],
+      "transparent": 1,
+      "partial": 1
+    },
+    {
+      "id": "G08",
+      "observation": "Vector viewport cap 2048; raster cap 1024; no common output capability negotiation"
+    },
+    {
+      "id": "G09",
+      "observation": "Half-open crop and transparent exterior preserved; retain explicit border policy",
+      "bytes": [
+        255,
+        0,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "G10",
+      "observation": "Radial fold and lens inverse angle fold agree for this dihedral fixture; forward geometry and inverse sampling remain distinct evaluation paths",
+      "foldRadians": 0.3366370614359173
+    }
+  ],
+  "scope": "actual extracted pure JS core; finite characterization; no browser, image-quality review, parser/security assessment, performance measurement or independent Node rerun"
+}

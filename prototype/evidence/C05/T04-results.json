@@ -1,0 +1,35 @@
+{
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "fixtureBlob": "b4cd76d5423d60d25eb9189e09b99649a12b6feb",
+  "results": [
+    {
+      "id": "AU01",
+      "result": "pure layer candidate can be produced without mutating original"
+    },
+    {
+      "id": "AU02",
+      "result": "different invalid fields yield same generic message",
+      "errors": [
+        "Invalid layer field",
+        "Invalid layer field"
+      ]
+    },
+    {
+      "id": "AU03",
+      "result": "layer edit accepts unknown field that project validator refuses"
+    },
+    {
+      "id": "AU04",
+      "result": "preset candidate validates copy and preserves original; no commit service required for candidate construction"
+    },
+    {
+      "id": "AU05",
+      "result": "two independently valid full snapshots from same base; replacing first with second loses first edit; project validator does not compare document revisions"
+    },
+    {
+      "id": "AU06",
+      "result": "isolated static candidate render possible; no shared preview/commit token demonstrated"
+    }
+  ],
+  "scope": "actual extracted core with TextEncoder adapter; snapshot replacement is a modeled scenario not GUI race; no independent Node run"
+}

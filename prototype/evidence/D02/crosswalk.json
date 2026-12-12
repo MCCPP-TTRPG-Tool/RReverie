@@ -1,0 +1,587 @@
+{
+  "schema": "study.research-crosswalk/1",
+  "sourceBranch": "prototype/exploratory",
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "studies": [
+    {
+      "id": "T01",
+      "source": "research/studies/T01-use-cases/README.md",
+      "theme": "Independent visual/reading use cases; simpler rivals",
+      "domains": [
+        "D01-03",
+        "D01-04",
+        "D01-07",
+        "D01-08",
+        "D01-12"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T01–05; C06",
+      "gap": "Keep original use cases; compare actual utility, not assumed emotional or reading benefit"
+    },
+    {
+      "id": "T02",
+      "source": "research/studies/T02-accessibility/README.md",
+      "theme": "Separate controls, neutral defaults, final composite screening",
+      "domains": [
+        "D01-07",
+        "D01-09",
+        "D01-12",
+        "D01-13"
+      ],
+      "status": "Partial policy; assessment open",
+      "evidence": "Recovery B07; C04 T06; C06",
+      "gap": "Preserve restrictions; actual final output and accessibility evaluation required"
+    },
+    {
+      "id": "T03",
+      "source": "research/studies/T03-art-history/README.md",
+      "theme": "Material vocabulary, distinct cultural contexts, original ornament briefs",
+      "domains": [
+        "D01-03",
+        "D01-11"
+      ],
+      "status": "Partial artistic trials",
+      "evidence": "C04 T05",
+      "gap": "Retain provenance; no approved aesthetic, cultural equivalence or cleared source assets"
+    },
+    {
+      "id": "T04",
+      "source": "research/studies/T04-perceptual-storytelling/README.md",
+      "theme": "Recognizable material, recurrence, cuts and independent cues",
+      "domains": [
+        "D01-06",
+        "D01-08",
+        "D01-12"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T02/T04",
+      "gap": "Simple montage rival; no emotional efficacy, sound or actual dream sequence established"
+    },
+    {
+      "id": "T05",
+      "source": "research/studies/T05-radial-mathematics/README.md",
+      "theme": "Coordinate contracts, forward/inverse symmetry, independent phase",
+      "domains": [
+        "D01-03",
+        "D01-04",
+        "D01-06"
+      ],
+      "status": "Partial implemented",
+      "evidence": "C05 T02; C04 T01/T05",
+      "gap": "Complete contours, aspect and transform oracles; no automatic 12-primitive mandate"
+    },
+    {
+      "id": "T06",
+      "source": "research/studies/T06-generative-geometry/README.md",
+      "theme": "Immediate/retained/hybrid authoring and vector export",
+      "domains": [
+        "D01-03",
+        "D01-09",
+        "D01-10",
+        "D01-11"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T05; C03; C06",
+      "gap": "Compare retained model and evaluated output; no third-party implementation adopted"
+    },
+    {
+      "id": "T07",
+      "source": "research/studies/T07-kaleidoscope-algorithms/README.md",
+      "theme": "Fold separate from sampling and media lifecycle",
+      "domains": [
+        "D01-04",
+        "D01-05"
+      ],
+      "status": "Partial implemented",
+      "evidence": "C05 T02; recovery B06",
+      "gap": "Actual clip/PTS/ownership and full E02 remain open; no graph/backend selected"
+    },
+    {
+      "id": "T08",
+      "source": "research/studies/T08-distortions-transforms/README.md",
+      "theme": "Typed coordinate/color/coverage/composite operators",
+      "domains": [
+        "D01-04",
+        "D01-08"
+      ],
+      "status": "Limited subset",
+      "evidence": "C05 T02 G05–09",
+      "gap": "Lens and color helpers exist; general stack, displacement, masks and transitions not demonstrated"
+    },
+    {
+      "id": "T09",
+      "source": "research/studies/T09-generative-imagery/README.md",
+      "theme": "Stateless fields distinct from evolving systems",
+      "domains": [
+        "D01-03",
+        "D01-04",
+        "D01-06"
+      ],
+      "status": "Not demonstrated beyond symmetry",
+      "evidence": "D01; C05 AD14",
+      "gap": "Smooth typed field optional rival; defer solvers/particles until justified"
+    },
+    {
+      "id": "T10",
+      "source": "research/studies/T10-temporal-feedback/README.md",
+      "theme": "Bounded history with reset/step/seek; independent audio features",
+      "domains": [
+        "D01-06",
+        "D01-12"
+      ],
+      "status": "Not implemented",
+      "evidence": "D01; C05 T03",
+      "gap": "Independent clocks are not feedback buffers; E03 reference remains open"
+    },
+    {
+      "id": "T11",
+      "source": "research/studies/T11-media-input-output/README.md",
+      "theme": "Separate source/timebase/ownership/export contracts",
+      "domains": [
+        "D01-05",
+        "D01-11"
+      ],
+      "status": "Partial implemented",
+      "evidence": "Recovery B06; C05 T05",
+      "gap": "Static export and local sampling, no deterministic sequence/clip encode or actual cross-platform validation"
+    },
+    {
+      "id": "T12",
+      "source": "research/studies/T12-visual-synthesis-consolidation/README.md",
+      "theme": "Minimal visual labs and 88-check consolidation",
+      "domains": [
+        "D01-03",
+        "D01-04",
+        "D01-05",
+        "D01-06",
+        "D01-11",
+        "D01-13"
+      ],
+      "status": "Partial",
+      "evidence": "C04/C05; recovery",
+      "gap": "E01/E02 partial; E03 missing; retain original fixture mapping and no blanket tolerance"
+    },
+    {
+      "id": "T13",
+      "source": "research/studies/T13-rsvp-reading-research/README.md",
+      "theme": "Reading recognition, comprehension and timing distinct",
+      "domains": [
+        "D01-07"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T04; C05 T03",
+      "gap": "Plain/manual/timed useful; no efficacy or focal-alignment claim"
+    },
+    {
+      "id": "T14",
+      "source": "research/studies/T14-existing-rsvp-software/README.md",
+      "theme": "Mode-independent source position and explicit scheduler",
+      "domains": [
+        "D01-06",
+        "D01-07",
+        "D01-02"
+      ],
+      "status": "Partial",
+      "evidence": "C05 T01/T03; recovery B04",
+      "gap": "Coverage vs clock policy; stable bookmarks and layout review"
+    },
+    {
+      "id": "T15",
+      "source": "research/studies/T15-text-segmentation-layout/README.md",
+      "theme": "Immutable source, explicit offset, locale-aware derived units",
+      "domains": [
+        "D01-02",
+        "D01-07"
+      ],
+      "status": "Partial with material gap",
+      "evidence": "C05 T01/T03",
+      "gap": "UTF-16 current, UTF-8 candidate not mandated; Unicode conformance and version integrity open"
+    },
+    {
+      "id": "T16",
+      "source": "research/studies/T16-temporal-typography/README.md",
+      "theme": "Reading, directed narrative, expressive fragments; position/time/event cues",
+      "domains": [
+        "D01-06",
+        "D01-07",
+        "D01-08"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T02/T04; C05 T03",
+      "gap": "Typed cue intervals/events, reveal/hold, optional narration absent or unverified"
+    },
+    {
+      "id": "T17",
+      "source": "research/studies/T17-text-consolidation/README.md",
+      "theme": "Minimal reader and seven presentation rivals; E04",
+      "domains": [
+        "D01-07",
+        "D01-08",
+        "D01-13"
+      ],
+      "status": "Partial",
+      "evidence": "C04 T04; C05 T03",
+      "gap": "Preserve independent plain reader; 52 prior checks remain mapped, not executed as complete suite"
+    },
+    {
+      "id": "T18",
+      "source": "research/studies/T18-composition-software/README.md",
+      "theme": "Layered/cue composition versus graphs and offline",
+      "domains": [
+        "D01-08",
+        "D01-09"
+      ],
+      "status": "Partial",
+      "evidence": "C06; C05 AD09/15",
+      "gap": "Small layered player candidate; general graph deferred, no editor adopted"
+    },
+    {
+      "id": "T19",
+      "source": "research/studies/T19-timing-transport/README.md",
+      "theme": "Independent clock domains and declared synchronization",
+      "domains": [
+        "D01-05",
+        "D01-06",
+        "D01-08",
+        "D01-12"
+      ],
+      "status": "Partial",
+      "evidence": "C05 T03; C04 T06",
+      "gap": "Local clocks exist; actual media mapping, synchronization groups and latency not proven"
+    },
+    {
+      "id": "T20",
+      "source": "research/studies/T20-audiovisual-modulation/README.md",
+      "theme": "Authored/recorded/shared/live scalar/event controls",
+      "domains": [
+        "D01-06",
+        "D01-08"
+      ],
+      "status": "Not demonstrated",
+      "evidence": "D01; C05 AD09",
+      "gap": "E05 known control replay first candidate; audio analysis optional; no audio runtime"
+    },
+    {
+      "id": "T21",
+      "source": "research/studies/T21-human-agent-authoring/README.md",
+      "theme": "Versioned manifest and identity-addressed human/agent edits",
+      "domains": [
+        "D01-02",
+        "D01-09",
+        "D01-10"
+      ],
+      "status": "Partial",
+      "evidence": "C03; C05 AU01–06",
+      "gap": "Shared operation API, atomic revision-bound preview/history and independent parity open"
+    },
+    {
+      "id": "T22",
+      "source": "research/studies/T22-runtime-delivery/README.md",
+      "theme": "Runtime/delivery alternatives and workload measurements",
+      "domains": [
+        "D01-01",
+        "D01-04",
+        "D01-05",
+        "D01-13"
+      ],
+      "status": "Partial reference environment",
+      "evidence": "Recovery B09; D01",
+      "gap": "Standalone browser lab, not production backend selection; no benchmarks or platform parity"
+    },
+    {
+      "id": "T23",
+      "source": "research/studies/T23-combined-presentation-consolidation/README.md",
+      "theme": "Combined presentation A–D, E05/E06 reference scopes",
+      "domains": [
+        "D01-06",
+        "D01-08",
+        "D01-10",
+        "D01-12"
+      ],
+      "status": "Partial/mock",
+      "evidence": "C04 T06; C05 closure",
+      "gap": "Retain independent/offline rivals; no real host or modulation proof"
+    },
+    {
+      "id": "T24",
+      "source": "research/studies/T24-internal-visual-world-inventory/README.md",
+      "theme": "Pinned internal visual/world source and handoff inventory",
+      "domains": [
+        "D01-05",
+        "D01-11",
+        "D01-12"
+      ],
+      "status": "Documentary plus selected source use",
+      "evidence": "C04 T04/T05; C05 T05",
+      "gap": "Actual excerpt and generated SVG; ArtKit/RMap import and permissions open"
+    },
+    {
+      "id": "T25",
+      "source": "research/studies/T25-internal-audio-studio-inventory/README.md",
+      "theme": "Pinned audio/semantic control sources and explicit exchange",
+      "domains": [
+        "D01-06",
+        "D01-08",
+        "D01-11",
+        "D01-12"
+      ],
+      "status": "Documentary only",
+      "evidence": "D01; C04 closure",
+      "gap": "No RSynth/RMIDI/Soundstage/RFoley runtime integration; explicit recorded controls candidate"
+    },
+    {
+      "id": "T26",
+      "source": "research/studies/T26-host-integration-failure-containment/README.md",
+      "theme": "Host authority, frame ownership, bypass and failure containment",
+      "domains": [
+        "D01-12"
+      ],
+      "status": "Mock only",
+      "evidence": "C04 T06",
+      "gap": "HB0 first; HB1 conditional, HB2 actual scene adapter evidence required; no safety/isolation proof"
+    },
+    {
+      "id": "T27",
+      "source": "research/studies/T27-rodaycia-presentation-briefs/README.md",
+      "theme": "Five grounded Rodaycia briefs and simpler alternatives",
+      "domains": [
+        "D01-03",
+        "D01-04",
+        "D01-07",
+        "D01-08",
+        "D01-12"
+      ],
+      "status": "Partial experimental fixtures",
+      "evidence": "C04 T01–06",
+      "gap": "No canon/artistic approval, actual game integration or transformed condition behavior"
+    },
+    {
+      "id": "T28",
+      "source": "research/studies/T28-evidence-license-reuse-audit/README.md",
+      "theme": "Evidence/license/reuse audit and source permissions",
+      "domains": [
+        "D01-11",
+        "D01-13",
+        "D01-14"
+      ],
+      "status": "Documentary plus preservation",
+      "evidence": "Recovery; C05; D01",
+      "gap": "No blanket reuse or distribution clearance; verify selected dependencies/assets when commissioned"
+    },
+    {
+      "id": "T29",
+      "source": "research/studies/T29-complete-experimental-specification/README.md",
+      "theme": "Six experiments, fourteen scenarios, 270 prior IDs",
+      "domains": [
+        "D01-13",
+        "D01-14"
+      ],
+      "status": "Partial observations only",
+      "evidence": "C01–C05; D01",
+      "gap": "Original criteria remain controlling; no full E/S acceptance or new per-ID rerun"
+    },
+    {
+      "id": "T30",
+      "source": "research/studies/T30-architecture-priorities/README.md",
+      "theme": "Independent-first A, conditional B, offline D, defer C",
+      "domains": [
+        "D01-01",
+        "D01-08",
+        "D01-12"
+      ],
+      "status": "Candidate supported, not adopted",
+      "evidence": "C05 closure; C06",
+      "gap": "Reconcile with modular architecture; preserve no-compositor rival and actual cost evidence"
+    },
+    {
+      "id": "T31",
+      "source": "research/studies/T31-critical-review/README.md",
+      "theme": "Critical review, explicit unresolved gaps",
+      "domains": [
+        "D01-13",
+        "D01-14"
+      ],
+      "status": "Partial documentary follow-through",
+      "evidence": "Recovery; C05; D01",
+      "gap": "CR01 remains; CR02/03 corrections preserved; no independent review claimed"
+    },
+    {
+      "id": "T32",
+      "source": "research/studies/T32-final-synthesis-handoff/README.md",
+      "theme": "Conditional finish, M0 scope freeze and bounded commission",
+      "domains": [
+        "D01-01",
+        "D01-13",
+        "D01-14"
+      ],
+      "status": "Handoff preparation only",
+      "evidence": "D01; C05; C06",
+      "gap": "Original research handoff not release authorization; eventual D06 must specify selected scope and open gates"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "E01",
+      "status": "Partial",
+      "coverage": "Geometry, SVG, independent phase",
+      "evidence": "C04 T01/T05; C05 T02",
+      "gap": "Full original G01–03 reference and review",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "E02",
+      "status": "Partial",
+      "coverage": "Still mapping, color, crop, reported WebM sample",
+      "evidence": "C04 T03; C05 T02; recovery B06",
+      "gap": "L01–03/M01 complete reference and actual applicable media lifecycle",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "E03",
+      "status": "Not demonstrated",
+      "coverage": "Independent clocks only, not history",
+      "evidence": "D01-06/12",
+      "gap": "H01–03 bounded recurrence/reset/replay; actual graphics conditional",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "E04",
+      "status": "Partial",
+      "coverage": "Original source, reader and logical pacing",
+      "evidence": "C04 T04; C05 T03",
+      "gap": "TF01–09 applicable exact tests, Unicode, actual layout/controls",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "E05",
+      "status": "Not demonstrated",
+      "coverage": "No typed modulation execution",
+      "evidence": "D01-06/08",
+      "gap": "AF01–06 applicable known/recorded input and scheduling",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "E06",
+      "status": "Partial/mock",
+      "coverage": "Source cues, authoring candidates, mock host",
+      "evidence": "C03; C04 T02/T06; C05",
+      "gap": "CF/AU/HF exact criteria, independent parity and actual applicable presentation/host proof",
+      "formalAcceptance": "OPEN"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S01",
+      "experiment": "E01",
+      "status": "Partial actual core/static SVG",
+      "evidence": "C04 T01/T05; C05 G01–04/G10",
+      "gap": "Full G01/G02, reviewed seam/aspect output and original fixture evidence",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S02",
+      "experiment": "E01",
+      "status": "Partial logical clocks",
+      "evidence": "C04 T02; C05 T03 T01–02",
+      "gap": "Original three-ring stop-middle fixture and actual controls",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S03",
+      "experiment": "E02",
+      "status": "Partial actual still; historical clip report",
+      "evidence": "C04 T03; C05 G05–09; recovery B06",
+      "gap": "Full aspect/still-to-clip reference; exact media PTS/decode evidence",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S04",
+      "experiment": "E03",
+      "status": "No demonstrated history channel",
+      "evidence": "D01-06/12",
+      "gap": "H01/H02 reset/step/replay and actual history if claimed",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S05",
+      "experiment": "E04",
+      "status": "Partial logical source/timing",
+      "evidence": "C04 T04; C05 T03",
+      "gap": "Exact original 120-word fixture coverage and actual layout/timing",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S06",
+      "experiment": "E04",
+      "status": "Partial controls/clock evidence",
+      "evidence": "Recovery B04; C05 T03",
+      "gap": "Complete pause/back/rate/plain/resume sequence and anchor proof",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S07",
+      "experiment": "E04/E06",
+      "status": "Partial source-linked static",
+      "evidence": "C04 T02/T04; C06",
+      "gap": "Actual reviewed blank/still/pattern/clip composite and independent controls",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S08",
+      "experiment": "E05",
+      "status": "Not demonstrated",
+      "evidence": "D01-06/08",
+      "gap": "Known periodic signal, unequal render schedules, cue trace",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S09",
+      "experiment": "E06",
+      "status": "Illustrative/mock only",
+      "evidence": "C04 T01/T06",
+      "gap": "Exact early/on-time/late reference and actual host latency if claimed",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S10",
+      "experiment": "E06",
+      "status": "Partial storyboard/mock",
+      "evidence": "C04 T02",
+      "gap": "Two media sources, independent optional text/sound, interrupt/resume and actual reviewed display",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S11",
+      "experiment": "E06",
+      "status": "Mock boundary only",
+      "evidence": "C04 T03/T06",
+      "gap": "Full HF overlap/authority; actual scene lease, HUD and timing if claimed",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S12",
+      "experiment": "E06",
+      "status": "Partial negative core/mock",
+      "evidence": "C05 T01/T04/T05; C04 T06",
+      "gap": "Original combined failure fixtures, actual device/media/crash recovery if claimed",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S13",
+      "experiment": "Cross-cutting",
+      "status": "Partial JSON/geometry replay",
+      "evidence": "C03; C05 T01/T05",
+      "gap": "Full applicable export, cue order, asset identity, provenance and E05 replay",
+      "formalAcceptance": "OPEN"
+    },
+    {
+      "id": "S14",
+      "experiment": "Cross-cutting",
+      "status": "Partial policy/mock",
+      "evidence": "Recovery B07; C04 T06; C06",
+      "gap": "Actual accessible alternatives, final composite screening and independent user controls",
+      "formalAcceptance": "OPEN"
+    }
+  ],
+  "scope": "Study-level selected passages and closure review, not exhaustive per-ID review. Original 270 IDs preserved in experiments/TRACEABILITY.md; CR01 open."
+}

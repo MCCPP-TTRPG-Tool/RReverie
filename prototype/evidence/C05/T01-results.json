@@ -1,0 +1,92 @@
+{
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "fixtureBlob": "b4cd76d5423d60d25eb9189e09b99649a12b6feb",
+  "results": [
+    {
+      "name": "phase disagreement",
+      "accepted": true,
+      "error": null,
+      "observation": {
+        "stored": 90,
+        "effective": 0
+      }
+    },
+    {
+      "name": "parallel clock order mismatch",
+      "accepted": false,
+      "error": "Clock identity mismatch",
+      "observation": null
+    },
+    {
+      "name": "dangling cue valid",
+      "accepted": true,
+      "error": null,
+      "observation": {
+        "target": "neutral",
+        "reason": "Associated source unavailable",
+        "cue": {
+          "revision": 2,
+          "offset": 70,
+          "target": "layer-99"
+        }
+      }
+    },
+    {
+      "name": "source changed without revision increment",
+      "accepted": true,
+      "error": null,
+      "observation": {
+        "revision": 2,
+        "anchor": 70,
+        "sourceChanged": true
+      }
+    },
+    {
+      "name": "allocator at upper limit",
+      "accepted": true,
+      "error": null,
+      "observation": {
+        "nextId": 999999999,
+        "nextAfterIncrement": 1000000000
+      }
+    },
+    {
+      "name": "allocator increment beyond limit",
+      "accepted": false,
+      "error": "Invalid selected layer or next ID",
+      "observation": null
+    },
+    {
+      "name": "new optional preference field",
+      "accepted": false,
+      "error": "Invalid fields: mode, anchor, rate, hold",
+      "observation": null
+    },
+    {
+      "name": "asset hash extension",
+      "accepted": false,
+      "error": "Invalid fields: kind, label, width, height",
+      "observation": null
+    },
+    {
+      "name": "historical cue revision",
+      "accepted": true,
+      "error": null,
+      "observation": {
+        "target": "neutral",
+        "reason": "Obsolete source revision"
+      }
+    },
+    {
+      "name": "duplicate JSON key",
+      "accepted": true,
+      "observation": "JSON.parse last value wins; validator sees only parsed object"
+    },
+    {
+      "name": "legacy migration",
+      "accepted": true,
+      "observation": "appearance defaults inserted; existing identity preserved"
+    }
+  ],
+  "scope": "extracted core, TextEncoder adapter; observed acceptance not endorsement; no GUI execution or independent Node rerun"
+}

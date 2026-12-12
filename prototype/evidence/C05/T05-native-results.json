@@ -1,0 +1,307 @@
+{
+  "applicationBlob": "b383564161d01bb4cc489e9e5649f86a0f45932b",
+  "fixtureBlob": "b4cd76d5423d60d25eb9189e09b99649a12b6feb",
+  "results": [
+    {
+      "id": "AP01",
+      "observed": "External PNG metadata and associated identity survive project roundtrip; no image bytes serialized."
+    },
+    {
+      "id": "AP03",
+      "observed": "Distinct RGBA source fixtures with same nominal PNG label/dimensions produce different pixels but identical serialized reference; not encoded PNG files.",
+      "a": [
+        255,
+        0,
+        0,
+        255,
+        0,
+        255,
+        0,
+        255,
+        0,
+        0,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "b": [
+        17,
+        0,
+        0,
+        255,
+        0,
+        255,
+        0,
+        255,
+        0,
+        0,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "AP06",
+      "observed": "Missing target and replacement identity neutral; explicitly available matching identity resolves.",
+      "missing": {
+        "target": "neutral",
+        "reason": "Associated source unavailable",
+        "cue": {
+          "revision": 2,
+          "offset": 70,
+          "target": "lens:1"
+        }
+      },
+      "other": {
+        "target": "neutral",
+        "reason": "Associated source unavailable",
+        "cue": {
+          "revision": 2,
+          "offset": 70,
+          "target": "lens:1"
+        }
+      },
+      "present": {
+        "target": "lens:1",
+        "reason": "Source-position association",
+        "cue": {
+          "revision": 2,
+          "offset": 70,
+          "target": "lens:1"
+        }
+      }
+    },
+    {
+      "id": "AP04-native",
+      "observed": "Project/2 rejects additional digest field. Versioned manifest is external proposal, not supported by native loader."
+    }
+  ],
+  "project": {
+    "schema": "rreverie.project/2",
+    "state": {
+      "workspace": "composition",
+      "draft": "# A Household Matter\r\n\r\nTila heard the bowl break from the pantry.\r\n\r\nShe was counting candles.\r\n\r\nThere were twenty-three in the wooden drawer, fourteen of them unused and the rest burned to varying lengths. She had arranged them by size when something struck the floor in the adjoining room.\r\n\r\nThe sound was considerable.\r\n\r\nFirst came the impact, a sharp report against the stone. Then several smaller noises as the pieces scattered.\r\n\r\nTila put down the candle she was holding.\r\n\r\nFrom the receiving room came a boy's voice.\r\n\r\n\"Oh.\"\r\n\r\nShe went to the doorway.\r\n\r\nDevan stood beside the low table, staring at the remains of a large painted bowl. A little stool had been overturned. The boy's fingers were sticky with syrup.\r\n\r\nHe looked at Tila.\r\n\r\nShe looked at him.\r\n\r\n\"Don't tell Mother.\"\r\n\r\nTila examined the floor.\r\n\r\nThe bowl had been painted with flowering branches, its rim decorated in blue and green. One of the pieces had landed beneath a cushioned chair.\r\n\r\n\"Don't move,\" she said.\r\n\r\n\"Why?\"\r\n\r\n\"You'll cut your feet.\"\r\n\r\nHe looked down at his sandals.\r\n\r\n\"I have shoes.\"\r\n\r\n\"Then you'll cut your shoes.\"\r\n\r\nShe fetched a broom.",
+      "source": "# A Household Matter\r\n\r\nTila heard the bowl break from the pantry.\r\n\r\nShe was counting candles.\r\n\r\nThere were twenty-three in the wooden drawer, fourteen of them unused and the rest burned to varying lengths. She had arranged them by size when something struck the floor in the adjoining room.\r\n\r\nThe sound was considerable.\r\n\r\nFirst came the impact, a sharp report against the stone. Then several smaller noises as the pieces scattered.\r\n\r\nTila put down the candle she was holding.\r\n\r\nFrom the receiving room came a boy's voice.\r\n\r\n\"Oh.\"\r\n\r\nShe went to the doorway.\r\n\r\nDevan stood beside the low table, staring at the remains of a large painted bowl. A little stool had been overturned. The boy's fingers were sticky with syrup.\r\n\r\nHe looked at Tila.\r\n\r\nShe looked at him.\r\n\r\n\"Don't tell Mother.\"\r\n\r\nTila examined the floor.\r\n\r\nThe bowl had been painted with flowering branches, its rim decorated in blue and green. One of the pieces had landed beneath a cushioned chair.\r\n\r\n\"Don't move,\" she said.\r\n\r\n\"Why?\"\r\n\r\n\"You'll cut your feet.\"\r\n\r\nHe looked down at his sandals.\r\n\r\n\"I have shoes.\"\r\n\r\n\"Then you'll cut your shoes.\"\r\n\r\nShe fetched a broom.",
+      "revision": 2,
+      "textSize": 22
+    },
+    "reader": {
+      "mode": "words",
+      "anchor": {
+        "revision": 2,
+        "offset": 0
+      },
+      "rate": 240,
+      "hold": 0
+    },
+    "geometry": {
+      "layers": [
+        {
+          "id": "layer-1",
+          "shape": "annulus",
+          "count": 1,
+          "mirror": false,
+          "radius": 0,
+          "scale": 0.98,
+          "phase": 0,
+          "sides": 5,
+          "inner": 0.83,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#ac8b6c",
+          "stroke": "#695345",
+          "filled": true,
+          "width": 0.006,
+          "opacity": 1
+        },
+        {
+          "id": "layer-2",
+          "shape": "polygon",
+          "count": 6,
+          "mirror": false,
+          "radius": 0.38,
+          "scale": 0.075,
+          "phase": 0,
+          "sides": 4,
+          "inner": 0.2,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#97775c",
+          "stroke": "#6b5846",
+          "filled": true,
+          "width": 0.003,
+          "opacity": 1
+        },
+        {
+          "id": "layer-3",
+          "shape": "annulus",
+          "count": 1,
+          "mirror": false,
+          "radius": 0,
+          "scale": 0.64,
+          "phase": 0,
+          "sides": 5,
+          "inner": 0.94,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#bca58a",
+          "stroke": "#796956",
+          "filled": true,
+          "width": 0.002,
+          "opacity": 1
+        }
+      ],
+      "clocks": [
+        {
+          "id": "layer-1",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 6,
+              "paused": false
+            }
+          ]
+        },
+        {
+          "id": "layer-2",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 0,
+              "paused": false
+            }
+          ]
+        },
+        {
+          "id": "layer-3",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 0,
+              "paused": false
+            }
+          ]
+        }
+      ],
+      "selected": "layer-2",
+      "nextId": 4,
+      "cursor": 0
+    },
+    "lens": {
+      "params": {
+        "mode": "dihedral",
+        "count": 6,
+        "phase": 0,
+        "rotation": 0,
+        "zoom": 1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "su": 0.5,
+        "sv": 0.5
+      },
+      "probe": {
+        "w": 600,
+        "h": 600,
+        "x": 529.813332936,
+        "y": 107.163717094,
+        "crop": null
+      },
+      "clock": [
+        {
+          "at": 0,
+          "phase": 0,
+          "rate": 0,
+          "paused": false
+        }
+      ],
+      "identity": 1,
+      "asset": {
+        "kind": "png",
+        "label": "motif.png",
+        "width": 2,
+        "height": 2
+      }
+    },
+    "composition": {
+      "anchor": {
+        "revision": 2,
+        "offset": 0
+      },
+      "cues": [
+        {
+          "revision": 2,
+          "offset": 70,
+          "target": "lens:1"
+        },
+        {
+          "revision": 2,
+          "offset": 328,
+          "target": "layer-2"
+        },
+        {
+          "revision": 2,
+          "offset": 829,
+          "target": "layer-3"
+        },
+        {
+          "revision": 2,
+          "offset": 1126,
+          "target": "neutral"
+        }
+      ],
+      "visual": true,
+      "text": true
+    }
+  },
+  "pixels": {
+    "a": [
+      255,
+      0,
+      0,
+      255,
+      0,
+      255,
+      0,
+      255,
+      0,
+      0,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ],
+    "b": [
+      17,
+      0,
+      0,
+      255,
+      0,
+      255,
+      0,
+      255,
+      0,
+      0,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ]
+  },
+  "scope": "actual extracted JS core with TextEncoder compatibility adapter; restore UI inspected but not executed; no real PNG decoding, filesystem or independent Node execution"
+}

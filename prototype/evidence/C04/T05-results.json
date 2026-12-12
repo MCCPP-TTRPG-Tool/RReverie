@@ -1,0 +1,53 @@
+{
+  "results": [
+    "PASS ceramic: valid roundtrip, deterministic SVG, instance count, vertex bounds, 2x output topology and restricted markup smoke",
+    "PASS textile-medallion: valid roundtrip, deterministic SVG, instance count, vertex bounds, 2x output topology and restricted markup smoke",
+    "PASS architectural-rosette: valid roundtrip, deterministic SVG, instance count, vertex bounds, 2x output topology and restricted markup smoke",
+    "PASS three distinct ornament outputs"
+  ],
+  "metrics": {
+    "ceramic": {
+      "layers": 3,
+      "instances": 10,
+      "vertexBounds": [
+        150,
+        450
+      ],
+      "svgChars": 22318,
+      "background": "opaque fixed #d8d2c5",
+      "viewport": [
+        600,
+        600
+      ]
+    },
+    "textile-medallion": {
+      "layers": 3,
+      "instances": 9,
+      "vertexBounds": [
+        204.54058453981605,
+        395.45941546018395
+      ],
+      "svgChars": 1163,
+      "background": "opaque fixed #d8d2c5",
+      "viewport": [
+        600,
+        600
+      ]
+    },
+    "architectural-rosette": {
+      "layers": 3,
+      "instances": 3,
+      "vertexBounds": [
+        150,
+        450
+      ],
+      "svgChars": 8187,
+      "background": "opaque fixed #d8d2c5",
+      "viewport": [
+        600,
+        600
+      ]
+    }
+  },
+  "scope": "actual extracted core with TextEncoder adapter; restricted markup smoke only, no consumer import, no material/tile/mesh evaluation, no independent Node rerun, no canon approval"
+}

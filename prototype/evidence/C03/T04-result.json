@@ -1,0 +1,180 @@
+{
+  "results": [
+    "PASS exact targeted opacity edit",
+    "PASS insertion retains existing IDs, clocks and cues",
+    "PASS reorder retains cue target and clock pairing",
+    "PASS removed target retained as unavailable cue, neutral fallback",
+    "PASS refusal: duplicate ID",
+    "PASS refusal: clock mismatch",
+    "PASS refusal: invalid multi-edit",
+    "PASS refusal: allocator regression"
+  ],
+  "final": {
+    "schema": "rreverie.project/2",
+    "state": {
+      "workspace": "mandala",
+      "draft": "Rain fell. The road glowed.",
+      "source": "Rain fell. The road glowed.",
+      "revision": 1,
+      "textSize": 22
+    },
+    "reader": {
+      "mode": "words",
+      "anchor": {
+        "revision": 1,
+        "offset": 0
+      },
+      "rate": 240,
+      "hold": 0
+    },
+    "geometry": {
+      "layers": [
+        {
+          "id": "layer-4",
+          "shape": "polygon",
+          "count": 5,
+          "mirror": false,
+          "radius": 0.45,
+          "scale": 0.32,
+          "phase": 0,
+          "sides": 5,
+          "inner": 0.2,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#637c88",
+          "stroke": "#465966",
+          "filled": true,
+          "width": 0.008,
+          "opacity": 1
+        },
+        {
+          "id": "layer-3",
+          "shape": "disk",
+          "count": 1,
+          "mirror": true,
+          "radius": 0,
+          "scale": 0.12,
+          "phase": 0,
+          "sides": 6,
+          "inner": 0.2,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#805d50",
+          "stroke": "#655344",
+          "filled": true,
+          "width": 0.008,
+          "opacity": 1
+        },
+        {
+          "id": "layer-1",
+          "shape": "polygon",
+          "count": 5,
+          "mirror": false,
+          "radius": 0.45,
+          "scale": 0.32,
+          "phase": 0,
+          "sides": 5,
+          "inner": 0.2,
+          "e": 0.2,
+          "cx": 0.5,
+          "cy": 0.5,
+          "fill": "#637c88",
+          "stroke": "#465966",
+          "filled": true,
+          "width": 0.008,
+          "opacity": 1
+        }
+      ],
+      "clocks": [
+        {
+          "id": "layer-4",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 0,
+              "paused": false
+            }
+          ]
+        },
+        {
+          "id": "layer-3",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 0,
+              "paused": false
+            }
+          ]
+        },
+        {
+          "id": "layer-1",
+          "events": [
+            {
+              "at": 0,
+              "phase": 0,
+              "rate": 0,
+              "paused": false
+            }
+          ]
+        }
+      ],
+      "selected": "layer-3",
+      "nextId": 5,
+      "cursor": 0
+    },
+    "lens": {
+      "params": {
+        "mode": "dihedral",
+        "count": 6,
+        "phase": 0,
+        "rotation": 0,
+        "zoom": 1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "su": 0.5,
+        "sv": 0.5
+      },
+      "probe": {
+        "w": 600,
+        "h": 600,
+        "x": 529.813332936,
+        "y": 107.163717094,
+        "crop": null
+      },
+      "clock": [
+        {
+          "at": 0,
+          "phase": 0,
+          "rate": 0,
+          "paused": false
+        }
+      ],
+      "identity": 0,
+      "asset": null
+    },
+    "composition": {
+      "anchor": {
+        "revision": 1,
+        "offset": 0
+      },
+      "cues": [
+        {
+          "revision": 1,
+          "offset": 0,
+          "target": "layer-2"
+        },
+        {
+          "revision": 1,
+          "offset": 11,
+          "target": "layer-3"
+        }
+      ],
+      "visual": true,
+      "text": true
+    }
+  }
+}

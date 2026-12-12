@@ -1,0 +1,9 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright,expect
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);p=b.new_page(viewport={'width':1440,'height':900});errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.set_content(Path(__file__).with_name('index.html').read_text())
+ def click(id):p.locator('#'+id).click()
+ def work(w):p.locator('[data-workspace='+w+']').click()
+ work('mandala');click('g-show');click('layer-add');click('author-render');expect(p.locator('#author-image svg g')).to_have_count(2);p.locator('#author-image').screenshot(path=str(Path(__file__).with_name('mandala-snapshot.png')));click('g-apply');expect(p.locator('#author-image')).to_be_hidden();click('author-render');p.keyboard.press('Escape');expect(p.locator('#author-image')).to_be_hidden()
+ work('kaleidoscope');click('lens-chart');click('lens-show');click('author-render');expect(p.locator('#author-image canvas')).to_be_visible();assert p.locator('#author-image canvas').evaluate('(c)=>c.getContext("2d").getImageData(0,0,c.width,c.height).data.some(x=>x!==0)');p.locator('#author-image').screenshot(path=str(Path(__file__).with_name('lens-snapshot.png')))
+ work('reader');p.locator('#draft').fill('Rain fell. The road glowed.');click('apply');work('composition');click('c-show');p.locator('#c-target').select_option('layer-1');click('c-add');click('author-render');expect(p.locator('#author-image svg g')).to_have_count(1);click('c-unit-next');expect(p.locator('#author-image')).to_be_hidden();click('author-render');p.locator('#c-visual').uncheck();expect(p.locator('#author-image')).to_be_hidden();click('author-render');expect(p.locator('#author-status')).to_contain_text('Visual track disabled');assert not errors,errors;print('PASS: browser content launch, multilayer snapshot, edit invalidation, Escape, raster snapshot, composition association and track suppression');b.close()

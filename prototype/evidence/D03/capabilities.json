@@ -1,0 +1,187 @@
+{
+  "schema": "study.capability-disposition/1",
+  "status": "provisional",
+  "capabilities": [
+    {
+      "id": "CP01",
+      "capability": "Radial/mandala geometry",
+      "tier": "Core",
+      "disposition": "Retain semantics; redesign contours/authoring",
+      "trace": "T05–06; E01; AD05–06",
+      "boundary": "Independent ornament; SVG with explicit framing/alpha",
+      "gate": "C04 T05; G01–03 complete; actual artifact review"
+    },
+    {
+      "id": "CP02",
+      "capability": "Image/video kaleidoscope",
+      "tier": "Core, staged",
+      "disposition": "Retain fold/sampling; redesign source adapter",
+      "trace": "T07–08,T11; E02; AD07/11",
+      "boundary": "Still first, actual local video retained as original goal",
+      "gate": "L01–03/M01; format/PTS/ownership and reviewed output"
+    },
+    {
+      "id": "CP03",
+      "capability": "Independent literary reader",
+      "tier": "Core",
+      "disposition": "Retain plain/manual/paced; redesign source spans",
+      "trace": "T13–17; E04; AD02/08",
+      "boundary": "Plain text always accessible; locale-aware derived units",
+      "gate": "TF01–09; exact source/anchor tests and actual reader review"
+    },
+    {
+      "id": "CP04",
+      "capability": "Independent clocks and transport",
+      "tier": "Core",
+      "disposition": "Retain evaluator; redesign edit policy",
+      "trace": "T19; AD01/08; E01/E04",
+      "boundary": "Explicit phase and reader dwell; no universal clock",
+      "gate": "Pause/seek/reset, non-destructive changes, late callback policy"
+    },
+    {
+      "id": "CP05",
+      "capability": "Versioned authored documents",
+      "tier": "Core",
+      "disposition": "Redesign model and migration",
+      "trace": "T21; AD01–04",
+      "boundary": "Authored state separate from preferences and playback",
+      "gate": "Strict validation, stable IDs, version integrity, legacy preservation"
+    },
+    {
+      "id": "CP06",
+      "capability": "Human and agent authoring",
+      "tier": "Core",
+      "disposition": "Introduce shared bounded operations",
+      "trace": "T21; E06 AU; AD10/16",
+      "boundary": "Inspector, selection, static preview, atomic edits, undo and query surface",
+      "gate": "Same equivalent edits, stale rejection, invalid batch atomic, independent acceptance"
+    },
+    {
+      "id": "CP07",
+      "capability": "Asset resolution and static export",
+      "tier": "Core",
+      "disposition": "Retain SVG/PNG; introduce verified references",
+      "trace": "T11,T24; AD05/07/11/12",
+      "boundary": "Directory recipe and scoped derivative; no universal format",
+      "gate": "Same-size mismatch, relocation, explicit missing state, actual decode/consumer fidelity"
+    },
+    {
+      "id": "CP08",
+      "capability": "Source-linked visual/text composition",
+      "tier": "Conditional next",
+      "disposition": "Extend partial resolver into optional layer/cue player",
+      "trace": "T16,T18,T23; E06 CF; AD09",
+      "boundary": "Small static multi-layer canvas and typed source/time cues; independently useful tools",
+      "gate": "Compare plain/still/offline and simple layer stack; actual incremental utility; seek/stop"
+    },
+    {
+      "id": "CP09",
+      "capability": "Authored/recorded control modulation",
+      "tier": "Bounded reference commission",
+      "disposition": "Introduce minimal typed scalar/event evaluator",
+      "trace": "T20,T25; E05",
+      "boundary": "Known timestamped controls and interpolation/age/fallback; no audio capture",
+      "gate": "AF01–05 first; compare direct authored keyframes; AF06 if applicable; no physical AV claim"
+    },
+    {
+      "id": "CP10",
+      "capability": "Persistent visual feedback",
+      "tier": "Bounded reference commission",
+      "disposition": "Introduce one bounded history channel in lab only",
+      "trace": "T09–10; E03",
+      "boundary": "Step/reset/replay or explicit unsupported seek; authored echo rival",
+      "gate": "H01–03 exact criteria, memory bounds; review actual utility before product inclusion"
+    },
+    {
+      "id": "CP11",
+      "capability": "Basic compositing and transformation extensions",
+      "tier": "Conditional next",
+      "disposition": "Investigate typed ordered operations",
+      "trace": "T08,T12; AD07/09/14",
+      "boundary": "Source-over/opacity, crop/mask and simple transitions where justified; not all 16 families",
+      "gate": "Analytic color/coverage tests, simple still/cut rival, actual output review"
+    },
+    {
+      "id": "CP12",
+      "capability": "Procedural field generation",
+      "tier": "Deferred candidate",
+      "disposition": "Investigate one deterministic smooth field only on demand",
+      "trace": "T09; AD14",
+      "boundary": "Scalar/vector output independent of displayed imagery",
+      "gate": "Original field oracles, repeatability, measured artistic need; no solver suite"
+    },
+    {
+      "id": "CP13",
+      "capability": "Advanced geometry and pattern families",
+      "tier": "Deferred candidate",
+      "disposition": "Investigate on demand",
+      "trace": "T05–06; AD14",
+      "boundary": "Nested symmetry, lattice, custom motif, relief only if actual authoring cannot express desired result",
+      "gate": "Specific ornament brief and simpler rival"
+    },
+    {
+      "id": "CP14",
+      "capability": "Media export beyond static",
+      "tier": "Conditional next",
+      "disposition": "Introduce only scoped offline sequence/clip path",
+      "trace": "T11,T22; E02/E06; AD12",
+      "boundary": "Fixed content playback is serious rival; exact frame timing and recipe retention",
+      "gate": "Actual encode/decode, format/rights, deterministic schedule, consumer review"
+    },
+    {
+      "id": "CP15",
+      "capability": "Portable packaging/library",
+      "tier": "Deferred candidate",
+      "disposition": "Directory first; archive optional",
+      "trace": "T11,T21; AD11–12/15",
+      "boundary": "Independent dependency manifest; no mandatory centralized service",
+      "gate": "Real relocation, staged archive admission, limits, demand for reuse"
+    },
+    {
+      "id": "CP16",
+      "capability": "Host integration",
+      "tier": "Conditional/deferred",
+      "disposition": "HB0 first; HB1 conditional; HB2 separate authorization",
+      "trace": "T26–27; E06 HF; AD13",
+      "boundary": "Offline artifacts; bounded authorized presentation if needed; no raw world access",
+      "gate": "Actual host authority, scope, stop, resource/timing proof; mock not production"
+    },
+    {
+      "id": "CP17",
+      "capability": "Audio-derived modulation and internal adapters",
+      "tier": "Deferred candidate",
+      "disposition": "Prefer known controls before signal inference",
+      "trace": "T20,T25; E05; AD15",
+      "boundary": "Approved file/trace exchange; no live bus, microphone or dependency by default",
+      "gate": "Documented creative need vs known controls, actual timing/permissions and source audit"
+    },
+    {
+      "id": "CP18",
+      "capability": "Universal graph, advanced simulations, GPU/native/Wasm",
+      "tier": "Deferred candidate",
+      "disposition": "No default adoption",
+      "trace": "T09–10,T18,T22,T30; AD14–15",
+      "boundary": "Only demonstrated representation/performance/portability bottleneck",
+      "gate": "Equivalent simpler fixture, measured cost and rights; no backend mandate"
+    },
+    {
+      "id": "CP19",
+      "capability": "Presentation restrictions and evidence",
+      "tier": "Cross-cutting gate",
+      "disposition": "Retain conservative defaults; extend verification",
+      "trace": "T02,T26,T28–29; AD13/16",
+      "boundary": "Ordinary text, neutral/static, stop, approval state, bounded resources, source provenance",
+      "gate": "Actual relevant accessibility/output/host tests; no certification from logical checks"
+    },
+    {
+      "id": "CP20",
+      "capability": "Unauthorized or coercive capabilities",
+      "tier": "Excluded",
+      "disposition": "Reject",
+      "trace": "T02,T26,T28,T30",
+      "boundary": "No forced timed reading/effects, arbitrary executable presets, hidden world access, unbounded work, unauthorized assets or unsupported clinical claims",
+      "gate": "Fail closed and preserve essential content; cannot trade for richer output"
+    }
+  ],
+  "scope": "Documentary decision support only; no owner ratification or new test."
+}

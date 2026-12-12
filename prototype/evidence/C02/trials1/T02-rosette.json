@@ -1,0 +1,157 @@
+{
+  "schema": "rreverie.project/2",
+  "state": {
+    "workspace": "mandala",
+    "draft": "",
+    "source": "",
+    "revision": 0,
+    "textSize": 22
+  },
+  "reader": {
+    "mode": "words",
+    "anchor": {
+      "revision": 0,
+      "offset": 0
+    },
+    "rate": 240,
+    "hold": 0
+  },
+  "geometry": {
+    "layers": [
+      {
+        "id": "layer-1",
+        "shape": "annulus",
+        "count": 1,
+        "mirror": true,
+        "radius": 0,
+        "scale": 0.78,
+        "phase": 0,
+        "sides": 6,
+        "inner": 0.83,
+        "e": 0.2,
+        "cx": 0.5,
+        "cy": 0.5,
+        "fill": "#a9a08c",
+        "stroke": "#6c685c",
+        "filled": true,
+        "width": 0.008,
+        "opacity": 1
+      },
+      {
+        "id": "layer-2",
+        "shape": "polygon",
+        "count": 8,
+        "mirror": true,
+        "radius": 0.48,
+        "scale": 0.17,
+        "phase": 22.5,
+        "sides": 4,
+        "inner": 0.2,
+        "e": 0.2,
+        "cx": 0.5,
+        "cy": 0.5,
+        "fill": "#a18a6f",
+        "stroke": "#6c685c",
+        "filled": true,
+        "width": 0.008,
+        "opacity": 1
+      },
+      {
+        "id": "layer-3",
+        "shape": "rosette",
+        "count": 1,
+        "mirror": true,
+        "radius": 0,
+        "scale": 0.31,
+        "phase": 0,
+        "sides": 8,
+        "inner": 0.2,
+        "e": 0.22,
+        "cx": 0.5,
+        "cy": 0.5,
+        "fill": "#748078",
+        "stroke": "#505b54",
+        "filled": true,
+        "width": 0.008,
+        "opacity": 1
+      }
+    ],
+    "clocks": [
+      {
+        "id": "layer-1",
+        "events": [
+          {
+            "at": 0,
+            "phase": 0,
+            "rate": 0,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "id": "layer-2",
+        "events": [
+          {
+            "at": 0,
+            "phase": 22.5,
+            "rate": 0,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "id": "layer-3",
+        "events": [
+          {
+            "at": 0,
+            "phase": 0,
+            "rate": 0,
+            "paused": false
+          }
+        ]
+      }
+    ],
+    "selected": "layer-3",
+    "nextId": 4,
+    "cursor": 0
+  },
+  "lens": {
+    "params": {
+      "mode": "dihedral",
+      "count": 6,
+      "phase": 0,
+      "rotation": 0,
+      "zoom": 1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "su": 0.5,
+      "sv": 0.5
+    },
+    "probe": {
+      "w": 600,
+      "h": 600,
+      "x": 529.813332936,
+      "y": 107.163717094,
+      "crop": null
+    },
+    "clock": [
+      {
+        "at": 0,
+        "phase": 0,
+        "rate": 0,
+        "paused": false
+      }
+    ],
+    "identity": 0,
+    "asset": null
+  },
+  "composition": {
+    "anchor": {
+      "revision": 0,
+      "offset": 0
+    },
+    "cues": [],
+    "visual": true,
+    "text": true
+  }
+}
