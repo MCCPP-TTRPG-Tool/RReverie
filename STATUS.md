@@ -48,6 +48,10 @@ Research campaign closed — CONDITIONAL. T01–T32 closed; Phase G conditional 
 - T32 complete: [final review](research/FINAL_REVIEW.md), [implementation handoff](research/IMPLEMENTATION_HANDOFF.md), [T32 report](research/studies/T32-final-synthesis-handoff/README.md) and [Phase G gate](research/gates/PHASE_G.md). CONDITIONAL finish; CR01 remains; selected reference criteria and M0 preflight required before owner-authorized execution.
 - T00 planning and T01–T32 closed; 32/32 substantive research tasks closed. Six documentary gates PASS, seventh CONDITIONAL; 0/6 experiments and 0/14 scenarios executed. No automatic next task. No experimental execution authorized by planning alone.
 
+## Branches
+
+Work after research closure is on two branches not merged into `main`; see [README, Branches](README.md#branches). `prototype/exploratory` (to 2026-12-06) holds the exploratory application campaign (`prototype/`, conditional finish). `review/e04-reference-r1` (to 2026-12-08) holds the reference test laboratory `experiments/lab/` (M0, E01 G01–G03, E04 with R1 remediation). Which line continues is an open owner decision.
+
 ## Decision register
 
 | ID | Status | Statement |
