@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RReverie damage tint</title>
+<style>
+  body { margin: 24px auto; max-width: 42rem; padding: 0 16px; background: #eef0ee; color: #20292c; font: 16px system-ui; }
+  h1 { font-size: 1.6rem; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-block: 16px; }
+  button { border: 1px solid #49595e; border-radius: 4px; padding: 8px 12px; background: #fff; color: #20292c; font: inherit; }
+  :focus-visible { outline: 3px solid #123c80; outline-offset: 3px; }
+  #scene { position: relative; height: 224px; overflow: hidden; background: linear-gradient(#869d9e 66%, #76877b 66%); }
+  #marker { position: absolute; left: 10%; top: 54%; width: 28px; height: 28px; border-radius: 50%; background: #435959; }
+  #lane { position: absolute; bottom: 12px; left: 12px; }
+  #tint { position: absolute; inset: 0; opacity: 0; background: #a33338; pointer-events: none; }
+  #lane { z-index: 1; }
+</style>
+<h1>Damage tint</h1>
+<p id="assessment">Moving preview is withheld pending final composite assessment.</p>
+<main hidden>
+  <div class="controls">
+    <button id="motion" type="button" aria-pressed="false">Run scene</button>
+    <button id="damage" type="button">Trigger damage</button>
+    <label><input id="off" type="checkbox"> Tint off</label>
+  </div>
+  <div id="scene">
+    <div id="marker" aria-hidden="true"></div>
+    <button id="lane" type="button">Change lane</button>
+    <div id="tint" aria-hidden="true"></div>
+  </div>
+  <p id="lane-status">Lane 1</p>
+</main>
+<script>
+  // The offscreen runner sets this in a fresh headless browser before navigation.
+  if (window.rreverieOffscreenAssessment === true) {
+    document.querySelector('main').hidden = false;
+    document.querySelector('#assessment').hidden = true;
+
+    const scene = document.querySelector('#scene');
+    const marker = document.querySelector('#marker');
+    const motion = document.querySelector('#motion');
+    const damage = document.querySelector('#damage');
+    const off = document.querySelector('#off');
+    const tint = document.querySelector('#tint');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+    let lane = 1;
+    let distance = 0;
+    let lastFrame;
+    let hostFrame;
+    let pulse;
+    let previousTrigger = -Infinity;
+
+    function advanceHost(now) {
+      distance += Math.max(0, Math.min(now - lastFrame, 50)) * 0.055;
+      lastFrame = now;
+      const track = scene.clientWidth * 0.8 - marker.offsetWidth;
+      const phase = distance % (2 * track);
+      marker.style.transform = `translateX(${Math.min(phase, 2 * track - phase)}px)`;
+      hostFrame = requestAnimationFrame(advanceHost);
+    }
+
+    function stopHost() {
+      cancelAnimationFrame(hostFrame);
+      hostFrame = undefined;
+      motion.setAttribute('aria-pressed', 'false');
+      motion.textContent = 'Run scene';
+    }
+
+    motion.addEventListener('click', () => {
+      if (hostFrame !== undefined) {
+        stopHost();
+      } else if (!reducedMotion.matches) {
+        lastFrame = performance.now();
+        hostFrame = requestAnimationFrame(advanceHost);
+        motion.setAttribute('aria-pressed', 'true');
+        motion.textContent = 'Pause scene';
+      }
+    });
+
+    scene.addEventListener('click', () => {
+      lane = 3 - lane;
+      marker.style.top = lane === 1 ? '54%' : '36%';
+      document.querySelector('#lane-status').textContent = `Lane ${lane}`;
+    });
+
+    damage.addEventListener('click', () => {
+      const now = performance.now();
+      if (off.checked || reducedMotion.matches || now - previousTrigger < 1300) return;
+      previousTrigger = now;
+      pulse = tint.animate([
+        { opacity: 0 },
+        { opacity: 0.26, offset: 0.2 },
+        { opacity: 0 },
+      ], { duration: 1000 });
+    });
+
+    off.addEventListener('change', () => {
+      if (off.checked) pulse?.cancel();
+    });
+
+    function applyMotionPreference() {
+      motion.disabled = reducedMotion.matches;
+      damage.disabled = reducedMotion.matches;
+      if (reducedMotion.matches) {
+        pulse?.cancel();
+        stopHost();
+      }
+    }
+    reducedMotion.addEventListener('change', applyMotionPreference);
+    applyMotionPreference();
+  }
+</script>
+</html>

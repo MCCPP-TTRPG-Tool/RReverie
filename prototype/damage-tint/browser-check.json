@@ -1,0 +1,884 @@
+{
+  "baseline": "a092c8829e0b1dbe78d44e3fb41f63918b4401c3",
+  "sourceSha256": "21b48c7238906aeaf81346192fec138aa2e7892189a5574309f90eef54f5ef0c",
+  "node": "v24.15.0",
+  "profile": "T02 offscreen preflight and sampled sRGB compositor diagnostics v1",
+  "screening": "INCONCLUSIVE — validated temporal and spatial analysis unavailable",
+  "checks": [
+    "PASS direct launch withholds moving preview",
+    "PASS tint appears and clears while host position and pointer input advance before, during and after",
+    "PASS tint off suppresses new and active tint while host advances and accepts input",
+    "PASS system reduced motion stops existing motion and blocks motion and tint on reload",
+    "PASS compositor pixels shift toward red, restore after clearing and stay unchanged with tint off"
+  ],
+  "captures": [
+    {
+      "label": "desktop before tint",
+      "start": {
+        "time": 108,
+        "x": 131.1875,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0,
+        "focus": "lane",
+        "running": "true"
+      },
+      "end": {
+        "time": 1091,
+        "x": 142.19850158691406,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0,
+        "focus": "lane",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 150528,
+      "sampledLumaChanges": null,
+      "sampledRedFractionChanges": null,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "desktop during tint",
+      "start": {
+        "time": 1255.3000000044703,
+        "x": 151.3614959716797,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0.173321,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 1361.3999999985099,
+        "x": 156.8834991455078,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0.24904,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          141,
+          130,
+          132,
+          255
+        ],
+        [
+          141,
+          130,
+          132,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 150528,
+      "sampledLumaChanges": 988,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 39,
+      "verticalAlternations": 8
+    },
+    {
+      "label": "desktop after tint",
+      "start": {
+        "time": 2131.60000000149,
+        "x": 199.08499145507812,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "",
+        "running": "true"
+      },
+      "end": {
+        "time": 2251.2000000029802,
+        "x": 205.50900268554688,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 150528,
+      "sampledLumaChanges": 1233,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 9
+    },
+    {
+      "label": "desktop tint off",
+      "start": {
+        "time": 2661.8000000044703,
+        "x": 228.44400024414062,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 2771.7000000029802,
+        "x": 234.87350463867188,
+        "scene": {
+          "x": 64,
+          "y": 130.140625,
+          "width": 672,
+          "height": 224
+        },
+        "lane": "Lane 2",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 150528,
+      "sampledLumaChanges": 1256,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 9
+    },
+    {
+      "label": "narrow viewport with system reduced motion",
+      "start": {
+        "time": 37.20000000298023,
+        "x": 51.796875,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "",
+        "running": "false"
+      },
+      "end": {
+        "time": 124.60000000149012,
+        "x": 51.796875,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "",
+        "running": "false"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": null,
+      "sampledRedFractionChanges": null,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow before tint",
+      "start": {
+        "time": 133.20000000298023,
+        "x": 51.796875,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "motion",
+        "running": "true"
+      },
+      "end": {
+        "time": 215.30000000447035,
+        "x": 55.646873474121094,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "motion",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 220,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 224.89999999850988,
+        "x": 56.56537628173828,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 344.1000000014901,
+        "x": 63.00037384033203,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.130461,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          136,
+          150,
+          152,
+          255
+        ],
+        [
+          136,
+          150,
+          152,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 255,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 345.5,
+        "x": 63.00037384033203,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.130461,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 435.80000000447035,
+        "x": 68.494873046875,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.259917,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          140,
+          134,
+          136,
+          255
+        ],
+        [
+          140,
+          134,
+          136,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 340,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 39,
+      "verticalAlternations": 8
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 437.5,
+        "x": 68.494873046875,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.259917,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 544.8000000044703,
+        "x": 74.00037384033203,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.227385,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          141,
+          132,
+          134,
+          255
+        ],
+        [
+          141,
+          132,
+          134,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 279,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 39,
+      "verticalAlternations": 8
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 546.6000000014901,
+        "x": 74.00037384033203,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.227385,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 637.3999999985099,
+        "x": 79.50587463378906,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.194852,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          140,
+          135,
+          137,
+          255
+        ],
+        [
+          140,
+          135,
+          137,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 284,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 39,
+      "verticalAlternations": 8
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 639.2000000029802,
+        "x": 79.50587463378906,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.194852,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 745,
+        "x": 85.00587463378906,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.162352,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          139,
+          139,
+          140,
+          255
+        ],
+        [
+          139,
+          139,
+          140,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 284,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 39,
+      "verticalAlternations": 8
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 747.1000000014901,
+        "x": 85.00587463378906,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.162352,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 838.2000000029802,
+        "x": 90.51687622070312,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.129787,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          138,
+          142,
+          144,
+          255
+        ],
+        [
+          138,
+          142,
+          144,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 295,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 839.8999999985099,
+        "x": 90.51687622070312,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.129787,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 947.7000000029802,
+        "x": 96.01687622070312,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0972871,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          137,
+          146,
+          147,
+          255
+        ],
+        [
+          137,
+          146,
+          147,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 298,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 949.2000000029802,
+        "x": 96.01687622070312,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0972871,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 1040.2000000029802,
+        "x": 101.52236938476562,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0647546,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          136,
+          149,
+          150,
+          255
+        ],
+        [
+          136,
+          149,
+          150,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 303,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 1041.7000000029802,
+        "x": 101.52236938476562,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0647546,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 1146.1000000014901,
+        "x": 107.03337097167969,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0321896,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          135,
+          153,
+          154,
+          255
+        ],
+        [
+          135,
+          153,
+          154,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 305,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 1147.8000000044703,
+        "x": 107.03337097167969,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0.0321896,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 1242.2000000029802,
+        "x": 112.54437255859375,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          156,
+          157,
+          255
+        ],
+        [
+          134,
+          156,
+          157,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 313,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    },
+    {
+      "label": "narrow tint sequence",
+      "start": {
+        "time": 1245,
+        "x": 112.54437255859375,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "end": {
+        "time": 1337,
+        "x": 118.03887176513672,
+        "scene": {
+          "x": 16,
+          "y": 130.140625,
+          "width": 358,
+          "height": 224
+        },
+        "lane": "Lane 1",
+        "opacity": 0,
+        "focus": "damage",
+        "running": "true"
+      },
+      "pixels": [
+        [
+          134,
+          157,
+          158,
+          255
+        ],
+        [
+          134,
+          157,
+          158,
+          255
+        ]
+      ],
+      "maxRedFraction": 0.7704517841339111,
+      "scenePixels": 80192,
+      "sampledLumaChanges": 310,
+      "sampledRedFractionChanges": 0,
+      "horizontalAlternations": 41,
+      "verticalAlternations": 11
+    }
+  ],
+  "browser": "Chrome/158.0.8127.108"
+}
