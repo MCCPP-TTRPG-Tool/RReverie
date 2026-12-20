@@ -21,7 +21,7 @@
 <body>
 <a class="skip-link" href="#workspace-title">Skip to workspace</a>
 <header class="header"><div class="brand"><h1>RReverie</h1><span class="badge">C02 · static authoring trial</span></div><div class="actions"><button id="preset-toggle" type="button" aria-expanded="false" aria-controls="preset-panel">Presets</button><button id="project-save" type="button">Save project</button><button id="project-open" type="button">Open project</button><input id="project-file" type="file" accept=".json,application/json" hidden><button id="neutral" type="button">Neutral preview <span class="small">(Esc)</span></button></div></header>
-<section id="preset-panel" hidden aria-label="Reusable presets" style="padding:1rem;border-bottom:1px solid #788278"><h2>Reusable instrument presets</h2><p>Presets contain settings only, not original text, media, associations or project identity. Import stages a preset; Apply commits it. All playback stops on successful apply.</p><div class="actions"><label for="preset-kind">Family</label><select id="preset-kind"><option value="layer">Selected motif layer</option><option value="mandala">Layered mandala (append)</option><option value="lens">Image lens</option><option value="reader">Reader settings</option><option value="temporal">Selected layer motion</option></select><button id="preset-save">Save preset</button><button id="preset-open">Open preset</button><input id="preset-file" type="file" accept=".json,application/json" hidden><button id="preset-apply" disabled>Apply staged preset</button><button id="preset-discard">Discard staged preset</button></div><p id="preset-status" role="status">No staged preset.</p><pre id="preset-inspect" class="geom-data"></pre></section>
+<section id="preset-panel" hidden aria-label="Reusable presets" style="padding:1rem;border-bottom:1px solid #788278"><h2>Reusable instrument presets</h2><p>Presets contain settings only, not original text, media, associations or project identity. Import stages a preset; Apply commits it. All playback stops on successful apply.</p><div class="actions"><label for="preset-kind">Family</label><select id="preset-kind"><option value="layer">Selected motif layer</option><option value="mandala">Layered mandala (append)</option><option value="lens">Image lens</option><option value="reader">Reader settings</option><option value="temporal">Selected layer motion</option></select><button id="preset-save">Save preset</button><button id="preset-open">Open preset</button><input id="preset-file" type="file" accept=".json,application/json" hidden><button id="preset-apply" disabled>Apply staged preset</button><button id="preset-discard">Discard staged preset</button></div><p id="preset-status" role="status">No staged preset.</p><pre id="preset-inspect" class="geom-data"></pre><h3>Operation batches (agent editing)</h3><p class="muted small">A <code>rreverie.operations/1</code> JSON file applies a batch of authored edits atomically — all-or-nothing, stale text revisions refused. Same mechanism the tests exercise headlessly.</p><div class="actions"><button id="ops-open">Open operations file</button><input id="ops-file" type="file" accept=".json,application/json" hidden></div><p id="ops-status" role="status">No operations applied this session.</p><pre id="ops-inspect" class="geom-data"></pre></section>
 
 <nav class="nav" aria-label="Workspaces"><button type="button" data-workspace="mandala">Mandala<small>Geometry &amp; layers</small></button><button type="button" data-workspace="kaleidoscope">Kaleidoscope<small>Image &amp; symmetry</small></button><button type="button" data-workspace="reader" aria-pressed="true">Reader<small>Text &amp; pacing</small></button><button type="button" data-workspace="composition">Composition<small>Source associations</small></button></nav>
 <main class="shell">
@@ -252,6 +252,76 @@ const Preset=(()=>{
  return Object.freeze({parse,encode,validate,candidate,MAX});
 })();
 </script>
+<script id="operations-core">
+'use strict';
+// Presentable Phase 2: revision-checked, atomic operation batches over a
+// project/2 document. GUI buttons and agent operation files converge here:
+// apply() clones, applies each operation in order re-validating after every
+// step, and either returns the fully validated new document or throws with
+// .diagnostics and leaves the input untouched. See
+// docs/design-review/SPEC_CANDIDATE.md section 4.
+const Operations=(()=>{
+ const MAX_OPS=512, MAX_FILE=16*1024*1024;
+ const KINDS=Object.freeze(['setWorkspace','setDraft','applyText','setTextSize','setReaderSettings','setReaderAnchor','addLayer','editLayer','removeLayer','moveLayer','selectLayer','editLayerClock','resetLayerClock','setLensParams','setLensProbe','editLensClock','resetLensClock','setCursor','putCue','removeCue','clearCues','setCompositionAnchor','setCompositionFlags','applyPreset']);
+ const fail=m=>{throw new RangeError(m);};
+ const exactKeys=(o,ks,what)=>{if(!o||typeof o!=='object'||Array.isArray(o))fail(what+' must be an object');if(Object.keys(o).length!==ks.length||ks.some(k=>!Object.hasOwn(o,k)))fail('Invalid fields for '+what+': expected '+ks.join(', '));};
+ function apply(project,ops){
+  if(!Array.isArray(ops)||!ops.length||ops.length>MAX_OPS)fail('Operations must be a batch of 1-'+MAX_OPS+' items');
+  Project.validate(project);
+  const doc=JSON.parse(JSON.stringify(project));
+  let seg=null;
+  const segments=()=>seg??(seg=Segments.build(doc.state.source,doc.state.revision));
+  const layerOf=id=>{const l=doc.geometry.layers.find(x=>x.id===id);if(!l)fail('Unknown layer: '+id);return l;};
+  const clockOf=id=>{const c=doc.geometry.clocks.find(x=>x.id===id);if(!c)fail('Missing clock for layer: '+id);return c;};
+  const checkFields=(o,required,optional=[])=>{if(!o||typeof o!=='object'||Array.isArray(o))fail('Operation must be an object');for(const k of Object.keys(o))if(!['kind','baseRevision',...required,...optional].includes(k))fail('Unknown operation field: '+k);for(const k of required)if(!Object.hasOwn(o,k))fail('Missing operation field: '+k);};
+  const wordOffset=o=>{if(!Number.isSafeInteger(o)||o<0)fail('Anchor offset must be a non-negative integer');if(o!==0&&!segments().words.some(w=>w.start===o))fail('Anchor offset is not a word start: '+o);return o;};
+  function one(op){
+   if(!op||typeof op!=='object'||Array.isArray(op)||typeof op.kind!=='string')fail('Operation must be an object with a kind');
+   if(op.baseRevision!==undefined){if(!Number.isSafeInteger(op.baseRevision))fail('baseRevision must be an integer');if(op.baseRevision!==doc.state.revision)fail('Stale baseRevision '+op.baseRevision+'; current text revision is '+doc.state.revision);}
+   switch(op.kind){
+    case 'setWorkspace':checkFields(op,['workspace']);if(!RReverie.WORKSPACES.includes(op.workspace))fail('Unknown workspace: '+op.workspace);doc.state.workspace=op.workspace;break;
+    case 'setDraft':checkFields(op,['text']);if(typeof op.text!=='string'||!op.text.isWellFormed()||new TextEncoder().encode(op.text).length>RReverie.MAX_BYTES)fail('Draft must be well-formed text up to 1 MiB');doc.state.draft=op.text;break;
+    case 'applyText':checkFields(op,[]);if(doc.state.draft!==doc.state.source)doc.state.revision++;doc.state.source=doc.state.draft;doc.reader.anchor={revision:doc.state.revision,offset:0};doc.composition.anchor={revision:doc.state.revision,offset:0};seg=null;break;
+    case 'setTextSize':checkFields(op,['size']);if(!Number.isInteger(op.size)||op.size<16||op.size>36)fail('Text size must be 16-36');doc.state.textSize=op.size;break;
+    case 'setReaderSettings':{checkFields(op,[],['mode','rate','hold']);if(!['mode','rate','hold'].some(k=>Object.hasOwn(op,k)))fail('setReaderSettings needs at least one of mode/rate/hold');if(op.mode!==undefined)doc.reader.mode=op.mode;if(op.rate!==undefined)doc.reader.rate=op.rate;if(op.hold!==undefined)doc.reader.hold=op.hold;TimedReader.dwell({first:0,last:1,text:'x'},doc.reader.rate,doc.reader.hold);break;}
+    case 'setReaderAnchor':checkFields(op,['offset']);doc.reader.anchor={revision:doc.state.revision,offset:wordOffset(op.offset)};break;
+    case 'addLayer':{checkFields(op,['layer'],['motion']);exactKeys(op.layer,Object.keys(Radial.defaults('layer-1')).filter(k=>k!=='id'),'layer');if(doc.geometry.layers.length>=16)fail('Layer limit reached');if(doc.geometry.nextId>999999999)fail('Layer ID capacity exhausted');const id='layer-'+doc.geometry.nextId++;const layer={...op.layer,id};Radial.validate(layer);doc.geometry.layers.push(layer);doc.geometry.clocks.push({id,events:Temporal.edit(Temporal.create(layer.phase),doc.geometry.cursor,op.motion??{})});doc.geometry.selected=id;break;}
+    case 'editLayer':{checkFields(op,['id','patch']);const cur=layerOf(op.id);const allowed=Object.keys(Radial.defaults('layer-1')).filter(k=>k!=='id');if(!op.patch||typeof op.patch!=='object'||Array.isArray(op.patch))fail('patch must be an object');for(const k of Object.keys(op.patch))if(!allowed.includes(k))fail('Unknown layer field: '+k);const next=Radial.edit(cur,op.patch);if(next.phase!==cur.phase)clockOf(cur.id).events=Temporal.edit(clockOf(cur.id).events,doc.geometry.cursor,{phase:next.phase});doc.geometry.layers[doc.geometry.layers.indexOf(cur)]=next;break;}
+    case 'removeLayer':{checkFields(op,['id']);if(doc.geometry.layers.length<=1)fail('At least one layer must remain');const i=doc.geometry.layers.findIndex(x=>x.id===op.id);if(i<0)fail('Unknown layer: '+op.id);const wasSelected=doc.geometry.selected===op.id;doc.geometry.layers.splice(i,1);doc.geometry.clocks=doc.geometry.clocks.filter(c=>c.id!==op.id);if(wasSelected)doc.geometry.selected=doc.geometry.layers[Math.min(i,doc.geometry.layers.length-1)].id;break;}
+    case 'moveLayer':{checkFields(op,['id','delta']);if(![-1,1].includes(op.delta))fail('delta must be -1 or 1');const i=doc.geometry.layers.findIndex(x=>x.id===op.id);if(i<0)fail('Unknown layer: '+op.id);const j=i+op.delta;if(j<0||j>=doc.geometry.layers.length)fail('Layer move out of range');[doc.geometry.layers[i],doc.geometry.layers[j]]=[doc.geometry.layers[j],doc.geometry.layers[i]];[doc.geometry.clocks[i],doc.geometry.clocks[j]]=[doc.geometry.clocks[j],doc.geometry.clocks[i]];doc.geometry.selected=op.id;break;}
+    case 'selectLayer':checkFields(op,['id']);layerOf(op.id);doc.geometry.selected=op.id;break;
+    case 'editLayerClock':{checkFields(op,['id','patch'],['at']);const c=clockOf(op.id);c.events=Temporal.edit(c.events,op.at??doc.geometry.cursor,op.patch);break;}
+    case 'resetLayerClock':{checkFields(op,['id']);clockOf(op.id).events=Temporal.create(layerOf(op.id).phase);break;}
+    case 'setLensParams':{checkFields(op,['patch']);if(!op.patch||typeof op.patch!=='object'||Array.isArray(op.patch))fail('patch must be an object');const next=Lens.edit(doc.lens.params,op.patch);if(next.phase!==doc.lens.params.phase)doc.lens.clock=Temporal.edit(doc.lens.clock,doc.geometry.cursor,{phase:next.phase});doc.lens.params=next;break;}
+    case 'setLensProbe':{checkFields(op,['probe']);exactKeys(op.probe,['w','h','x','y','crop'],'probe');Lens.pixelToDesign(op.probe.x,op.probe.y,op.probe.w,op.probe.h,doc.lens.params);if(op.probe.crop!==null){if(!doc.lens.asset)fail('Crop needs an asset reference');Lens.cropCheck(op.probe.crop,doc.lens.asset.width,doc.lens.asset.height);}doc.lens.probe={...op.probe};break;}
+    case 'editLensClock':checkFields(op,['patch'],['at']);doc.lens.clock=Temporal.edit(doc.lens.clock,op.at??doc.geometry.cursor,op.patch);break;
+    case 'resetLensClock':checkFields(op,[]);doc.lens.clock=Temporal.create(doc.lens.params.phase);break;
+    case 'setCursor':checkFields(op,['t']);doc.geometry.cursor=Temporal.time(op.t);break;
+    case 'putCue':checkFields(op,['offset','target']);doc.composition.cues=Composition.put(doc.composition.cues,{revision:doc.state.revision,offset:op.offset,target:op.target},segments());break;
+    case 'removeCue':checkFields(op,['offset']);doc.composition.cues=doc.composition.cues.filter(c=>!(c.revision===doc.state.revision&&c.offset===op.offset));break;
+    case 'clearCues':checkFields(op,[]);doc.composition.cues=[];break;
+    case 'setCompositionAnchor':checkFields(op,['offset']);doc.composition.anchor={revision:doc.state.revision,offset:wordOffset(op.offset)};break;
+    case 'setCompositionFlags':{checkFields(op,[],['visual','text']);if(!['visual','text'].some(k=>Object.hasOwn(op,k)))fail('setCompositionFlags needs visual and/or text');for(const k of ['visual','text'])if(op[k]!==undefined){if(typeof op[k]!=='boolean')fail(k+' must be boolean');doc.composition[k]=op[k];}break;}
+    case 'applyPreset':{checkFields(op,['preset']);const cand=Preset.candidate(Preset.validate(JSON.parse(JSON.stringify(op.preset))),doc);for(const k of Object.keys(doc))delete doc[k];Object.assign(doc,cand);seg=null;break;}
+    default:fail('Unknown operation kind: '+op.kind);
+   }
+  }
+  ops.forEach((op,i)=>{try{one(op);Project.validate(doc);}catch(e){const err=new RangeError('Operation '+(i+1)+' ('+(op&&op.kind)+') refused: '+e.message);err.diagnostics=[{index:i,kind:(op&&op.kind)||null,message:e.message}];err.operationIndex=i;throw err;}});
+  Project.encode(doc);
+  return {project:doc,applied:ops.length};
+ }
+ function parse(text){
+  if(typeof text!=='string'||new TextEncoder().encode(text).length>MAX_FILE)fail('Operations file exceeds 16 MiB');
+  const env=JSON.parse(text);
+  if(!env||typeof env!=='object'||Array.isArray(env))fail('Operations envelope must be an object');
+  exactKeys(env,['schema','operations'],'operations envelope');
+  if(env.schema!=='rreverie.operations/1')fail('Unsupported operations schema: '+env.schema);
+  if(!Array.isArray(env.operations)||!env.operations.length||env.operations.length>MAX_OPS)fail('Operations must be a batch of 1-'+MAX_OPS+' items');
+  return env.operations;
+ }
+ return Object.freeze({apply,parse,KINDS,MAX_OPS,MAX_FILE});
+ })();
+</script>
 <script>
 'use strict';
 (() => {
@@ -435,6 +505,9 @@ const Preset=(()=>{
     pauseReading();stopTransport();state={...state,textSize:n.state.textSize,neutral:true};$('motion-policy').value='static';policyStatus();layers=n.geometry.layers;clocks=new Map(n.geometry.clocks.map(c=>[c.id,c.events]));selected=layers.findIndex(l=>l.id===n.geometry.selected);nextId=n.geometry.nextId;lens=n.lens.params;lensClock=n.lens.clock;segMode=n.reader.mode; $('read-rate').value=n.reader.rate;$('read-hold').value=n.reader.hold;
     if(p.kind==='reader'){$('reader-font').value=p.data.font;$('reader-line').value=p.data.line;$('reader-align').value=p.data.align;}loadLayer();loadLens();render();stage(null);$('preset-status').textContent='Applied '+p.kind+'; paused and neutral. Original sources and associations retained.';
   }catch(e){$('preset-status').textContent='Apply refused: '+e.message;}});
+  let opsTicket=0;
+  $('ops-open').addEventListener('click',()=>$('ops-file').click());
+  $('ops-file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const ticket=++opsTicket;try{if(f.size>Operations.MAX_FILE)throw Error('Operations file exceeds 16 MiB');if(pending||decoding)throw Error('Wait for pending media operation');const text=await f.text();if(ticket!==opsTicket)return;const ops=Operations.parse(text);const result=Operations.apply(snapshot(),ops);if(!window.confirm('Apply '+result.applied+' operation(s) to the current project?'))return;restore(Project.validate(result.project));$('ops-inspect').textContent=JSON.stringify({applied:result.applied,kinds:ops.map(o=>o.kind)},null,2);$('ops-status').textContent='Applied '+result.applied+' operation(s); restored neutral and paused.';}catch(err){if(ticket===opsTicket)$('ops-status').textContent='Operations refused: '+err.message+(err.diagnostics?' · '+err.diagnostics.map(d=>'#'+(d.index+1)+' '+d.kind+': '+d.message).join('; '):'');}});
   loadLayer();loadLens();render();
 })();
 </script>
