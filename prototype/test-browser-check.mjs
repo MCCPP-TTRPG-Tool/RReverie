@@ -105,6 +105,26 @@ try {
   assert.ok(mandalaPaths >= 12, `mandala stage paths: ${mandalaPaths}`);
   report.checks.push(`PASS acknowledged mandala stage renders full SVG (${mandalaPaths} paths)`);
 
+  // Spin/bloom: Play animates the SVG (phase changes), bloom scales from the centre, pause freezes.
+  await click('transport-play');
+  const svgStatic = await evaluate(`document.getElementById('stage-visual').innerHTML`);
+  await wait(600);
+  const svgSpun = await evaluate(`document.getElementById('stage-visual').innerHTML`);
+  assert.notEqual(svgSpun, svgStatic, 'mandala SVG must change while playing (spin)');
+  await click('bloom-toggle');
+  await wait(400);
+  const bloomT1 = await evaluate(`document.getElementById('stage-content').style.transform`);
+  await wait(300);
+  const bloomT2 = await evaluate(`document.getElementById('stage-content').style.transform`);
+  assert.match(bloomT1, /^scale\(/);
+  assert.notEqual(bloomT2, bloomT1, 'bloom scale must oscillate');
+  await click('transport-play');
+  const svgFrozen = await evaluate(`document.getElementById('stage-visual').innerHTML`);
+  await wait(400);
+  assert.equal(await evaluate(`document.getElementById('stage-visual').innerHTML`), svgFrozen, 'stage frozen while paused');
+  assert.equal(await evaluate(`document.getElementById('stage-content').style.transform`), '', 'bloom cleared on pause');
+  report.checks.push('PASS transport animates: mandala spins while playing, bloom scales from centre, pause freezes and clears bloom');
+
   await evaluate(`document.querySelector('[data-workspace="kaleidoscope"]').click()`);
   await click('lens-chart');
   await until(() => evaluate(`Boolean(document.querySelector('#stage-visual canvas'))`), 'kaleidoscope canvas');
@@ -245,10 +265,10 @@ try {
   await click('g-show');
   assert.equal(await evaluate(`document.getElementById('stage').hidden`), false);
   assert.match(await evaluate(`document.getElementById('motion-status').textContent`), /reduced motion/i);
-  await click('visual-play');
+  await click('transport-play');
   await wait(300);
   assert.match(await evaluate(`document.getElementById('transport-status').textContent`), /blocked/i);
-  report.checks.push('PASS reduced motion: static acknowledged stage allowed, visual clock motion blocked');
+  report.checks.push('PASS reduced motion: static acknowledged stage allowed, transport motion blocked');
 
   assert.deepEqual(scriptErrors.map(e => e.text || e), []);
   assert.ok(requests.every(u => u.startsWith('file:') || u.startsWith('blob:')), `non-local requests: ${requests.filter(u => !u.startsWith('file:') && !u.startsWith('blob:'))}`);
