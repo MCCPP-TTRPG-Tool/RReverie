@@ -20,7 +20,7 @@
 </head>
 <body>
 <a class="skip-link" href="#workspace-title">Skip to workspace</a>
-<header class="header"><div class="brand"><h1>RReverie</h1><span class="badge">C02 · static authoring trial</span></div><div class="actions"><button id="preset-toggle" type="button" aria-expanded="false" aria-controls="preset-panel">Presets</button><button id="project-save" type="button">Save project</button><button id="project-open" type="button">Open project</button><input id="project-file" type="file" accept=".json,application/json" hidden><button id="neutral" type="button">Neutral preview <span class="small">(Esc)</span></button></div></header>
+<header class="header"><div class="brand"><h1>RReverie</h1><span class="badge">C02 · static authoring trial</span></div><div class="actions"><button id="preset-toggle" type="button" aria-expanded="false" aria-controls="preset-panel">Presets</button><button id="project-save" type="button">Save project</button><button id="project-open" type="button">Open project</button><input id="project-file" type="file" accept=".json,application/json" hidden><button id="package-save" type="button">Save package</button><button id="package-open" type="button">Open package</button><input id="package-file" type="file" accept=".json,application/json" hidden><button id="neutral" type="button">Neutral preview <span class="small">(Esc)</span></button></div></header>
 <section id="preset-panel" hidden aria-label="Reusable presets" style="padding:1rem;border-bottom:1px solid #788278"><h2>Reusable instrument presets</h2><p>Presets contain settings only, not original text, media, associations or project identity. Import stages a preset; Apply commits it. All playback stops on successful apply.</p><div class="actions"><label for="preset-kind">Family</label><select id="preset-kind"><option value="layer">Selected motif layer</option><option value="mandala">Layered mandala (append)</option><option value="lens">Image lens</option><option value="reader">Reader settings</option><option value="temporal">Selected layer motion</option></select><button id="preset-save">Save preset</button><button id="preset-open">Open preset</button><input id="preset-file" type="file" accept=".json,application/json" hidden><button id="preset-apply" disabled>Apply staged preset</button><button id="preset-discard">Discard staged preset</button></div><p id="preset-status" role="status">No staged preset.</p><pre id="preset-inspect" class="geom-data"></pre><h3>Operation batches (agent editing)</h3><p class="muted small">A <code>rreverie.operations/1</code> JSON file applies a batch of authored edits atomically — all-or-nothing, stale text revisions refused. Same mechanism the tests exercise headlessly.</p><div class="actions"><button id="ops-open">Open operations file</button><input id="ops-file" type="file" accept=".json,application/json" hidden></div><p id="ops-status" role="status">No operations applied this session.</p><pre id="ops-inspect" class="geom-data"></pre></section>
 
 <nav class="nav" aria-label="Workspaces"><button type="button" data-workspace="mandala">Mandala<small>Geometry &amp; layers</small></button><button type="button" data-workspace="kaleidoscope">Kaleidoscope<small>Image &amp; symmetry</small></button><button type="button" data-workspace="reader" aria-pressed="true">Reader<small>Text &amp; pacing</small></button><button type="button" data-workspace="composition">Composition<small>Source associations</small></button></nav>
@@ -322,6 +322,61 @@ const Operations=(()=>{
  return Object.freeze({apply,parse,KINDS,MAX_OPS,MAX_FILE});
  })();
 </script>
+<script id="package-core">
+'use strict';
+// Presentable Phase 5: HB0 export package (rreverie.package/1).
+// Pure envelope build/validate; hashing and PNG/video encoding stay with the
+// caller (browser SubtleCrypto/canvas). See SPEC_CANDIDATE.md section 4.
+const PackageCore=(()=>{
+ const MAX_PACKAGE=64*1024*1024, MAX_ASSET=32*1024*1024, MAX_ASSETS=8, MAX_ARTIFACTS=8;
+ const SHA=/^[0-9a-f]{64}$/;
+ const MIME=Object.freeze({'image/png':'image/png','image/svg+xml':'image/svg+xml','video/mp4':'video/mp4','video/webm':'video/webm','application/json':'application/json'});
+ const fail=m=>{throw new RangeError(m);};
+ const keys=(o,ks,what)=>{if(!o||typeof o!=='object'||Array.isArray(o))fail(what+' must be an object');if(Object.keys(o).length!==ks.length||ks.some(k=>!Object.hasOwn(o,k)))fail('Invalid fields for '+what+': expected '+ks.join(', '));};
+ const b64bytes=s=>{if(typeof s!=='string')fail('data must be a base64 string');const bin=atob(s);const out=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out;};
+ const bytesB64=bytes=>{let s='';const CH=0x8000;for(let i=0;i<bytes.length;i+=CH)s+=String.fromCharCode(...bytes.subarray(i,i+CH));return btoa(s);};
+ function asset(a){
+  keys(a,['label','kind','mime','width','height','sha256','data'],'asset');
+  if(typeof a.label!=='string'||!a.label.length||a.label.length>1024)fail('asset label must be 1-1024 chars');
+  if(!['synthetic','png','video'].includes(a.kind))fail('Unknown asset kind: '+a.kind);
+  if(MIME[a.mime]!==a.mime)fail('Unsupported asset mime: '+a.mime);
+  if(!Number.isInteger(a.width)||a.width<1||a.width>2048||!Number.isInteger(a.height)||a.height<1||a.height>2048)fail('Asset dimensions must be integers 1-2048');
+  if(!SHA.test(a.sha256))fail('Asset sha256 must be 64 hex chars');
+  if(a.kind==='synthetic'){if(a.data!==null)fail('Synthetic asset data must be null');}
+  else{if(typeof a.data!=='string'||!a.data.length)fail('Asset data must be a base64 string');const bytes=b64bytes(a.data);if(bytes.length>MAX_ASSET)fail('Asset exceeds 32 MiB');}
+  return {...a};
+ }
+ function artifact(a){
+  keys(a,['name','mime','sha256','data'],'artifact');
+  if(typeof a.name!=='string'||!/^[\w.-]{1,64}$/.test(a.name))fail('Artifact name must match [\\w.-]{1,64}');
+  if(!MIME[a.mime])fail('Unsupported artifact mime: '+a.mime);
+  if(!SHA.test(a.sha256))fail('Artifact sha256 must be 64 hex chars');
+  if(typeof a.data!=='string'||!a.data.length)fail('Artifact data must be a base64 string');
+  const bytes=b64bytes(a.data);
+  if(bytes.length>MAX_ASSET)fail('Artifact exceeds 32 MiB');
+  return {...a};
+ }
+ function build({project,assets=[],artifacts=[],manifest=null}){
+  const parsed=Project.parse(typeof project==='string'?project:JSON.stringify(project));
+  if(!Array.isArray(assets)||assets.length>MAX_ASSETS)fail('Assets must be an array of up to '+MAX_ASSETS);
+  if(!Array.isArray(artifacts)||artifacts.length>MAX_ARTIFACTS)fail('Artifacts must be an array of up to '+MAX_ARTIFACTS);
+  const env={schema:'rreverie.package/1',exportedAt:new Date().toISOString(),project:parsed.p,assets:assets.map(asset),artifacts:artifacts.map(artifact),manifest:manifest===null?null:JSON.parse(JSON.stringify(manifest))};
+  const text=JSON.stringify(env,null,2);
+  if(new TextEncoder().encode(text).length>MAX_PACKAGE)fail('Package exceeds 64 MiB');
+  return {envelope:env,text};
+ }
+ function parse(text){
+  if(typeof text!=='string'||new TextEncoder().encode(text).length>MAX_PACKAGE)fail('Package exceeds 64 MiB');
+  const env=JSON.parse(text);
+  keys(env,['schema','exportedAt','project','assets','artifacts','manifest'],'package envelope');
+  if(env.schema!=='rreverie.package/1')fail('Unsupported package schema: '+env.schema);
+  if(typeof env.exportedAt!=='string'||Number.isNaN(Date.parse(env.exportedAt)))fail('exportedAt must be an ISO timestamp');
+  const {p}=Project.parse(JSON.stringify(env.project));
+  return {schema:env.schema,project:p,exportedAt:env.exportedAt,assets:env.assets.map(asset),artifacts:env.artifacts.map(artifact),manifest:env.manifest};
+ }
+ return Object.freeze({build,parse,bytesB64,b64bytes,MAX_PACKAGE,MAX_ASSET,MAX_ASSETS,MAX_ARTIFACTS});
+})();
+</script>
 <script>
 'use strict';
 (() => {
@@ -540,6 +595,36 @@ const Operations=(()=>{
   $('ops-open').addEventListener('click',()=>$('ops-file').click());
   $('ops-file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const ticket=++opsTicket;try{if(f.size>Operations.MAX_FILE)throw Error('Operations file exceeds 16 MiB');if(pending||decoding)throw Error('Wait for pending media operation');const text=await f.text();if(ticket!==opsTicket)return;const ops=Operations.parse(text);const result=Operations.apply(snapshot(),ops);if(!window.confirm('Apply '+result.applied+' operation(s) to the current project?'))return;restore(Project.validate(result.project));$('ops-inspect').textContent=JSON.stringify({applied:result.applied,kinds:ops.map(o=>o.kind)},null,2);$('ops-status').textContent='Applied '+result.applied+' operation(s); restored neutral and paused.';}catch(err){if(ticket===opsTicket)$('ops-status').textContent='Operations refused: '+err.message+(err.diagnostics?' · '+err.diagnostics.map(d=>'#'+(d.index+1)+' '+d.kind+': '+d.message).join('; '):'');}});
   loadLayer();loadLens();render();
+  // Presentable Phase 5: HB0 package export/import (see SPEC_CANDIDATE.md §4).
+  const srgbEnc=x=>x<=.0031308?12.92*x:1.055*x**(1/2.4)-.055, byteEnc=x=>Math.round(Math.max(0,Math.min(1,x))*255);
+  async function sha256Hex(bytes){const d=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(d)].map(b=>b.toString(16).padStart(2,'0')).join('');}
+  function sourcePixelsSrgb(src){const out=new Uint8ClampedArray(src.width*src.height*4);for(let y=0;y<src.height;y++)for(let x=0;x<src.width;x++){const [r,g,b,a]=src.read(x,y),i=4*(y*src.width+x);if(a===0){continue;}out[i]=byteEnc(srgbEnc(r/a));out[i+1]=byteEnc(srgbEnc(g/a));out[i+2]=byteEnc(srgbEnc(b/a));out[i+3]=byteEnc(a);}return out;}
+  function pngBytes(w,h,rgba){return new Promise((resolve,reject)=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').putImageData(new ImageData(rgba,w,h),0,0);c.toBlob(b=>{c.width=0;c.height=0;if(b)b.arrayBuffer().then(b2=>resolve(new Uint8Array(b2)),reject);else reject(Error('PNG encoding failed'));},'image/png');});}
+  async function buildPackage(){
+   if(pending||decoding)throw Error('Wait for pending media operation');
+   const compSynced=snapshot();const projText=Project.encode(compSynced);
+   const assets=[];
+   if(source?.kind==='png'){const png=await pngBytes(source.width,source.height,sourcePixelsSrgb(source));assets.push({label:sourceLabel,kind:'png',mime:'image/png',width:source.width,height:source.height,sha256:await sha256Hex(png),data:PackageCore.bytesB64(png)});}
+   else if(source?.kind==='synthetic'){assets.push({label:sourceLabel,kind:'synthetic',mime:'application/json',width:source.width,height:source.height,sha256:await sha256Hex(new TextEncoder().encode('rreverie-chart-A')) ,data:null});}
+   else if(media&&media.ready){const raw=new Uint8Array(await (await fetch(media.url)).arrayBuffer());if(raw.length>PackageCore.MAX_ASSET)throw Error('Video exceeds 32 MiB package cap');const mime=media.label.toLowerCase().endsWith('.webm')?'video/webm':'video/mp4';assets.push({label:media.label,kind:'video',mime,width:m.w,height:m.h,sha256:await sha256Hex(raw),data:PackageCore.bytesB64(raw)});}
+   else if(missingAsset){throw Error('Missing media ('+missingAsset.label+') cannot be packaged; relink it first or remove the reference.');}
+   const artifacts=[];
+   if(!state.neutral){
+    if(['mandala','composition'].includes(state.workspace)){const svg=MandalaSVG.render(layers.map(effectiveLayer),600,600);artifacts.push({name:'mandala.svg',mime:'image/svg+xml',sha256:await sha256Hex(new TextEncoder().encode(svg)),data:PackageCore.bytesB64(new TextEncoder().encode(svg))});}
+    if(source&&['kaleidoscope','composition'].includes(state.workspace)){const r=LensRaster.rgba(source,{...lens,phase:Temporal.wrap(Temporal.evaluate(lensClock,cursor).phase)},Math.min(LensRaster.MAX,probe.w),Math.min(LensRaster.MAX,probe.h),probe.crop);const kpng=await pngBytes(r.width,r.height,r.bytes);artifacts.push({name:'kaleidoscope.png',mime:'image/png',sha256:await sha256Hex(kpng),data:PackageCore.bytesB64(kpng)});}
+   }
+   const manifest={note:'Unassessed research artifacts; not safety certified. Stills are re-encoded decoded pixels (not original file bytes); video is embedded as original bytes; synthetic charts are reconstructed. Video seek remains approximate.',timings:{reader:{mode:compSynced.reader.mode,rate:compSynced.reader.rate,hold:compSynced.reader.hold},clockEvents:compSynced.geometry.clocks.map(c=>c.events.length)},cues:compSynced.composition.cues.length,approximateSeek:true};
+   return PackageCore.build({project:projText,assets,artifacts,manifest});
+  }
+  $('package-save').addEventListener('click',async()=>{try{$('package-save').disabled=true;const {text}=await buildPackage();const url=URL.createObjectURL(new Blob([text],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='rreverie-package.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('project-status').textContent='Package saved · '+new TextEncoder().encode(text).length+' bytes · unassessed artifacts · media embedded where available.';}catch(e){$('project-status').textContent='Package refused: '+e.message;}finally{$('package-save').disabled=false;}});
+  async function decodeImageBytes(bytes,label){const meta=Lens.pngInfo(bytes);const bitmap=await createImageBitmap(new Blob([bytes],{type:'image/png'}));try{if(bitmap.width!==meta.width||bitmap.height!==meta.height)throw RangeError('Decoded dimensions differ from header');const canvas=document.createElement('canvas');canvas.width=meta.width;canvas.height=meta.height;const ctx=canvas.getContext('2d',{willReadFrequently:true,colorSpace:'srgb'});if(!ctx)throw Error('Canvas 2D unavailable');ctx.drawImage(bitmap,0,0);const pixels=ctx.getImageData(0,0,meta.width,meta.height).data;installSource(Lens.rgbaSource(meta.width,meta.height,pixels),label);}finally{bitmap.close();}}
+  let packageTicket=0;
+  $('package-open').addEventListener('click',()=>$('package-file').click());
+  $('package-file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const ticket=++packageTicket;try{if(pending||decoding)throw Error('Wait for pending media operation');const text=await f.text();if(ticket!==packageTicket)return;const env=PackageCore.parse(text);if(!window.confirm('Restore package from '+env.exportedAt+'? Unsaved changes will be lost.'))return;restore({p:env.project,d:Segments.build(env.project.state.source,env.project.state.revision)});for(const a of env.assets){if(ticket!==packageTicket)return;if(a.kind==='synthetic'){installSource(Lens.chart(a.label.includes('B')?'B':a.label.includes('C')?'C':'A'),a.label);}
+    else if(a.kind==='png'){try{await decodeImageBytes(PackageCore.b64bytes(a.data),a.label);}catch(err){$('lens-status').textContent='Package image refused: '+err.message;}}
+    else if(a.kind==='video'){const file=new File([PackageCore.b64bytes(a.data)],a.label,{type:a.mime});importVideo(file);}}
+   for(const art of env.artifacts){/* artifacts are for external consumers; nothing to relink */}
+   $('project-status').textContent='Package restored · neutral, paused · artifacts in package are unassessed exports, not relinked sources.';}catch(err){if(ticket===packageTicket)$('project-status').textContent='Package refused: '+err.message;}});
 })();
 </script>
 <script id="workspace-shell">

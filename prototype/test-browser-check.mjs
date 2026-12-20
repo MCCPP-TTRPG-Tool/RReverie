@@ -6,7 +6,7 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -137,6 +137,26 @@ try {
   await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))`);
   assert.equal(await evaluate(`document.getElementById('stage').hidden`), true);
   report.checks.push('PASS Escape neutral hides the stage');
+
+  // HB0 package export end-to-end: click Save package, capture the download.
+  const dl = await mkdtemp(join(tmpdir(), 'rreverie-dl-'));
+  await send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: dl });
+  await click('package-save');
+  const pkgFile = await until(async () => {
+    const names = (await readdir(dl)).filter(n => n === 'rreverie-package.json' || n.endsWith('.crdownload'));
+    return names.includes('rreverie-package.json') ? join(dl, 'rreverie-package.json') : false;
+  }, 'package download');
+  const pkgText = await readFile(pkgFile, 'utf8');
+  const pkg = JSON.parse(pkgText);
+  assert.equal(pkg.schema, 'rreverie.package/1');
+  assert.equal(pkg.assets[0]?.kind, 'synthetic');
+  assert.ok(pkg.assets[0]?.label.includes('chart'), 'chart asset labelled');
+  const backInPage = await evaluate(`(() => { const env = PackageCore.parse(${JSON.stringify(pkgText)}); return { schema: env.schema, source: env.project.state.source, revision: env.project.state.revision, exportedAt: env.exportedAt }; })()`);
+  assert.equal(backInPage.schema, 'rreverie.package/1');
+  assert.equal(backInPage.source, passage);
+  assert.equal(backInPage.revision, 1);
+  await rm(dl, { recursive: true, force: true });
+  report.checks.push('PASS Save package downloads a parseable rreverie.package/1 (synthetic asset, project round-trips in page)');
 
   // Reduced motion: reload (acknowledgement resets), static stage allowed, motion blocked.
   await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
