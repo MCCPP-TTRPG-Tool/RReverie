@@ -44,3 +44,7 @@ Verified by inspection 2026-12-20, plus the re-runs in §2.
 - The controller is one long-lived DOM script in a single file; Phase 2/3 edits are surgical and test-guarded, but GUI-behaviour regressions are the main risk — mitigated by the Phase 3 browser check arriving *with* the renderer changes, and node-test modules staying untouched in behaviour unless a SPEC decision says otherwise.
 - Video seek is approximate (browser `currentTime`), retained honestly; no PTS-accurate claim is made in v1.
 - CR01 remains open; this programme's evidence is strong but not an exhaustive independent audit, and says so.
+
+## 6. Phase 2 addendum (2026-12-20, branch `presentable/core`)
+
+Implemented and verified: canonical lab orbit order in the prototype (`Radial.orbit`); `prototype/test-equivalence.mjs` — orbit matrices/order vs lab for n=1..12, design probes, TF01 segmentation + dwell equivalence vs exact rational schedules, two pinned divergences (§3 of SPEC candidate) — **6/6 PASS**; `operations-core` module (24 kinds, atomic batches, stale-revision refusal, structured diagnostics) with GUI operations-file path — `prototype/test-operations.cjs` **9/9 PASS**; lens tests **11/11 PASS**; lab suites re-run **162/162 PASS** (fresh harness result dirs from the re-run removed afterwards; no lab files changed in Phase 2). Net prototype-test count now 26/26. Phase 3 (renderer) is next; Gate C follows it.
