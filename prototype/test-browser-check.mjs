@@ -69,7 +69,11 @@ try {
     if (exceptionDetails) throw new Error(exceptionDetails.exception?.description ?? exceptionDetails.text);
     return result.value;
   };
-  const click = id => evaluate(`document.getElementById(${JSON.stringify(id)}).click()`);
+  const click = async id => {
+    await evaluate(`document.getElementById(${JSON.stringify(id)}).scrollIntoView({ block: 'center' })`);
+    const { x, y } = await evaluate(`(() => { const r = document.getElementById(${JSON.stringify(id)}).getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()`);
+    for (const type of ['mousePressed', 'mouseReleased']) await send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 });
+  };
   const wait = ms => new Promise(r => setTimeout(r, ms));
 
   report.browser = (await send('Browser.getVersion')).product;
@@ -134,6 +138,34 @@ try {
   assert.ok((await evaluate(`document.getElementById('stage-text').textContent`)).length > 0);
   report.checks.push('PASS composition cue previews its visual on stage with passage text overlaid');
 
+  // Phase 4: local audio mirrors timed-reading transport (in-memory WAV; no
+  // audible assertion — element state only). Runs before the neutral Escape
+  // step because Stop all returns to neutral.
+  const wav = (() => {
+    const rate = 8000, seconds = 1, n = rate * seconds;
+    const data = Buffer.alloc(n * 2);
+    for (let i = 0; i < n; i++) data.writeInt16LE(Math.round(Math.sin(2 * Math.PI * 440 * i / rate) * 8000), i * 2);
+    const header = Buffer.alloc(44);
+    header.write('RIFF', 0); header.writeUInt32LE(36 + data.length, 4); header.write('WAVE', 8);
+    header.write('fmt ', 12); header.writeUInt32LE(16, 16); header.writeUInt16LE(1, 20); header.writeUInt16LE(1, 22);
+    header.writeUInt32LE(rate, 24); header.writeUInt32LE(rate * 2, 28); header.writeUInt16LE(2, 32); header.writeUInt16LE(16, 34);
+    header.write('data', 36); header.writeUInt32LE(data.length, 40);
+    return Buffer.concat([header, data]);
+  })();
+  await evaluate(`(() => { const dt = new DataTransfer(); dt.items.add(new File([new Uint8Array(${JSON.stringify([...wav])})], 'tone.wav', { type: 'audio/wav' })); const input = document.getElementById('audio-file'); input.files = dt.files; input.dispatchEvent(new Event('change', { bubbles: true })); })()`);
+  assert.match(await evaluate(`document.getElementById('audio-status').textContent`), /Attached: tone\.wav/);
+  assert.equal(await evaluate(`document.getElementById('session-audio').paused`), true, 'audio must not autoplay on attach');
+  await evaluate(`document.querySelector('[data-workspace="reader"]').click()`);
+  await click('read-play');
+  await until(() => evaluate(`!document.getElementById('session-audio').paused`), 'audio plays with timed reading');
+  await click('read-pause');
+  assert.equal(await evaluate(`document.getElementById('session-audio').paused`), true);
+  await click('read-play');
+  await until(() => evaluate(`!document.getElementById('session-audio').paused`), 'audio resumes');
+  await click('stop-all');
+  assert.equal(await evaluate(`document.getElementById('session-audio').paused`), true);
+  report.checks.push('PASS local audio mirrors timed-reading transport: no autoplay on attach, plays on Play, pauses on Pause and Stop all');
+
   await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))`);
   assert.equal(await evaluate(`document.getElementById('stage').hidden`), true);
   report.checks.push('PASS Escape neutral hides the stage');
@@ -174,9 +206,9 @@ try {
   report.checks.push('PASS reduced motion: static acknowledged stage allowed, visual clock motion blocked');
 
   assert.deepEqual(scriptErrors.map(e => e.text || e), []);
-  assert.ok(requests.every(u => u.startsWith('file:')), `non-file requests: ${requests.filter(u => !u.startsWith('file:'))}`);
-  report.requests = requests.length;
-  report.checks.push('PASS no page errors; no non-file network requests');
+  assert.ok(requests.every(u => u.startsWith('file:') || u.startsWith('blob:')), `non-local requests: ${requests.filter(u => !u.startsWith('file:') && !u.startsWith('blob:'))}`);
+  report.requests = requests.filter(u => u.startsWith('file:')).length;
+  report.checks.push('PASS no page errors; no requests beyond the local file and local blob object URLs (audio/media)');
   console.log(report.checks.join('\n'));
   console.log('BROWSER CHECK PASS (video display NOT RUN in this harness; not a safety or accessibility assessment)');
   if (reportPath) await writeFile(reportPath, JSON.stringify(report, null, 2) + '\n');
