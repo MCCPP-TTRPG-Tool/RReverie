@@ -1,0 +1,168 @@
+// Presentable Phase 3 headless browser check for prototype/index.html.
+// Dependency-free (Node stdlib + system Chrome via DevTools, like damage-tint).
+// Run: node prototype/test-browser-check.mjs [chrome.exe] [report.json]
+// Not covered: video display (no synthetic video fixture; NOT RUN here),
+// artwork quality, human comprehension, accessibility certification.
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const executable = process.argv[2] ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const reportPath = process.argv[3];
+const app = new URL('./index.html', import.meta.url);
+const profile = await mkdtemp(join(tmpdir(), 'rreverie-stage-'));
+const browser = spawn(executable, ['--headless', '--no-first-run', '--no-default-browser-check',
+  '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--force-color-profile=srgb',
+  '--disable-background-networking', '--allow-file-access-from-files', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+let browserError;
+let startup = '';
+browser.on('error', e => { browserError = e; });
+browser.stderr.setEncoding('utf8').on('data', chunk => { startup = (startup + chunk).slice(-3000); });
+const exited = new Promise(resolve => browser.once('close', resolve));
+const report = {
+  source: 'prototype/index.html',
+  sourceSha256: createHash('sha256').update(await readFile(app)).digest('hex'),
+  node: process.version,
+  profile: 'acknowledged live preview stage, scripted clicks (not human assessment)',
+  checks: [],
+};
+let socket;
+try {
+  const until = async (cb, label) => {
+    const deadline = performance.now() + 15000;
+    do { const r = await cb(); if (r) return r; await new Promise(r => setTimeout(r, 25)); } while (performance.now() < deadline);
+    throw new Error(`Timed out: ${label}`);
+  };
+  const port = await until(async () => {
+    if (browserError) throw browserError;
+    if (browser.exitCode !== null) throw new Error(`Chrome exited: ${startup}`);
+    const rec = await readFile(join(profile, 'DevToolsActivePort'), 'utf8').catch(() => '');
+    return rec.split('\n')[0];
+  }, 'DevTools port');
+  const [target] = await fetch(`http://127.0.0.1:${port}/json/list`).then(r => r.json());
+  socket = new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((resolve, reject) => { socket.addEventListener('open', resolve); socket.addEventListener('error', reject); });
+  let serial = 0;
+  const pending = new Map();
+  const scriptErrors = [];
+  const requests = [];
+  socket.addEventListener('message', ({ data }) => {
+    const message = JSON.parse(data);
+    if (message.method === 'Runtime.exceptionThrown') scriptErrors.push(message.params.exceptionDetails);
+    if (message.method === 'Network.requestWillBeSent') requests.push(message.params.request.url);
+    const handler = pending.get(message.id);
+    if (!handler) return;
+    pending.delete(message.id);
+    handler(message);
+  });
+  const send = (method, params = {}) => new Promise((resolve, reject) => {
+    const id = ++serial;
+    const timer = setTimeout(() => { pending.delete(id); reject(new Error(`DevTools timeout: ${method}`)); }, 10000);
+    pending.set(id, message => { clearTimeout(timer); message.error ? reject(new Error(JSON.stringify(message.error))) : resolve(message.result); });
+    socket.send(JSON.stringify({ id, method, params }));
+  });
+  const evaluate = async expression => {
+    const { result, exceptionDetails } = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
+    if (exceptionDetails) throw new Error(exceptionDetails.exception?.description ?? exceptionDetails.text);
+    return result.value;
+  };
+  const click = id => evaluate(`document.getElementById(${JSON.stringify(id)}).click()`);
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+
+  report.browser = (await send('Browser.getVersion')).product;
+  await send('Runtime.enable');
+  await send('Page.enable');
+  await send('Network.enable');
+  await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
+  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });
+  await send('Page.navigate', { url: app.href });
+  await until(() => evaluate(`Boolean(document.getElementById('stage')) && document.readyState === 'complete'`), 'page load');
+
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), true);
+  assert.equal(await evaluate(`document.getElementById('display-acknowledge').disabled`), false);
+  report.checks.push('PASS live stage stays hidden before acknowledgement');
+
+  await click('display-acknowledge');
+  assert.equal(await evaluate(`document.getElementById('display-acknowledge').disabled`), true);
+
+  const passage = 'Alpha beta gamma delta. Epsilon zeta eta theta.';
+  await evaluate(`(() => { const d = document.getElementById('draft'); d.value = ${JSON.stringify(passage)}; d.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+  await click('apply');
+  assert.equal(await evaluate(`document.getElementById('reading').textContent`), passage);
+  report.checks.push('PASS text draft commits to the reading surface');
+
+  await evaluate(`document.querySelector('[data-workspace="mandala"]').click()`);
+  await click('g-show');
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), false);
+  const mandalaPaths = await evaluate(`document.querySelectorAll('#stage-visual svg path').length`);
+  assert.ok(mandalaPaths >= 12, `mandala stage paths: ${mandalaPaths}`);
+  report.checks.push(`PASS acknowledged mandala stage renders full SVG (${mandalaPaths} paths)`);
+
+  await evaluate(`document.querySelector('[data-workspace="kaleidoscope"]').click()`);
+  await click('lens-chart');
+  await until(() => evaluate(`Boolean(document.querySelector('#stage-visual canvas'))`), 'kaleidoscope canvas');
+  const distinct = await evaluate(`(() => { const c = document.querySelector('#stage-visual canvas'); const ctx = c.getContext('2d'); const seen = new Set(); for (let y = 0; y < c.height; y += 17) for (let x = 0; x < c.width; x += 17) { const d = ctx.getImageData(x, y, 1, 1).data; seen.add(d[0] + ',' + d[1] + ',' + d[2] + ',' + d[3]); } return seen.size; })()`);
+  assert.ok(distinct >= 4, `kaleidoscope distinct sampled colours: ${distinct}`);
+  report.checks.push(`PASS acknowledged kaleidoscope stage renders transformed pixels (${distinct} sampled colours)`);
+
+  await evaluate(`document.querySelector('[data-workspace="reader"]').click()`);
+  await click('reader-timed');
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), false);
+  assert.equal(await evaluate(`document.getElementById('stage-text').hidden`), false);
+  const firstUnit = await evaluate(`document.getElementById('seg-unit').textContent`);
+  assert.ok(firstUnit.length > 0);
+  assert.equal(await evaluate(`document.getElementById('stage-text').textContent`), firstUnit);
+  await click('read-play');
+  await until(async () => {
+    const [unit, status] = await Promise.all([
+      evaluate(`document.getElementById('seg-unit').textContent`),
+      evaluate(`document.getElementById('read-status').textContent`),
+    ]);
+    return (unit !== firstUnit && unit.length > 0) || /final|Reached/.test(status);
+  }, 'timed unit advances');
+  report.checks.push('PASS timed reader advances and mirrors the current unit onto the stage over the chart image');
+
+  await evaluate(`document.querySelector('[data-workspace="composition"]').click()`);
+  await evaluate(`(() => { const sel = document.getElementById('c-target'); const opt = [...sel.options].find(o => o.value.startsWith('layer-') || o.value.startsWith('lens:')); sel.value = opt.value; sel.dispatchEvent(new Event('change', { bubbles: true })); return opt.value; })()`);
+  const cueTarget = await evaluate(`document.getElementById('c-target').value`);
+  await click('c-add');
+  assert.ok((await evaluate(`document.getElementById('c-list').textContent`)).includes(cueTarget), 'cue listed');
+  assert.equal(await evaluate(`document.querySelectorAll('#stage-visual svg path').length > 0 || Boolean(document.querySelector('#stage-visual canvas'))`), true);
+  assert.ok((await evaluate(`document.getElementById('stage-text').textContent`)).length > 0);
+  report.checks.push('PASS composition cue previews its visual on stage with passage text overlaid');
+
+  await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))`);
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), true);
+  report.checks.push('PASS Escape neutral hides the stage');
+
+  // Reduced motion: reload (acknowledgement resets), static stage allowed, motion blocked.
+  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
+  await send('Page.navigate', { url: app.href });
+  await until(() => evaluate(`document.readyState === 'complete' && Boolean(document.getElementById('display-acknowledge'))`), 'reload');
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), true);
+  await click('display-acknowledge');
+  await evaluate(`document.querySelector('[data-workspace="mandala"]').click()`);
+  await click('g-show');
+  assert.equal(await evaluate(`document.getElementById('stage').hidden`), false);
+  assert.match(await evaluate(`document.getElementById('motion-status').textContent`), /reduced motion/i);
+  await click('visual-play');
+  await wait(300);
+  assert.match(await evaluate(`document.getElementById('transport-status').textContent`), /blocked/i);
+  report.checks.push('PASS reduced motion: static acknowledged stage allowed, visual clock motion blocked');
+
+  assert.deepEqual(scriptErrors.map(e => e.text || e), []);
+  assert.ok(requests.every(u => u.startsWith('file:')), `non-file requests: ${requests.filter(u => !u.startsWith('file:'))}`);
+  report.requests = requests.length;
+  report.checks.push('PASS no page errors; no non-file network requests');
+  console.log(report.checks.join('\n'));
+  console.log('BROWSER CHECK PASS (video display NOT RUN in this harness; not a safety or accessibility assessment)');
+  if (reportPath) await writeFile(reportPath, JSON.stringify(report, null, 2) + '\n');
+} finally {
+  try { socket?.close(); } catch {}
+  browser.kill();
+  await exited.catch(() => {});
+  await rm(profile, { recursive: true, force: true });
+}
