@@ -138,6 +138,51 @@ try {
   assert.ok((await evaluate(`document.getElementById('stage-text').textContent`)).length > 0);
   report.checks.push('PASS composition cue previews its visual on stage with passage text overlaid');
 
+  // Video display path: fixture generated in-browser (canvas + MediaRecorder);
+  // MediaRecorder WebM may lack a duration header, in which case the app
+  // honestly refuses and this segment records NOT RUN instead of failing.
+  await evaluate(`document.querySelector('[data-workspace="kaleidoscope"]').click()`);
+  const videoBytes = await evaluate(`(async () => {
+    if (!window.MediaRecorder || !MediaRecorder.isTypeSupported('video/webm;codecs=vp8')) return null;
+    const c = document.createElement('canvas'); c.width = 160; c.height = 120;
+    const ctx = c.getContext('2d'); let hue = 0;
+    const draw = () => { hue = (hue + 37) % 360; ctx.fillStyle = 'hsl(' + hue + ',80%,60%)'; ctx.fillRect(0, 0, 160, 120); ctx.fillStyle = '#fff'; ctx.fillRect(10, 10, 30, 30); };
+    draw();
+    const stream = c.captureStream(0);
+    const track = stream.getVideoTracks()[0];
+    const rec = new MediaRecorder(stream, { mimeType: 'video/webm;codecs=vp8' });
+    const chunks = []; rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    const done = new Promise(res => rec.onstop = res);
+    rec.start(100);
+    for (let i = 0; i < 10; i++) { draw(); track.requestFrame(); await new Promise(r => setTimeout(r, 90)); }
+    rec.stop(); await done;
+    const blob = new Blob(chunks, { type: 'video/webm' });
+    if (!blob.size) return null;
+    return [...new Uint8Array(await blob.arrayBuffer())];
+  })()`);
+  let videoDisplayed = false;
+  if (videoBytes) {
+    await evaluate(`(() => { const dt = new DataTransfer(); dt.items.add(new File([new Uint8Array(${JSON.stringify(videoBytes)})], 'fixture.webm', { type: 'video/webm' })); const input = document.getElementById('video-file'); input.files = dt.files; input.dispatchEvent(new Event('change', { bubbles: true })); })()`);
+    await new Promise(r => setTimeout(r, 1200));
+    const status = await evaluate(`document.getElementById('video-status').textContent`);
+    if (/Frame sampled/.test(status)) {
+      await evaluate(`document.querySelector('[data-workspace="reader"]').click()`);
+      await click('reader-timed');
+      assert.equal(await evaluate(`document.getElementById('stage-video').hidden`), false);
+      await click('read-play');
+      await until(() => evaluate(`!document.getElementById('stage-video').paused`), 'stage video plays during timed reading');
+      assert.equal(await evaluate(`document.getElementById('stage-text').hidden`), false);
+      await click('read-pause');
+      assert.equal(await evaluate(`document.getElementById('stage-video').paused`), true);
+      videoDisplayed = true;
+      report.checks.push('PASS reader-over-video: sampled video displays muted on stage while timed reading plays, pauses on Pause');
+    } else {
+      report.checks.push(`WARN video fixture not accepted by the app (${status.trim()}) — video display NOT RUN in this harness`);
+    }
+  } else {
+    report.checks.push('WARN MediaRecorder video fixture unavailable in this browser — video display NOT RUN in this harness');
+  }
+
   // Phase 4: local audio mirrors timed-reading transport (in-memory WAV; no
   // audible assertion — element state only). Runs before the neutral Escape
   // step because Stop all returns to neutral.

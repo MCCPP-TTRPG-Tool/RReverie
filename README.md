@@ -1,10 +1,28 @@
 # RReverie
 
-**Research-stage instrument for procedural visuals, timed text, and subjective audiovisual presentation.**
+**Research prototype: author mandala/kaleidoscope visuals and timed/paced text in one offline file.**
 
-RReverie originates in Rodaycia: animated mandalas and kaleidoscopes for loading screens, dreams, altered perception and character experiences, and a speed-reading facility that can work independently or over still and moving imagery.
+RReverie is one HTML file you can double-click (no install, no server, nothing uploaded). You author layered radial patterns, transform your own images through a symmetry lens, read text conventionally, manually, or timed — including over an image or muted video — link words to visuals, save your work, and export a self-contained package. Optional local-audio playback follows the reading transport. Everything on screen is an **unassessed research preview: not safety certified** for photosensitivity or accessibility, with a per-session acknowledgement gate and stop controls throughout. See the [user guide](docs/USER_GUIDE.md).
 
 The broader working hypothesis is that these capabilities can share an authoring environment without becoming inseparable. The tool should eventually be useful to both humans and agentic LLMs, and potentially to other games.
+
+## Try it
+
+1. Open `prototype/index.html` (double-click).
+2. Click **"I understand — enable live display this session"**.
+3. Follow the [user guide](docs/USER_GUIDE.md): author a mandala, kaleidoscope an image, timed-read text over it, save a package.
+
+## Run the checks
+
+Node 22+ (stdlib only, no dependencies to install):
+
+```sh
+node --test prototype/test-lens.cjs prototype/test-equivalence.mjs prototype/test-operations.cjs prototype/test-package.cjs
+node prototype/test-browser-check.mjs            # headless Chrome via DevTools; browser path optional argument
+node prototype/damage-tint/check.mjs             # separate damage-tint prototype
+```
+
+The reference laboratory has its own suites under `experiments/lab/` (see its README).
 
 ## Starting points
 
@@ -20,11 +38,17 @@ The broader working hypothesis is that these capabilities can share an authoring
 
 ## Status
 
-Research campaign closed — **CONDITIONAL**. T01–T32 closed; six documentary gates PASS and [Phase G conditional](research/gates/PHASE_G.md) due to carried review-depth gap. Start with [final review](research/FINAL_REVIEW.md) and [implementation handoff](research/IMPLEMENTATION_HANDOFF.md). No automatic next task. See [decision matrix](research/DECISION_MATRIX.md) and [Phase F gate](research/gates/PHASE_F.md). See [Phase A gate](research/gates/PHASE_A.md), [Phase B gate](research/gates/PHASE_B.md), [Phase C gate](research/gates/PHASE_C.md), [Phase D gate](research/gates/PHASE_D.md) and [Phase E gate](research/gates/PHASE_E.md). At research closure no application, dependencies, production engine, licensed external assets or validated runtime existed; the later exploratory prototype and reference laboratory are now on `main` (see [Branches](#branches)) and are not a production engine or validated runtime. The [T29 experimental specification](experiments/SPECIFICATION.md) is a candidate commission for future authorization, not implemented tests or a production design. The roadmap records the completed research sequence; future execution requires a separately authorized bounded commission and M0 preflight.
+**Presentable v1 (2026-12-20):** the prototype now runs acknowledged live previews in all four workspaces, saves self-contained packages, and passes 29/29 Node tests and 11/11 headless-browser checks. Display remains **not safety certified** (owner's single-user decision, recorded in the [plan](docs/PRESENTABLE_PLAN.md)); formal experiment acceptance is still 0/6 with 0/14 scenarios, and the research corpus below is unchanged by this work.
+
+Earlier state: research campaign closed — **CONDITIONAL**. T01–T32 closed; six documentary gates PASS and [Phase G conditional](research/gates/PHASE_G.md) due to carried review-depth gap. Start with [final review](research/FINAL_REVIEW.md) and [implementation handoff](research/IMPLEMENTATION_HANDOFF.md). See [decision matrix](research/DECISION_MATRIX.md) and [Phase F gate](research/gates/PHASE_F.md). See [Phase A gate](research/gates/PHASE_A.md), [Phase B gate](research/gates/PHASE_B.md), [Phase C gate](research/gates/PHASE_C.md), [Phase D gate](research/gates/PHASE_D.md) and [Phase E gate](research/gates/PHASE_E.md). At research closure no application, dependencies, production engine, licensed external assets or validated runtime existed; the later exploratory prototype and reference laboratory are now on `main` (see [Branches](#branches)) and are not a production engine or validated runtime. The [T29 experimental specification](experiments/SPECIFICATION.md) is a candidate commission for future authorization, not implemented tests or a production design. The roadmap records the completed research sequence; future execution requires a separately authorized bounded commission and M0 preflight.
 
 RReverie remains standalone until evidence justifies an integration or consolidation. Rodaycia is the first intended consumer, not a required dependency.
 
 The project must support static and conventional reading alternatives, pause/skip, reduced motion and independently controlled visual intensity. No prototype may claim medical fidelity or photosensitivity safety without appropriate evidence.
+
+## Agent interface
+
+Scripts and agents edit a project the same way the GUI does, through the operations contract (`docs/design-review/SPEC_CANDIDATE.md` §4): build an `rreverie.operations/1` JSON file — `{"schema":"rreverie.operations/1","operations":[...]}` — with up to 512 operations of the 24 kinds in `Operations.KINDS` (e.g. `{"kind":"setDraft","text":"..."}`, `{"kind":"applyText"}`, `{"kind":"addLayer","layer":{...}}`, `{"kind":"setLensParams","patch":{"count":8}}`, `{"kind":"putCue","offset":4,"target":"layer-1"}`). Optional `baseRevision` per operation refuses stale text edits instead of overwriting them. Batches apply atomically via "Open operations file" in the presets panel: every operation validates or the whole batch is refused with per-operation diagnostics. Project files are `rreverie.project/2` (validated strictly); packages are `rreverie.package/1` (project + embedded media + artifacts + manifest).
 
 ## Branches
 
