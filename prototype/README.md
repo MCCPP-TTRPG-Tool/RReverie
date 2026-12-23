@@ -25,13 +25,14 @@ Live, moving visuals stay off until the person clicks the "I understand" acknowl
 The file has a code map at the very top. In order:
 
 1. **`<style>`**: all styling.
-2. **Markup**: header buttons (presets, save/open project and package, neutral), the presets panel, the four workspace tabs, the Transport panel (one Play/Pause, Speed, Bloom), then three columns: Source, Preview with the live stage, and Properties.
+2. **Markup**: header buttons (presets, save/open project and package, neutral), the presets panel, the four workspace tabs, the Transport panel (one Play/Pause, Speed, Centre flow), then three columns: Source, Preview with the live stage, and Properties.
 3. **Logic modules**: each `<script id="...">` block defines one global object and touches nothing on the page, so it can be tested on its own.
 
 | Script id | Global | Does |
 | --- | --- | --- |
 | `radial-core` | `Radial` | Mandala geometry: layer settings, symmetry orbits, shape points |
 | `mandala-renderer` | `MandalaSVG` | Mandala layers to SVG markup |
+| `mandala-canvas` | `MandalaCanvas` | The same layers drawn on a canvas, used by the animated stage and Centre flow |
 | `rreverie-lens` | `Lens` | Kaleidoscope maths: output pixel to source coordinate, sampling, colour, PNG header checks |
 | `lens-raster` | `LensRaster` | A full kaleidoscope view as RGBA bytes |
 | `temporal-core` | `Temporal` | Rotation clocks used for animation |

@@ -1,5 +1,9 @@
 # Project status
 
+Date: 2026-12-23 (legibility pass merged — owner-requested, no features)
+
+Readability pass on top of the centre flow merge. `prototype/index.html` reformatted from minified code (structural comparison: same script syntax trees for all 16 modules, same stylesheet, same elements, attributes and text; whitespace only inside static help paragraphs), with a code map, module headers and section markers; two pieces of dead code removed (unused `mediaRun`, empty artifact loop). Test files formatted (same syntax trees) and moved to `prototype/tests/`; new `prototype/README.md` explains how the app is built; README gains a folder map; the old prototype ledger and B01 report moved under `prototype/evidence/`. Node battery 29/29 from the new paths; the 14 evidence trial scripts give the same results as before (C04 trial-t04 already failed: it pins an older copy of the file). NOT RUN in the cloud: headless browser check (no browser available) and the lab wrapper (needs Edge for rasters).
+
 Date: 2026-12-23 (centre flow merged — owner-directed animation)
 
 Post-streamline iteration merged (`6520027`): the display effect the owner asked for — mandala and kaleidoscope patterns stream outward from the centre and repeat indefinitely (Kaleider/MilkDrop feedback-zoom family), replacing the earlier box-scaled "bloom". Implemented as a session-only feedback channel: each playing frame drawn slightly enlarged about the centre at 50% alpha under the freshly composed frame; growth rate follows Speed; mandala gains a canvas renderer (`MandalaCanvas`, same Radial math as the SVG exporter); the stage box itself is never transformed (asserted in checks). The rework exposed and fixed a real bug (nested renderStage calls detached the stage canvas; `ensureStageRT` now re-attaches). Owner-tested and approved 2026-12-23. Browser check 12 PASS / 1 WARN (video display path unchanged, NOT RUN); node battery 29/29.
