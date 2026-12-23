@@ -1,39 +1,39 @@
 <!doctype html>
-<!--
-  RReverie prototype: one self-contained offline page (no server, no packages, nothing uploaded).
-  Open this file in a browser. See prototype/README.md for a guided tour.
-
-  How this file is laid out, top to bottom:
-    style block       all styling
-    body markup       header buttons, presets panel, workspace tabs, Transport panel,
-                      then the three columns: Source | Preview (live stage) | Properties
-    script modules    pure logic, no page access; each one defines a single global object.
-                      The Node tests and the trial scripts in prototype/evidence pull these
-                      blocks out by their id attribute and run them directly, so keep each
-                      opening tag exactly as it is (script tag, one id attribute, nothing else).
-      radial-core        Radial         mandala geometry: layer settings, symmetry orbits, shape points
-      mandala-renderer   MandalaSVG     turns mandala layers into SVG markup
-      mandala-canvas     MandalaCanvas  draws the same layers on a canvas for the animated stage
-      rreverie-lens      Lens           kaleidoscope maths: output pixel -> source image coordinate,
-                                        sampling, colour helpers, PNG header checks
-      lens-raster        LensRaster     renders a kaleidoscope view into RGBA pixel bytes
-      temporal-core      Temporal       rotation clocks (phase + degrees per second) for animation
-      segment-core       Segments       splits text into words, phrases and sentences
-      timed-reader-core  TimedReader    how long each unit stays on screen; playback ticks
-      composition-core   Composition    cues that link a word position to a visual
-      rreverie-core      RReverie       app state and its transitions (workspace, draft, text size)
-      project-core       Project        project file format rreverie.project/2 (save/open)
-      preset-core        Preset         reusable settings presets
-      operations-core    Operations     rreverie.operations/1 batches: the agent/script editing interface
-      package-core       PackageCore    rreverie.package/1: project + embedded media + exports
-    unnamed script    the page controller: wires the modules to every panel, button and the
-                      live stage. It has no id on purpose: the evidence trial scripts load every
-                      script that has an id and must not load this one.
-    workspace-shell   the "Focus preview" layout toggle (last script block)
--->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <!--
+      RReverie prototype: one self-contained offline page (no server, no packages, nothing uploaded).
+      Open this file in a browser. See prototype/README.md for a guided tour.
+
+      How this file is laid out, top to bottom:
+        style block       all styling
+        body markup       header buttons, presets panel, workspace tabs, Transport panel,
+                          then the three columns: Source | Preview (live stage) | Properties
+        script modules    pure logic, no page access; each one defines a single global object.
+                          The Node tests and the trial scripts in prototype/evidence pull these
+                          blocks out by their id attribute and run them directly, so keep each
+                          opening tag exactly as it is (script tag, one id attribute, nothing else).
+          radial-core        Radial         mandala geometry: layer settings, symmetry orbits, shape points
+          mandala-renderer   MandalaSVG     turns mandala layers into SVG markup
+          mandala-canvas     MandalaCanvas  draws the same layers on a canvas for the animated stage
+          rreverie-lens      Lens           kaleidoscope maths: output pixel -> source image coordinate,
+                                            sampling, colour helpers, PNG header checks
+          lens-raster        LensRaster     renders a kaleidoscope view into RGBA pixel bytes
+          temporal-core      Temporal       rotation clocks (phase + degrees per second) for animation
+          segment-core       Segments       splits text into words, phrases and sentences
+          timed-reader-core  TimedReader    how long each unit stays on screen; playback ticks
+          composition-core   Composition    cues that link a word position to a visual
+          rreverie-core      RReverie       app state and its transitions (workspace, draft, text size)
+          project-core       Project        project file format rreverie.project/2 (save/open)
+          preset-core        Preset         reusable settings presets
+          operations-core    Operations     rreverie.operations/1 batches: the agent/script editing interface
+          package-core       PackageCore    rreverie.package/1: project + embedded media + exports
+        unnamed script    the page controller: wires the modules to every panel, button and the
+                          live stage. It has no id on purpose: the evidence trial scripts load every
+                          script that has an id and must not load this one.
+        workspace-shell   the "Focus preview" layout toggle (last script block)
+    -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta
