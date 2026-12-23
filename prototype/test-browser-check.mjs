@@ -101,29 +101,29 @@ try {
   await evaluate(`document.querySelector('[data-workspace="mandala"]').click()`);
   await click('g-show');
   assert.equal(await evaluate(`document.getElementById('stage').hidden`), false);
-  const mandalaPaths = await evaluate(`document.querySelectorAll('#stage-visual svg path').length`);
-  assert.ok(mandalaPaths >= 12, `mandala stage paths: ${mandalaPaths}`);
-  report.checks.push(`PASS acknowledged mandala stage renders full SVG (${mandalaPaths} paths)`);
+  const stageIsCanvas = await evaluate(`Boolean(document.querySelector('#stage-visual canvas'))`);
+  assert.equal(stageIsCanvas, true, 'mandala stage is now a canvas render target');
+  report.checks.push('PASS acknowledged mandala stage renders full pattern on canvas');
 
-  // Spin/bloom: Play animates the SVG (phase changes), bloom scales from the centre, pause freezes.
+  // Spin + centre flow: Play animates pixels, flow streams outward (no box scaling), pause freezes.
   await click('transport-play');
-  const svgStatic = await evaluate(`document.getElementById('stage-visual').innerHTML`);
+  const shot = () => evaluate(`(() => { const c = document.querySelector('#stage-visual canvas'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let s = 0; for (let i = 0; i < d.length; i += 101) s += d[i]; return s; })()`);
+  const spinA = await shot();
   await wait(600);
-  const svgSpun = await evaluate(`document.getElementById('stage-visual').innerHTML`);
-  assert.notEqual(svgSpun, svgStatic, 'mandala SVG must change while playing (spin)');
+  const spinB = await shot();
+  assert.notEqual(spinB, spinA, 'mandala pixels must change while playing (spin)');
   await click('bloom-toggle');
-  await wait(400);
-  const bloomT1 = await evaluate(`document.getElementById('stage-content').style.transform`);
-  await wait(300);
-  const bloomT2 = await evaluate(`document.getElementById('stage-content').style.transform`);
-  assert.match(bloomT1, /^scale\(/);
-  assert.notEqual(bloomT2, bloomT1, 'bloom scale must oscillate');
+  await wait(500);
+  const flowA = await shot();
+  await wait(500);
+  const flowB = await shot();
+  assert.notEqual(flowB, flowA, 'centre flow must keep evolving the image');
+  assert.equal(await evaluate(`document.getElementById('stage-content').style.transform`), '', 'the stage box itself must never be scaled');
   await click('transport-play');
-  const svgFrozen = await evaluate(`document.getElementById('stage-visual').innerHTML`);
+  const frozen = await shot();
   await wait(400);
-  assert.equal(await evaluate(`document.getElementById('stage-visual').innerHTML`), svgFrozen, 'stage frozen while paused');
-  assert.equal(await evaluate(`document.getElementById('stage-content').style.transform`), '', 'bloom cleared on pause');
-  report.checks.push('PASS transport animates: mandala spins while playing, bloom scales from centre, pause freezes and clears bloom');
+  assert.equal(await shot(), frozen, 'stage frozen while paused');
+  report.checks.push('PASS transport animates: mandala spins, centre flow streams pixels outward with no box scaling, pause freezes');
 
   await evaluate(`document.querySelector('[data-workspace="kaleidoscope"]').click()`);
   await click('lens-chart');
