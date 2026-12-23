@@ -1,3 +1,6 @@
+# Older Playwright smoke test from the exploratory milestones (A03 onward). Superseded by
+# test-browser-check.mjs, which needs no Python packages. Kept for history; some of its
+# expectations (for example the "Literary workspace" title) may no longer match the current UI.
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -10,7 +13,7 @@ with sync_playwright() as pw:
  errors=[]; requests=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('request',lambda r:requests.append(r.url))
- page.set_content((p/'index.html').read_text(),wait_until='load')
+ page.set_content((p.parent/'index.html').read_text(),wait_until='load')
  page.locator('#draft').fill('Rain\nMira <literal> café.');page.locator('#apply').click()
  assert page.locator('#reading').inner_text()=='Rain\nMira <literal> café.'
  page.locator('[data-workspace=kaleidoscope]').click();page.locator('#lens-chart').click();page.locator('#lens-show').click()
@@ -47,7 +50,7 @@ with sync_playwright() as pw:
  print('PASS: original reader, chart oracle, valid/invalid edits, actual PNG decode, Escape, invalid file refusal, clear, stale decode rejection, A02 workspace, narrow viewport, no page errors/network.')
  # direct file launch on this environment only
  try:
-  page.goto((p/'index.html').as_uri(),wait_until='load',timeout=5000)
+  page.goto((p.parent/'index.html').as_uri(),wait_until='load',timeout=5000)
   assert page.locator('#workspace-title').inner_text()=='Literary workspace'
   print('PASS: local file navigation in headless Chromium')
  except Exception as e: print('UNVERIFIED: file navigation:',str(e).splitlines()[0])

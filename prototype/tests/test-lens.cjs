@@ -4,7 +4,7 @@ const fs = require('node:fs'),
   test = require('node:test');
 const L = vm.runInThisContext(
   fs
-    .readFileSync(__dirname + '/index.html', 'utf8')
+    .readFileSync(__dirname + '/../index.html', 'utf8')
     .match(/<script id="rreverie-lens">([\s\S]*?)<\/script>/)[1] + '\nLens',
 );
 const d = L.defaults(),

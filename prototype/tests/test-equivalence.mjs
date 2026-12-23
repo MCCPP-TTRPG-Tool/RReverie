@@ -1,15 +1,15 @@
 // Presentable Phase 2 equivalence checks: prototype cores vs reference lab.
-// Run: node --test prototype/test-equivalence.mjs
+// Run: node --test prototype/tests/test-equivalence.mjs
 // Canonical semantics: docs/design-review/SPEC_CANDIDATE.md section 3.
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { orbit as labOrbit } from '../experiments/lab/src/orbit.mjs';
-import { SourceDocument, countedWords, buildUnits } from '../experiments/lab/src/textSource.mjs';
-import { buildSchedule, durationForUnit } from '../experiments/lab/src/textTiming.mjs';
+import { orbit as labOrbit } from '../../experiments/lab/src/orbit.mjs';
+import { SourceDocument, countedWords, buildUnits } from '../../experiments/lab/src/textSource.mjs';
+import { buildSchedule, durationForUnit } from '../../experiments/lab/src/textTiming.mjs';
 
-const html = fs.readFileSync(new URL('./index.html', import.meta.url), 'utf8');
+const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 function loadModule(id, exportName) {
   const m = html.match(new RegExp(`<script id="${id}">([\\s\\S]*?)</script>`));
   assert.ok(m, `script module ${id} present`);
@@ -46,9 +46,9 @@ test('design-space probes match lab G01 mapping (q=(.5,.5) -> (cx*W+150, cy*H-15
 });
 
 function tf01LabDoc() {
-  const manifest = JSON.parse(fs.readFileSync(new URL('../experiments/lab/fixtures/e04/fixture-manifest.json', import.meta.url), 'utf8'));
+  const manifest = JSON.parse(fs.readFileSync(new URL('../../experiments/lab/fixtures/e04/fixture-manifest.json', import.meta.url), 'utf8'));
   const entry = manifest.fixtures.find((f) => f.id === 'TF01');
-  const bytes = fs.readFileSync(new URL('../experiments/lab/fixtures/e04/tf01-passage.txt', import.meta.url));
+  const bytes = fs.readFileSync(new URL('../../experiments/lab/fixtures/e04/tf01-passage.txt', import.meta.url));
   return new SourceDocument({ id: 'TF01', revision: 'tf01-r1', bytes, profile: 'ascii-whitespace-en', sentenceSpans: entry.authoredSentenceSpans });
 }
 

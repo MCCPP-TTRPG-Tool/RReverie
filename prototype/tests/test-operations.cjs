@@ -1,11 +1,11 @@
 // Presentable Phase 2: Operations contract tests.
-// Run: node --test prototype/test-operations.cjs
+// Run: node --test prototype/tests/test-operations.cjs
 const fs = require('node:fs');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const test = require('node:test');
 
-const html = fs.readFileSync(__dirname + '/index.html', 'utf8');
+const html = fs.readFileSync(__dirname + '/../index.html', 'utf8');
 function mod(id) {
   const m = html.match(new RegExp(`<script id="${id}">([\\s\\S]*?)</script>`));
   assert.ok(m, `module ${id}`);

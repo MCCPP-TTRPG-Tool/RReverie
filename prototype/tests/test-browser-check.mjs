@@ -1,6 +1,6 @@
 // Presentable Phase 3 headless browser check for prototype/index.html.
 // Dependency-free (Node stdlib + system Chrome via DevTools, like damage-tint).
-// Run: node prototype/test-browser-check.mjs [chrome.exe] [report.json]
+// Run: node prototype/tests/test-browser-check.mjs [chrome.exe] [report.json]
 // Not covered: video display (no synthetic video fixture; NOT RUN here),
 // artwork quality, human comprehension, accessibility certification.
 import assert from 'node:assert/strict';
@@ -12,7 +12,7 @@ import { join } from 'node:path';
 
 const executable = process.argv[2] ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const reportPath = process.argv[3];
-const app = new URL('./index.html', import.meta.url);
+const app = new URL('../index.html', import.meta.url);
 const profile = await mkdtemp(join(tmpdir(), 'rreverie-stage-'));
 const browser = spawn(
   executable,
