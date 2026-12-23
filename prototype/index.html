@@ -1,4 +1,36 @@
 <!doctype html>
+<!--
+  RReverie prototype: one self-contained offline page (no server, no packages, nothing uploaded).
+  Open this file in a browser. See prototype/README.md for a guided tour.
+
+  How this file is laid out, top to bottom:
+    style block       all styling
+    body markup       header buttons, presets panel, workspace tabs, Transport panel,
+                      then the three columns: Source | Preview (live stage) | Properties
+    script modules    pure logic, no page access; each one defines a single global object.
+                      The Node tests and the trial scripts in prototype/evidence pull these
+                      blocks out by their id attribute and run them directly, so keep each
+                      opening tag exactly as it is (script tag, one id attribute, nothing else).
+      radial-core        Radial         mandala geometry: layer settings, symmetry orbits, shape points
+      mandala-renderer   MandalaSVG     turns mandala layers into SVG markup
+      mandala-canvas     MandalaCanvas  draws the same layers on a canvas for the animated stage
+      rreverie-lens      Lens           kaleidoscope maths: output pixel -> source image coordinate,
+                                        sampling, colour helpers, PNG header checks
+      lens-raster        LensRaster     renders a kaleidoscope view into RGBA pixel bytes
+      temporal-core      Temporal       rotation clocks (phase + degrees per second) for animation
+      segment-core       Segments       splits text into words, phrases and sentences
+      timed-reader-core  TimedReader    how long each unit stays on screen; playback ticks
+      composition-core   Composition    cues that link a word position to a visual
+      rreverie-core      RReverie       app state and its transitions (workspace, draft, text size)
+      project-core       Project        project file format rreverie.project/2 (save/open)
+      preset-core        Preset         reusable settings presets
+      operations-core    Operations     rreverie.operations/1 batches: the agent/script editing interface
+      package-core       PackageCore    rreverie.package/1: project + embedded media + exports
+    unnamed script    the page controller: wires the modules to every panel, button and the
+                      live stage. It has no id on purpose: the evidence trial scripts load every
+                      script that has an id and must not load this one.
+    workspace-shell   the "Focus preview" layout toggle (last script block)
+-->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -1250,6 +1282,7 @@
     >
     <script id="radial-core">
       'use strict';
+      // Mandala geometry: validates a layer, builds its symmetry orbit and shape points.
       const Radial = (() => {
         const TAU = 2 * Math.PI,
           shapes = ['triangle', 'petal', 'polygon', 'disk', 'annulus', 'rosette'];
@@ -1385,6 +1418,7 @@
     </script>
     <script id="mandala-renderer">
       'use strict';
+      // Mandala layers -> SVG markup (and a one-motif sketch).
       const MandalaSVG = (() => {
         const num = x => {
           if (!Number.isFinite(x)) throw RangeError('Nonfinite coordinate');
@@ -1521,6 +1555,7 @@
     </script>
     <script id="rreverie-lens">
       'use strict';
+      // Kaleidoscope maths: maps an output pixel to a source image coordinate and samples it.
       const Lens = (() => {
         const TAU = 2 * Math.PI,
           MAX_DIM = 2048,
@@ -1751,6 +1786,7 @@
     </script>
     <script id="lens-raster">
       'use strict';
+      // Renders a full kaleidoscope view into RGBA bytes using Lens.
       const LensRaster = (() => {
         const MAX = 1024;
         const srgb = x => (x <= 0.0031308 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055);
@@ -1791,6 +1827,7 @@
     </script>
     <script id="temporal-core">
       'use strict';
+      // Rotation clocks: a track of phase/rate events evaluated at a time in seconds.
       const Temporal = (() => {
         const MAX_TIME = 3600,
           MAX_RATE = 360,
@@ -1846,6 +1883,7 @@
     </script>
     <script id="segment-core">
       'use strict';
+      // Splits committed text into words, phrases and sentences with byte offsets.
       const Segments = (() => {
         const MAX = 1048576,
           encoder = new TextEncoder();
@@ -1934,6 +1972,7 @@
     </script>
     <script id="timed-reader-core">
       'use strict';
+      // Timed reading: dwell time per unit and the playback state machine.
       const TimedReader = (() => {
         function dwell(unit, rate, hold) {
           if (
@@ -1973,6 +2012,7 @@
     </script>
     <script id="composition-core">
       'use strict';
+      // Cues: link a word offset in the text to a visual target.
       const Composition = (() => {
         const MAX = 128;
         function validate(c, doc) {
@@ -2018,6 +2058,7 @@
     </script>
     <script id="rreverie-core">
       'use strict';
+      // App state (workspace, draft/committed text, text size, neutral) and transitions.
       const RReverie = (() => {
         const WORKSPACES = Object.freeze(['mandala', 'kaleidoscope', 'reader', 'composition']);
         const MAX_BYTES = 1048576;
@@ -2082,6 +2123,7 @@
     </script>
     <script id="project-core">
       'use strict';
+      // Project file rreverie.project/2: strict build and parse.
       const Project = (() => {
         const MAX = 16 * 1024 * 1024,
           int = (n, min, max) => Number.isSafeInteger(n) && n >= min && n <= max;
@@ -2262,6 +2304,7 @@
     </script>
     <script id="preset-core">
       'use strict';
+      // Presets: settings-only files for a layer, mandala, lens, reader or motion.
       const Preset = (() => {
         const MAX = 256 * 1024;
         const fail = m => {
@@ -2385,6 +2428,7 @@
     </script>
     <script id="operations-core">
       'use strict';
+      // Operation batches rreverie.operations/1: validated, all-or-nothing edits.
       // Presentable Phase 2: revision-checked, atomic operation batches over a
       // project/2 document. GUI buttons and agent operation files converge here:
       // apply() clones, applies each operation in order re-validating after every
@@ -2720,6 +2764,7 @@
     </script>
     <script id="package-core">
       'use strict';
+      // Package rreverie.package/1: project plus embedded media, exports and manifest.
       // Presentable Phase 5: HB0 export package (rreverie.package/1).
       // Pure envelope build/validate; hashing and PNG/video encoding stay with the
       // caller (browser SubtleCrypto/canvas). See SPEC_CANDIDATE.md section 4.
@@ -2848,6 +2893,7 @@
     </script>
     <script>
       'use strict';
+      // Page controller. Everything below runs inside one closure; sections are marked "== ... ==".
       (() => {
         const $ = id => document.getElementById(id);
         const core = RReverie;
@@ -2861,6 +2907,8 @@
           timer = null,
           generation = 0,
           visited = new Set();
+
+        // == Reader: timed reading playback ==
         function timingStatus(message) {
           $('read-status').textContent = message;
           $('read-coverage').textContent =
@@ -3018,6 +3066,8 @@
           segRender();
         }
 
+
+        // == Mandala layers and their rotation clocks ==
         let layers = [Radial.defaults('layer-1')],
           selected = 0,
           nextId = 2;
@@ -3044,6 +3094,8 @@
           'width',
           'opacity',
         ];
+
+        // == Mandala panel: load and render the selected layer ==
         function loadLayer() {
           const l = layers[selected];
           for (const f of fields) {
@@ -3103,6 +3155,8 @@
           decoding = false;
         const gen = Lens.generation(),
           lensFields = ['mode', 'count', 'phase', 'rotation', 'zoom', 'cx', 'cy', 'su', 'sv'];
+
+        // == Kaleidoscope panel: lens settings and numeric probe ==
         function loadLens() {
           for (const k of lensFields) $('l-' + k).value = lens[k];
           $('l-rate').value = Temporal.evaluate(lensClock, cursor).rate;
@@ -3147,6 +3201,8 @@
             $('lens-data').textContent = e.message;
           }
         }
+
+        // == Kaleidoscope source: still PNG import ==
         function cancelPending() {
           cancelVideoSeek();
           if (pending) {
@@ -3218,13 +3274,14 @@
           }
         }
 
+
+        // == Kaleidoscope source: video (state shared with the stage) ==
         // Detached video provider. No display or autoplay; seek is approximate browser media time.
         let media = null,
           mediaEpoch = 0,
           mediaAbort = null;
         const motionQuery = matchMedia('(prefers-reduced-motion: reduce)');
         let visualRun = null,
-          mediaRun = null,
           transportEpoch = 0,
           mediaPlayEpoch = 0;
         let playing = false,
@@ -3235,6 +3292,8 @@
           !state.neutral &&
           !motionQuery.matches &&
           $('motion-policy').value === 'diagnostic';
+
+        // == Live stage: draws the current workspace once the warning is acknowledged ==
         function stageShowVideo() {
           const vid = $('stage-video');
           $('stage-visual').replaceChildren();
@@ -3452,6 +3511,8 @@
             'Acknowledged for this session (it resets on reload; it is not a safety certification). Live preview enabled; motion still needs Play and the diagnostic preference, and respects reduced-motion settings.';
           renderStage();
         });
+
+        // == Local audio, follows the reading transport ==
         // Presentable Phase 4: local audio, mirrored to timed-reading transport.
         // Action-level sync only: play/pause/stop mirror; no drift correction, no
         // sample-accurate claims; never autoplays or loops; session preference only.
@@ -3497,6 +3558,8 @@
           if (!audioAttached) return;
           if (audioEl.paused) audioEl.play().catch(() => {});
         };
+
+        // == Transport: shared Play/Pause, speed, Centre flow, animation loop ==
         function policyStatus() {
           $('motion-status').textContent = motionQuery.matches
             ? 'System reduced motion: automatic visual/media diagnostics blocked.'
@@ -3618,6 +3681,8 @@
           render();
         });
         policyStatus();
+
+        // == Video import and frame sampling ==
         function cancelVideoSeek() {
           if (mediaAbort) {
             mediaEpoch++;
@@ -3859,6 +3924,8 @@
           lensIdentity = 0,
           priorSource = null,
           missingAsset = null;
+
+        // == Composition: word-to-visual cues ==
         function compSync() {
           if (source !== priorSource) {
             priorSource = source;
@@ -3986,6 +4053,8 @@
           $('c-status').textContent = 'Anchor updated.';
           compRender();
         }
+
+        // == Static artwork snapshot (export preview) ==
         function hideAuthor(message = 'Snapshot cleared; render again after editing.') {
           $('author-image').replaceChildren();
           $('author-image').hidden = true;
@@ -4068,6 +4137,8 @@
             if (sv) sv.pause();
           }
         });
+
+        // == Main render and the dispatch() entry point for state changes ==
         const render = () => {
           authorRefresh();
           const isReader = state.workspace === 'reader',
@@ -4177,6 +4248,8 @@
           });
         for (const id of ['reader-font', 'reader-line', 'reader-align'])
           $(id).addEventListener('change', readerSurfaceRender);
+
+        // == Event wiring: reader ==
         $('seg-mode').addEventListener('change', () => {
           pauseReading();
           segMode = $('seg-mode').value;
@@ -4236,6 +4309,8 @@
             dispatch({ type: 'neutral' });
           }
         });
+
+        // == Event wiring: mandala ==
         $('layer-select').addEventListener('change', () => {
           selected = $('layer-select').selectedIndex;
           loadLayer();
@@ -4320,6 +4395,8 @@
             $('svg-status').textContent = e.message;
           }
         });
+
+        // == Event wiring: kaleidoscope ==
         $('lens-file').addEventListener('change', e => {
           const f = e.target.files[0];
           e.target.value = '';
@@ -4429,6 +4506,8 @@
             status.textContent = 'Export refused: ' + e.message;
           }
         });
+
+        // == Time cursor (seek/step) and composition controls ==
         function clockLabel(s) {
           return (
             'Phase ' +
@@ -4530,6 +4609,8 @@
           compRender();
         });
         for (const id of ['c-visual', 'c-text']) $(id).addEventListener('change', compRender);
+
+        // == Project files: save and open ==
         function snapshot() {
           compSync();
           return {
@@ -4674,6 +4755,8 @@
           const { rate, paused } = atLayer(l);
           return { rate, paused };
         };
+
+        // == Presets ==
         function currentPreset() {
           const kind = $('preset-kind').value;
           let data;
@@ -4789,6 +4872,8 @@
           }
         });
         let opsTicket = 0;
+
+        // == Operations files (agent editing) ==
         $('ops-open').addEventListener('click', () => $('ops-file').click());
         $('ops-file').addEventListener('change', async e => {
           const f = e.target.files[0];
@@ -4828,6 +4913,8 @@
         loadLayer();
         loadLens();
         render();
+
+        // == Packages: save and open ==
         // Presentable Phase 5: HB0 package export/import (see SPEC_CANDIDATE.md §4).
         const srgbEnc = x => (x <= 0.0031308 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055),
           byteEnc = x => Math.round(Math.max(0, Math.min(1, x)) * 255);
@@ -5032,9 +5119,7 @@
                 importVideo(file);
               }
             }
-            for (const art of env.artifacts) {
-              /* artifacts are for external consumers; nothing to relink */
-            }
+            // Artifacts in a package are for outside readers; nothing to relink here.
             $('project-status').textContent =
               'Package restored · neutral, paused · artifacts in package are unassessed exports, not relinked sources.';
           } catch (err) {
@@ -5045,6 +5130,7 @@
       })();
     </script>
     <script id="workspace-shell">
+      // "Focus preview" toggle: hides the authoring columns; Escape or switching workspace restores them.
       (() => {
         const toggle = document.getElementById('focus-preview'),
           layout = document.getElementById('workbench');
