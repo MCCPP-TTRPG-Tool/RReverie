@@ -44,12 +44,12 @@ The file has a code map at the very top. In order:
 | `operations-core` | `Operations` | Operation batches, `rreverie.operations/1` (the agent interface) |
 | `package-core` | `PackageCore` | Packages, `rreverie.package/1` |
 
-4. **`<script id="app-ui">`**: the page controller. It connects the modules to the page and is split into sections marked `// == ... ==` (reader playback, mandala, kaleidoscope, live stage, audio, transport, video, composition, render and dispatch, event wiring, project, presets, operations, packages).
+4. **The unnamed `<script>`**: the page controller. It connects the modules to the page and is split into sections marked `// == ... ==` (reader playback, mandala, kaleidoscope, live stage, audio, transport, video, composition, render and dispatch, event wiring, project, presets, operations, packages).
 5. **`<script id="workspace-shell">`**: the "Focus preview" toggle.
 
 ### How a click becomes a change on screen
 
-Most buttons call `dispatch({ type: ... })`. `dispatch` stops playback where needed, asks `RReverie.transition` for the new state, rebuilds the text segments if the committed text changed, and calls `render()`. `render()` updates every panel, and `renderStage()` draws the live stage for the current workspace once the warning has been acknowledged. Mandala, lens and composition editors keep their own settings next to their panel code and call `render()` when they change.
+Workspace switches, text edits, Apply, Show and Neutral/Stop all call `dispatch({ type: ... })`. `dispatch` stops playback where needed, asks `RReverie.transition` for the new state, rebuilds the text segments if the committed text changed, and calls `render()`. `render()` updates every panel, and `renderStage()` draws the live stage for the current workspace once the warning has been acknowledged. Other controls (Play/Pause, the mandala, lens and composition editors, presets, project, package, export and video buttons) keep their own state next to their panel code and call `render()` or `renderStage()` themselves.
 
 ### Formats for scripts and agents
 
@@ -71,4 +71,4 @@ node prototype/tests/test-browser-check.mjs "C:/Program Files/Google/Chrome/Appl
 - `test-browser-check.mjs`: opens the real page in headless Chrome and drives all four workspaces, the warning gate, Escape, packages and reduced motion. The argument is the Chrome program; the Windows path above is the default.
 - `test-browser.py`: an older Playwright smoke test from the exploratory milestones, superseded by `test-browser-check.mjs` and kept for history.
 
-The Node tests find each module by its `<script id="...">` tag, so keep those tags exactly as they are when editing.
+The Node tests, and the trial scripts in `evidence/`, find each module by its `<script id="...">` tag, so keep those tags exactly as they are when editing. The trial scripts load every script that has an id, which is why the page controller has none.
