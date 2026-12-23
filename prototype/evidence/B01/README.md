@@ -1,3 +1,5 @@
+> Moved here from `prototype/B01_WORKSPACE.md` on 2026-12-23 (legibility pass). Historical milestone report.
+
 # B01 — Workspace shell
 2026-12-05 | Exploratory prototype branch | Implemented, selected smoke checks PASS
 Baseline A08 c848151ee48c086ca1128fd35984c0f0a01c2693. Build 07a545d30fad8c43de4cdf56ba75f243043b4009; HTML blob 0481bda746d0842dbd9531b502c5d31840e0b92b verified against local tested file.
